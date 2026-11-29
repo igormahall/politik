@@ -1,0 +1,61 @@
+{
+  "data": "2026-11-28",
+  "temas": [
+    {
+      "slug": "caso-master",
+      "novo_hoje": "A PF prendeu de novo Augusto Lima, ex-sócio de Vorcaro no Banco Master, por descumprir medida cautelar que o proibia de administrar empresas. Ele já tinha sido preso na primeira fase da Compliance Zero, em novembro de 2025.",
+      "aviso_fonte_unica": null,
+      "nome_curto": "Caso Master",
+      "linha_capa": "PF prende de novo ex-sócio de Vorcaro por descumprir cautelar"
+    },
+    {
+      "slug": "nova-chefia-da-fazenda-2027",
+      "novo_hoje": "Lula disse, em live neste sábado (28), que Trabuco aceitou o convite para a Fazenda e que não traria ninguém “para trabalhar contra o povo pobre”. Trabuco e o atual ministro, Dario Durigan, devem se reunir na terça (1º).",
+      "aviso_fonte_unica": "A reunião de Trabuco com Durigan na terça vem só do g1.",
+      "nome_curto": "Novo ministro da Fazenda",
+      "linha_capa": "Lula diz que Trabuco aceitou o convite para comandar a economia"
+    },
+    {
+      "slug": "saida-de-flavio-bolsonaro-do-pais",
+      "novo_hoje": "Um dia depois de Dino suspender as emendas dele, Flávio Bolsonaro chamou a decisão de “malandragem jurídica”.",
+      "aviso_fonte_unica": null,
+      "nome_curto": "Flávio Bolsonaro nos EUA",
+      "linha_capa": "Senador chama de “malandragem jurídica” a suspensão de emendas"
+    },
+    {
+      "slug": "prisao-domiciliar-bolsonaro",
+      "novo_hoje": "O boletim médico de sábado (28) diz que Bolsonaro segue em melhora clínica e passou a aceitar dieta cremosa por via oral, sem previsão de alta.",
+      "aviso_fonte_unica": null,
+      "nome_curto": "Internação de Bolsonaro",
+      "linha_capa": "Ex-presidente melhora na UTI e passa a comer dieta cremosa"
+    }
+  ],
+  "fichas": [
+    "camara:2660090",
+    "camara:votacao:2532113:2026-11-26",
+    "camara:votacao:2516578:2026-11-26",
+    "senado:9118955:sit:2026-11-26",
+    "camara:2660119",
+    "camara:2660240",
+    "camara:2660242",
+    "camara:2660252",
+    "camara:2660257",
+    "camara:2660259",
+    "camara:2660261",
+    "aleam:materia:185244",
+    "aleam:materia:185245",
+    "aleam:materia:185248",
+    "cmm:materia:53193",
+    "cmm:materia:53194",
+    "camara:2652037:tram:12",
+    "camara:2652156:tram:12",
+    "camara:2652936:tram:12",
+    "camara:2653971:tram:12"
+  ],
+  "mundo": [
+    "mundo:2026-11-28:1",
+    "mundo:2026-11-28:2",
+    "mundo:2026-11-28:3",
+    "mundo:2026-11-28:4"
+  ]
+}
