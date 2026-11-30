@@ -1,0 +1,3571 @@
+{
+  "data": "2026-11-29",
+  "destaques": [
+    {
+      "id": "camara:2660383",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 5993/2026",
+      "ementa": "Altera a Lei nº 14.133, de 1º de abril de 2021, para condicionar a contratação direta de material didático à demonstração de não sobreposição ao Programa Nacional do Livro e do Material Didático, à publicidade do termo de referência e ao controle dos tribunais de contas.",
+      "data": "2026-11-27",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660383",
+      "autores": [
+        {
+          "nome": "Rubens Pereira Júnior",
+          "partido": "PT",
+          "uf": "MA"
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3206364",
+      "extra": {
+        "indexacao": "alteração; Lei de Licitações e Contratos Administrativos (2021); Contratação direta; Dispensa de licitação; Inexigibilidade de licitação; Recursos didáticos; Livro didático; condição; complementaridade; ausência; contrato; duplicação; fornecimento; Programa Nacional do Livro e do Material Didático (PNLD); justificativa; quantidade; Estudante; Professor; Transparência ativa; Comunicação; Tribunal de contas; declaração; Ordenador de despesa"
+      }
+    },
+    {
+      "id": "camara:2660396",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 5994/2026",
+      "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 — Código Penal, o Decreto-Lei nº 3.689, de 3 de outubro de 1941 — Código de Processo Penal, e a Lei nº 10.406, de 10 de janeiro de 2002 — Código Civil, para disciplinar o emprego de dispositivos defensivos na proteção da propriedade privada, estabelecer presunção relativa de finalidade defensiva em caso de invasão ilícita, assegurar proteção jurídica ao proprietário, possuidor ou morador, disciplinar a utilização de registros audiovisuais como meio de prova e estabelecer regras para a reparação dos danos causados pelo invasor.",
+      "data": "2026-11-27",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660396",
+      "autores": [
+        {
+          "nome": "Capitão Alden",
+          "partido": "PL",
+          "uf": "BA"
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3206390",
+      "extra": {
+        "indexacao": "alteração; Código Penal (1940); Código de Processo Penal (1941); Código Civil (2002); crime; Legítima defesa; Prisão em flagrante; Legítima defesa presumida; Invasão de propriedade; Dispositivo de segurança; Propriedade particular; Sentença condenatória; Responsabilidade civil; Reparação do dano"
+      }
+    },
+    {
+      "id": "camara:2660404",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 5995/2026",
+      "ementa": "Institui a Política Nacional de Combate à Discriminação e à Estigmatização de Povos e Comunidades em Contextos Internacionais e dá outras providências.",
+      "data": "2026-11-27",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660404",
+      "autores": [
+        {
+          "nome": "Airton Faleiro",
+          "partido": "PT",
+          "uf": "PA"
+        },
+        {
+          "nome": "Alexandre Lindenmeyer",
+          "partido": "PT",
+          "uf": "RS"
+        },
+        {
+          "nome": "Alfredinho",
+          "partido": "PT",
+          "uf": "SP"
+        },
+        {
+          "nome": "Benedita da Silva",
+          "partido": "PT",
+          "uf": "RJ"
+        },
+        {
+          "nome": "Carlos Veras",
+          "partido": "PT",
+          "uf": "PE"
+        },
+        {
+          "nome": "Carlos Zarattini",
+          "partido": "PT",
+          "uf": "SP"
+        },
+        {
+          "nome": "Carol Dartora",
+          "partido": "PT",
+          "uf": "PR"
+        },
+        {
+          "nome": "Daniel Almeida",
+          "partido": "PCdoB",
+          "uf": "BA"
+        },
+        {
+          "nome": "Denise Pessôa",
+          "partido": "PT",
+          "uf": "RS"
+        },
+        {
+          "nome": "Fernando Mineiro",
+          "partido": "PT",
+          "uf": "RN"
+        },
+        {
+          "nome": "Gilmar Machado",
+          "partido": "PT",
+          "uf": "MG"
+        },
+        {
+          "nome": "Glauber Braga",
+          "partido": "PSOL",
+          "uf": "RJ"
+        },
+        {
+          "nome": "Helder Salomão",
+          "partido": "PT",
+          "uf": "ES"
+        },
+        {
+          "nome": "Ivoneide Caetano",
+          "partido": "PT",
+          "uf": "BA"
+        },
+        {
+          "nome": "João Daniel",
+          "partido": "PT",
+          "uf": "SE"
+        },
+        {
+          "nome": "Jorge Solla",
+          "partido": "PT",
+          "uf": "BA"
+        },
+        {
+          "nome": "Joseildo Ramos",
+          "partido": "PT",
+          "uf": "BA"
+        },
+        {
+          "nome": "Juliana Cardoso",
+          "partido": "PT",
+          "uf": "SP"
+        },
+        {
+          "nome": "Kiko Celeguim",
+          "partido": "PT",
+          "uf": "SP"
+        },
+        {
+          "nome": "Lindbergh Farias",
+          "partido": "PT",
+          "uf": "RJ"
+        },
+        {
+          "nome": "Marcon",
+          "partido": "PT",
+          "uf": "RS"
+        },
+        {
+          "nome": "Maria do Rosário",
+          "partido": "PT",
+          "uf": "RS"
+        },
+        {
+          "nome": "Nilto Tatto",
+          "partido": "PT",
+          "uf": "SP"
+        },
+        {
+          "nome": "Padre João",
+          "partido": "PT",
+          "uf": "MG"
+        },
+        {
+          "nome": "Paulão",
+          "partido": "PT",
+          "uf": "AL"
+        },
+        {
+          "nome": "Paulo Guedes",
+          "partido": "PT",
+          "uf": "MG"
+        },
+        {
+          "nome": "Paulo Teixeira",
+          "partido": "PT",
+          "uf": "SP"
+        },
+        {
+          "nome": "Rogério Correia",
+          "partido": "PT",
+          "uf": "MG"
+        },
+        {
+          "nome": "Valmir Assunção",
+          "partido": "PT",
+          "uf": "BA"
+        },
+        {
+          "nome": "Vander Loubet",
+          "partido": "PT",
+          "uf": "MS"
+        },
+        {
+          "nome": "Waldenor Pereira",
+          "partido": "PT",
+          "uf": "BA"
+        },
+        {
+          "nome": "Welter",
+          "partido": "PT",
+          "uf": "PR"
+        },
+        {
+          "nome": "Zeca Dirceu",
+          "partido": "PT",
+          "uf": "PR"
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3206416",
+      "extra": {}
+    },
+    {
+      "id": "camara:2660437",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 5996/2026",
+      "ementa": "Altera a Lei n.º 9.709, de 18 de novembro de 1998, para condicionar o aumento de salário e demais benefícios de deputados federais e senadores a realização de plebiscito.",
+      "data": "2026-11-27",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660437",
+      "autores": [
+        {
+          "nome": "Kim Kataguiri",
+          "partido": "MISSÃO",
+          "uf": "SP"
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3206462",
+      "extra": {
+        "indexacao": "alteração; Lei da Soberania Popular (1998); Deliberação; Aumento salarial; Subsídio (remuneração); Indenização (vantagem pecuniária); Verba indenizatória; Deputado federal; Senador; obrigatoriedade; Plebiscito; Decreto legislativo; Apoiamento; transparência"
+      }
+    },
+    {
+      "id": "camara:2660442",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 5997/2026",
+      "ementa": "Dispõe sobre a proibição da divulgação, compartilhamento e impulsionamento de imagens e vídeos que exponham vítimas de violência física nas redes sociais e plataformas digitais, e estabelece medidas de proteção à dignidade humana.",
+      "data": "2026-11-27",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660442",
+      "autores": [
+        {
+          "nome": "Silas Câmara",
+          "partido": "REPUBLICANOS",
+          "uf": "AM"
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3206471",
+      "extra": {
+        "indexacao": "proibição; compartilhamento; Impulsionamento de conteúdo; Exposição de imagem; Vídeo; Fotografia; Vítima; Agressão; Tortura; obrigações; Plataforma digital; Provedor de aplicações; Rede social digital; Princípio da dignidade da pessoa humana; Superexposição nociva; Exploração midiática"
+      }
+    },
+    {
+      "id": "camara:2660450",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 5998/2026",
+      "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para tornar obrigatório o fornecimento de roda sobressalente e dos equipamentos necessários à sua substituição em automóveis, camionetas, caminhonetes e utilitários, vedadas a dispensa e a substituição por sistemas alternativos de reparação emergencial.",
+      "data": "2026-11-27",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660450",
+      "autores": [
+        {
+          "nome": "Afonso Motta",
+          "partido": "PDT",
+          "uf": "RS"
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3206516",
+      "extra": {}
+    },
+    {
+      "id": "camara:2660453",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PLP",
+      "titulo": "PLP 323/2026",
+      "ementa": "Altera a Lei Complementar nº 210, de 25 de novembro de 2024, para dispor sobre a contribuição das emendas parlamentares ao equilíbrio fiscal.",
+      "data": "2026-11-27",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660453",
+      "autores": [
+        {
+          "nome": "André Janones",
+          "partido": "REDE",
+          "uf": "MG"
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3206531",
+      "extra": {
+        "indexacao": "alteração; Lei complementar; Emenda; Ajuste fiscal; Equilíbrio fiscal; Lei de Responsabilidade Fiscal (2000); percentual; Dotação orçamentária; Meta fiscal; Despesa discricionária; Ações e Serviços Públicos de Saúde (ASPS)"
+      }
+    },
+    {
+      "id": "camara:2660464",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PDL",
+      "titulo": "PDL 1291/2026",
+      "ementa": "Aprova o texto do Acordo Internacional sobre o Azeite e as Azeitonas de Mesa de 2015, e o texto da alteração do Artigo 36 deste Acordo, aprovada em Madri, em 25 de junho de 2024.",
+      "data": "2026-11-27",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660464",
+      "autores": [
+        {
+          "nome": "Comissão de Relações Exteriores e de Defesa Nacional",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3206597",
+      "extra": {}
+    },
+    {
+      "id": "camara:2660478",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 5999/2026",
+      "ementa": "Altera a Lei nº 14.113, de 25 de dezembro de 2020, que regulamenta o Fundeb, para incluir a implementação do ensino de história e cultura afro-brasileira e indígena entre as condicionalidades da complementação da União na modalidade VAAR.",
+      "data": "2026-11-27",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660478",
+      "autores": [
+        {
+          "nome": "Dandara",
+          "partido": "PT",
+          "uf": "MG"
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3206772",
+      "extra": {}
+    },
+    {
+      "id": "camara:2660479",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 6000/2026",
+      "ementa": "Dispõe sobre o reconhecimento dos terreiros e demais espaços tradicionais de matriz africana como espaços de promoção da saúde comunitária e sobre a cooperação com o Sistema Único de Saúde.",
+      "data": "2026-11-27",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660479",
+      "autores": [
+        {
+          "nome": "Dandara",
+          "partido": "PT",
+          "uf": "MG"
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3206773",
+      "extra": {}
+    },
+    {
+      "id": "camara:2660480",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 6001/2026",
+      "ementa": "Institui o Inventário Nacional dos Lugares de Memória da Escravidão e da Resistência Negra e Indígena.",
+      "data": "2026-11-27",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660480",
+      "autores": [
+        {
+          "nome": "Dandara",
+          "partido": "PT",
+          "uf": "MG"
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3206774",
+      "extra": {}
+    },
+    {
+      "id": "camara:2660485",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 6002/2026",
+      "ementa": "Dispõe sobre normas gerais de proteção ao toque ritual dos povos e comunidades tradicionais de matriz africana e às manifestações culturais afro-brasileiras de percussão, e estabelece garantias na atuação do poder público.",
+      "data": "2026-11-27",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660485",
+      "autores": [
+        {
+          "nome": "Dandara",
+          "partido": "PT",
+          "uf": "MG"
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3206780",
+      "extra": {}
+    },
+    {
+      "id": "camara:2660486",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 6003/2026",
+      "ementa": "Institui a Década Nacional das Populações Negra e Indígena.",
+      "data": "2026-11-27",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660486",
+      "autores": [
+        {
+          "nome": "Dandara",
+          "partido": "PT",
+          "uf": "MG"
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3206783",
+      "extra": {}
+    },
+    {
+      "id": "camara:2660488",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 6006/2026",
+      "ementa": "Veda o transporte de Ministros do Supremo Tribunal Federal em aeronaves das Forças Armadas, ressalvadas as hipóteses que especifica, e dispõe sobre o ressarcimento dos custos do transporte irregular.",
+      "data": "2026-11-27",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660488",
+      "autores": [
+        {
+          "nome": "Nikolas Ferreira",
+          "partido": "PL",
+          "uf": "MG"
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3206785",
+      "extra": {}
+    },
+    {
+      "id": "camara:2660498",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 6007/2026",
+      "ementa": "Veda o transporte de Ministros do Supremo Tribunal Federal em aeronaves das Forças Armadas, ressalvadas as hipóteses que especifica, e dispõe sobre o ressarcimento dos custos do transporte irregular.",
+      "data": "2026-11-27",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660498",
+      "autores": [
+        {
+          "nome": "Nikolas Ferreira",
+          "partido": "PL",
+          "uf": "MG"
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3206798",
+      "extra": {}
+    },
+    {
+      "id": "aleam:materia:185249",
+      "fonte": "aleam",
+      "nivel": "estadual",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "Projeto de Lei Ordinária nº 645 de 2026",
+      "ementa": "Dispõe sobre a obrigatoriedade de tampas fixas em garrafas PET de bebidas comercializadas no âmbito do Estado do Amazonas.",
+      "data": "2026-11-24",
+      "url": "https://sapl.al.am.leg.br/materia/185249",
+      "autores": [
+        {
+          "nome": "Daniel Almeida",
+          "partido": "AVANTE",
+          "uf": "AM"
+        }
+      ],
+      "url_documento": "http://sapl.al.am.leg.br/media/sapl/public/materialegislativa/2026/185249/047476.pdf",
+      "extra": {}
+    },
+    {
+      "id": "aleam:materia:185255",
+      "fonte": "aleam",
+      "nivel": "estadual",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "Projeto de Lei Ordinária nº 646 de 2026",
+      "ementa": "Estabelece diretrizes de incentivo à captação voluntária de águas pluviais, ao uso racional da água e à disseminação de tecnologias sustentáveis de conservação hídrica no Estado do Amazonas.",
+      "data": "2026-11-25",
+      "url": "https://sapl.al.am.leg.br/materia/185255",
+      "autores": [
+        {
+          "nome": "Daniel Almeida",
+          "partido": "AVANTE",
+          "uf": "AM"
+        }
+      ],
+      "url_documento": "http://sapl.al.am.leg.br/media/sapl/public/materialegislativa/2026/185255/047488.pdf",
+      "extra": {}
+    },
+    {
+      "id": "aleam:materia:185256",
+      "fonte": "aleam",
+      "nivel": "estadual",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "Projeto de Lei Ordinária nº 647 de 2026",
+      "ementa": "Estabelece diretrizes de incentivo à pesquisa, à inovação tecnológica, à cooperação científica voluntária e à disseminação de boas práticas de prevenção de queimadas e incêndios florestais no Estado do Amazonas.",
+      "data": "2026-11-25",
+      "url": "https://sapl.al.am.leg.br/materia/185256",
+      "autores": [
+        {
+          "nome": "Daniel Almeida",
+          "partido": "AVANTE",
+          "uf": "AM"
+        }
+      ],
+      "url_documento": "http://sapl.al.am.leg.br/media/sapl/public/materialegislativa/2026/185256/047490.pdf",
+      "extra": {}
+    },
+    {
+      "id": "cmm:materia:53196",
+      "fonte": "cmm",
+      "nivel": "municipal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "Projeto de Lei nº 885 de 2026",
+      "ementa": "DISPÕE sobre a reserva de espaços para a comercialização de artesanato produzido por pessoas idosas em eventos culturais, feiras e exposições promovidos ou apoiados pelo Poder Público Municipal no âmbito do município de Manaus e dá outras providências.",
+      "data": "2026-11-25",
+      "url": "https://sapl.cmm.am.gov.br/materia/53196",
+      "autores": [
+        {
+          "nome": "RAIFF MATOS",
+          "partido": "PL",
+          "uf": "AM"
+        }
+      ],
+      "url_documento": "http://sapl.cmm.am.gov.br/media/sapl/public/materialegislativa/2026/53196/pl_885_2026_raiff_matos_reserva_de_espacos_artesanato_idosos.pdf",
+      "extra": {}
+    },
+    {
+      "id": "cmm:materia:53197",
+      "fonte": "cmm",
+      "nivel": "municipal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "Projeto de Lei nº 886 de 2026",
+      "ementa": "Institui diretrizes para ações de conscientização, identificação de sinais de alerta e orientação sobre a Apraxia de Fala na Infância – AFI, no âmbito do Município de Manaus, e dá outras providências.",
+      "data": "2026-11-25",
+      "url": "https://sapl.cmm.am.gov.br/materia/53197",
+      "autores": [
+        {
+          "nome": "RAIFF MATOS",
+          "partido": "PL",
+          "uf": "AM"
+        }
+      ],
+      "url_documento": "http://sapl.cmm.am.gov.br/media/sapl/public/materialegislativa/2026/53197/pl_886_2026_raiff_matos_sinais_de_alerta_apraxia_de_fala_na_infancia.pdf",
+      "extra": {}
+    }
+  ],
+  "noticias": [
+    {
+      "id": "imprensa:agenciasenado:79b1e4bf6cf6",
+      "fonte": "imprensa:agenciasenado",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Davi lamenta morte de Eunício e anuncia três dias de luto no Senado",
+      "ementa": "O presidente do Senado, Davi Alcolumbre, divulgou neste domingo (29) nota oficial de pesar pela morte do deputado federal Eunício Oliveira (MDB-CE), que presidiu o Senado e o Congresso Nacional de 2017 a 2019. Eunício morreu em Brasília, aos 74 anos. Na nota, Davi anuncia que vai decretar três dias de luto oficial no Senado e informa que Eunício será velado no Salão Negro do Congresso. O presidente do Senado lembra que conviveu com Eunício na Casa e foi seu sucessor na Presidência. Leia a íntegr",
+      "data": "2026-11-29",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/11/29/davi-lamenta-morte-de-eunicio-e-anuncia-tres-dias-de-luto-no-senado",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "agenciasenado",
+        "secao": "politica",
+        "texto": "Compartilhe este conteúdo no Whatsapp Compartilhe este conteúdo no Facebook Compartilhe este conteúdo no X Compartilhe este conteúdo no Telegram Compartilhe este conteúdo no Linkedin Da Agência Senado | 29/11/2026, 22h08 O presidente do Senado, Davi Alcolumbre, divulgou neste domingo (29) nota oficial de pesar pela morte do deputado federal Eunício Oliveira (MDB-CE), que presidiu o Senado e o Congresso Nacional de 2017 a 2019. Eunício morreu em Brasília, aos 74 anos. Na nota, Davi anuncia que vai decretar três dias de luto oficial no Senado e informa que Eunício será velado no Salão Negro do Congresso. O presidente do Senado lembra que conviveu com Eunício na Casa e foi seu sucessor na Presidência. Leia a íntegra da nota: NOTA DE PESAR Recebo com profundo pesar a notícia do falecimento de Eunício Oliveira, deputado federal pelo Ceará e ex-presidente do Senado Federal e do Congresso Nacional, ocorrido neste domingo, 29 de novembro de 2026. Eunício presidiu o Congresso Nacional no biênio 2017–2018. Tive a oportunidade de conviver com ele no Senado e de sucedê-lo na Presidência da Casa. Era um homem firme, trabalhador e muito respeitado. Ao longo de sua trajetória, Eunício honrou a confiança do povo cearense e escreveu, com dedicação à vida pública, sua página na história do Brasil. Eunício será velado no Salão Negro do Congresso Nacional. Na Casa à qual dedicou tantos anos de trabalho e que teve a responsabilidade de presidir, prestaremos nossa última homenagem a ele. Em sua memória, decretarei três dias de luto oficial no Senado Federal. Em meu nome e em nome do Senado, expresso minha solidariedade à sua esposa, Mônica, aos seus filhos, aos seus netos e a todos os seus familiares. Estendo meus sentimentos aos amigos e ao povo cearense. Que Deus conforte a todos neste momento de dor. Davi Alcolumbre Presidente do Senado Federal e do Congresso Nacional Agência Senado (Reprodução autorizada mediante citação da Agência Senado) MAIS NOTÍCIAS SOBRE: Presidência do Senado IMPRIMIR Quer receber notificações do portal Senado Notícias?"
+      }
+    },
+    {
+      "id": "imprensa:g1:4b0fd1d32ef8",
+      "fonte": "imprensa:g1",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Atrasos, contratos em risco e até falha de segurança: entenda crise do BRB com tribunais",
+      "ementa": "Sede do Banco de Brasília (BRB), na capital TV Globo Além da crise envolvendo as operações com o Banco Master, o Banco de Brasília (BRB) enfrenta questionamentos sobre contratos para administrar depósitos judiciais de tribunais de Justiça. O BRB, banco público que tem o governo do Distrito Federal como acionista controlador, celebrou contratos bilionários com tribunais de Maranhão, Paraíba, Bahia, Alagoas e do próprio DF. ✅ Clique aqui para seguir o canal do g1 DF no WhatsApp. Os problemas varia",
+      "data": "2026-11-29",
+      "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/11/29/atrasos-contratos-em-risco-e-ate-falha-de-seguranca-entenda-crise-do-brb-com-tribunais.ghtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "g1",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:g1-economia:44163b0ffd42",
+      "fonte": "imprensa:g1-economia",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Trabuco na Fazenda: após euforia do mercado, veja os desafios para juros, Previdência e emprego",
+      "ementa": "Luiz Carlos Trabuco durante o Fórum Econômico Mundial em São Paulo Paulo Whitaker/Reuters A chegada de Luiz Carlos Trabuco ao Ministério da Fazenda causou euforia no mercado financeiro. O Ibovespa, principal índice da bolsa brasileira, subiu 6% na semana. E o dólar teve uma forte queda, de mais de 7% no mesmo período. O mercado financeiro espera que a gestão de Trabuco dê mais atenção ao controle dos gastos públicos e ao crescimento da dívida durante o quarto mandato de Lula (PT). 🗒️ Tem alguma ",
+      "data": "2026-11-29",
+      "url": "https://g1.globo.com/economia/noticia/2026/11/29/trabuco-na-fazenda-apos-euforia-do-mercado-veja-os-desafios-para-juros-previdencia-e-emprego.ghtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "g1-economia",
+        "secao": "economia"
+      }
+    },
+    {
+      "id": "imprensa:folha:0ce1b5f05037",
+      "fonte": "imprensa:folha",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Advogado cedeu casa e bancou parte da festa de Flávio Bolsonaro na apuração do segundo turno",
+      "ementa": "Um advogado e procurador do Distrito Federal cedeu uma casa para que o candidato derrotado a presidente Flávio Bolsonaro ( PL ) acompanhasse a apuração dos votos no segundo turno das eleições , quando foi derrotado por Lula (PT). Ele também pagou parte dos custos do evento. Leia mais (11/29/2026 - 23h00)",
+      "data": "2026-11-29",
+      "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/advogado-cedeu-casa-e-bancou-parte-da-festa-de-flavio-bolsonaro-na-apuracao-do-segundo-turno.shtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "folha",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:estadao:ead4810bfffe",
+      "fonte": "imprensa:estadao",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Maioridade penal: políticas populares devem ser adotadas sempre, mesmo se forem ruins?",
+      "ementa": "",
+      "data": "2026-11-29",
+      "url": "https://www.estadao.com.br/politica/diogo-schelp/maioridade-penal-politicas-populares-devem-ser-adotadas-sempre-mesmo-se-forem-ruins/",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "estadao",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:gazetadopovo:392df2e91769",
+      "fonte": "imprensa:gazetadopovo",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "PL enfrenta obstáculos para desafiar favoritismo de Hugo Motta na Câmara",
+      "ementa": "Conheça os desafios do PL para lançar candidatura própria contra Hugo Motta na presidência da Câmara, incluindo rachas internos e a força do Centrão.",
+      "data": "2026-11-29",
+      "url": "https://www.gazetadopovo.com.br/republica/pl-enfrenta-obstaculos-para-desafiar-favoritismo-de-hugo-motta-na-camara/",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "gazetadopovo",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:oeste:8c5f541bb8ae",
+      "fonte": "imprensa:oeste",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Davi Alcolumbre e Hugo Motta lamentam morte de Eunício Oliveira",
+      "ementa": "Morreu neste domingo, 29, o deputado federal e ex-presidente do Senado Eunício Oliveira (MDB-CE) . Davi Alcolumbre (União Brasil-AP) e Hugo Motta (Republicanos-PB), presidentes do Senado Federal e da Câmara dos Deputados, respectivamente, manifestaram-se logo depois que a notícia se tornou pública. \"Recebo com profundo pesar a notícia do falecimento de Eunício Oliveira, deputado federal pelo Ceará e ex-presidente do Senado Federal e do Congresso Nacional\", escreveu Alcolumbre. Leia também: \"Fede",
+      "data": "2026-11-29",
+      "url": "https://revistaoeste.com/politica/davi-alcolumbre-e-hugo-motta-lamentam-morte-de-eunicio-oliveira/",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "oeste",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:agenciabrasil-economia:6ac4bcb44a1d",
+      "fonte": "imprensa:agenciabrasil-economia",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Pluxee cancela cartões virtuais após incidente de segurança",
+      "ementa": "A Pluxee, empresa responsável pela administração de benefícios como vale-refeição e vale-alimentação, anunciou neste domingo (29) ter cancelado preventivamente parte dos cartões virtuais de seus usuários após identificar um acesso não autorizado a uma parcela de seu ambiente tecnológico no Brasil. O incidente foi detectado na última quarta-feira (25) e levou à adoção de medidas de contenção e proteção dos sistemas da companhia. Segundo a empresa, as informações acessadas incluem Cadastro de Pess",
+      "data": "2026-11-29",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/pluxee-cancela-cartoes-virtuais-apos-incidente-de-seguranca",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "agenciabrasil-economia",
+        "secao": "economia",
+        "texto": "A Pluxee, empresa responsável pela administração de benefícios como vale-refeição e vale-alimentação, anunciou neste domingo (29) ter cancelado preventivamente parte dos cartões virtuais de seus usuários após identificar um acesso não autorizado a uma parcela de seu ambiente tecnológico no Brasil. O incidente foi detectado na última quarta-feira (25) e levou à adoção de medidas de contenção e proteção dos sistemas da companhia. Segundo a empresa, as informações acessadas incluem Cadastro de Pessoas Físicas (CPF), nome do titular e número do cartão. A companhia afirma, no entanto, que não houve acesso a senhas, dados biométricos ou credenciais de autenticação dos usuários. Em comunicado aos clientes, a Pluxee informou que identificou um acesso indevido a parte de sua infraestrutura tecnológica e acionou imediatamente os protocolos de segurança. Como medida preventiva, a empresa cancelou cartões virtuais potencialmente afetados, reforçou o monitoramento dos sistemas e suspendeu temporariamente algumas operações em plataformas digitais parceiras. A companhia afirma que os serviços já foram restabelecidos. “Não identificamos transações indevidas ou tentativas de fraude relacionadas ao ocorrido”, informou a empresa em comunicado emitido em seu site . O cancelamento afetou apenas os cartões virtuais. Os saldos dos benefícios permanecem preservados, os créditos continuam sendo disponibilizados normalmente e os cartões físicos seguiram funcionando sem alterações. Para voltar a fazer compras em ambientes digitais, os usuários precisam emitir um novo cartão virtual pelo aplicativo da empresa e atualizar as informações de pagamento nos serviços em que o cartão anterior estava cadastrado. Dados expostos Dados preservados A empresa informou que a decisão serviu como uma medida de precaução e não significa necessariamente que todos os titulares atingidos tiveram seus dados comprometidos. “O cancelamento do cartão virtual foi adotado como medida preventiva e de precaução e não significa, necessariamente, que os dados de seu titular tenham sido comprometidos”, afirmou a companhia no comunicado. A Pluxee também informou ter comunicado o incidente à Autoridade Nacional de Proteção de Dados (ANPD) e orientou os usuários a redobrarem a atenção contra possíveis tentativas de golpe. A recomendação é desconfiar de mensagens, e-mails e ligações suspeitas e evitar acessar links desconhecidos. “A Pluxee nunca solicita senhas ou códigos de segurança por mensagens ou ligações”, ressaltou a empresa. Em caso de dúvidas, a companhia pede que os clientes entrem em contato pela central de atendimento (3003-5083), disponível 24 horas por dia, sete dias por semana. O número vale para todas as localidades do Brasil."
+      }
+    },
+    {
+      "id": "imprensa:cartacapital:3b8cf9741060",
+      "fonte": "imprensa:cartacapital",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "‘Não aceitamos anistia’, afirma presidente do PT",
+      "ementa": "Edinho Silva foi às redes sociais em meio a especulações sobre encontro entre Lula e Valdemar da Costa Neto na próxima semana",
+      "data": "2026-11-29",
+      "url": "https://www.cartacapital.com.br/politica/nao-aceitamos-anistia-afirma-presidente-do-pt/",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "cartacapital",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:g1-amazonas:4e00813a3925",
+      "fonte": "imprensa:g1-amazonas",
+      "nivel": "estadual",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Prefeitura de Manaus mantém escolas, Parque Cidade da Criança e complexos de educação especial fechados nesta segunda devido à qualidade do ar",
+      "ementa": "Aulas voltam a ser suspensas em Manaus Eliana Nascimento/ g1 AM As aulas da rede municipal de ensino de Manaus continuarão suspensas nesta segunda-feira (30), devido à péssima qualidade do ar na capital, de acordo com a Prefeitura. A medida também vale para o Parque Cidade da Criança e para os Complexos Municipais de Educação Especial (CMEEs) Yumi Odani e Delano Almeida. A decisão foi anunciada pela Secretaria Municipal de Educação (Semed). Em nota, a pasta informou que a suspensão tem como obje",
+      "data": "2026-11-29",
+      "url": "https://g1.globo.com/am/amazonas/noticia/2026/11/29/prefeitura-de-manaus-mantem-escolas-parque-cidade-da-crianca-e-complexos-de-educacao-especial-fechados-nesta-segunda-devido-a-qualidade-do-ar.ghtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "g1-amazonas",
+        "secao": "amazonas"
+      }
+    },
+    {
+      "id": "imprensa:acritica:2a7b3853df43",
+      "fonte": "imprensa:acritica",
+      "nivel": "estadual",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Entenda as mudanças no rotativo do cartão de crédito",
+      "ementa": "Quem recorre frequentemente à modalidade terá redução de limites",
+      "data": "2026-11-29",
+      "url": "https://www.acritica.com/economia/entenda-as-mudancas-no-rotativo-do-cartao-de-credito/",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "acritica",
+        "secao": "amazonas"
+      }
+    },
+    {
+      "id": "imprensa:emtempo:143c928bd0af",
+      "fonte": "imprensa:emtempo",
+      "nivel": "estadual",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Omar Aziz quer unir governos do Norte e Lula contra queimadas e fumaça na Amazônia",
+      "ementa": "O governador eleito do Amazonas, senador Omar Aziz, intensificou as articulações políticas para enfrentar as queimadas e a fumaça na Amazônia. A proposta é reunir governos estaduais e o Palácio do Planalto em uma estratégia conjunta de prevenção e combate aos incêndios florestais. Para isso, Omar já conversou com quatro governadores da região Norte e […] O post Omar Aziz quer unir governos do Norte e Lula contra queimadas e fumaça na Amazônia apareceu primeiro em Portal Em Tempo .",
+      "data": "2026-11-29",
+      "url": "https://emtempo.com.br/614054/politica/omar-aziz-quer-unir-governos-do-norte-e-lula-contra-queimadas-e-fumaca-na-amazonia/",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "emtempo",
+        "secao": "amazonas"
+      }
+    },
+    {
+      "id": "imprensa:agenciasenado:4642c8ca5b8b",
+      "fonte": "imprensa:agenciasenado",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Morre Eunício Oliveira, ex-presidente do Senado, aos 74 anos",
+      "ementa": "O deputado federal Eunício Oliveira (MDB-CE), que foi presidente do Senado e do Congresso Nacional de 2017 a 2019, morreu neste domingo (29), em Brasília, aos 74 anos. Segundo a assessoria do parlamentar, nos últimos meses ele fazia um longo tratamento contra leucemia e mielodisplasia. Eunício será velado no Salão Negro do Congresso Nacional. O presidente do Senado, Davi Alcolumbre, anunciou que vai decretar três dias de luto oficial na Casa. Em nota, Davi lembrou que conviveu com Eunício no Sen",
+      "data": "2026-11-29",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/11/29/morre-eunicio-oliveira-ex-presidente-do-senado-aos-74-anos",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "agenciasenado",
+        "secao": "politica",
+        "texto": "Compartilhe este conteúdo no Whatsapp Compartilhe este conteúdo no Facebook Compartilhe este conteúdo no X Compartilhe este conteúdo no Telegram Compartilhe este conteúdo no Linkedin Da Agência Senado | 29/11/2026, 22h08 O deputado federal Eunício Oliveira (MDB-CE), que foi presidente do Senado e do Congresso Nacional de 2017 a 2019, morreu neste domingo (29), em Brasília, aos 74 anos. Segundo a assessoria do parlamentar, nos últimos meses ele fazia um longo tratamento contra leucemia e mielodisplasia. Eunício será velado no Salão Negro do Congresso Nacional. O presidente do Senado, Davi Alcolumbre, anunciou que vai decretar três dias de luto oficial na Casa. Em nota, Davi lembrou que conviveu com Eunício no Senado e o sucedeu na Presidência. “Era um homem firme, trabalhador e muito respeitado. Ao longo de sua trajetória, Eunício honrou a confiança do povo cearense”, afirmou. O presidente do Senado também se solidarizou com a esposa de Eunício, Mônica, e com os filhos, os netos e os demais familiares, além dos amigos e do povo cearense. O líder do MDB no Senado, Eduardo Braga (AM), classificou Eunício como “um dos principais quadros públicos de sua geração”. Para ele, o ex-senador teve papel decisivo em momentos de crise. “Foi um articulador de palavra honrada, que atuou nos bastidores para preservar as instituições e construir soluções nos momentos mais difíceis da vida nacional”, declarou Braga em nota. O gabinete do deputado destacou a capacidade de diálogo e o compromisso com a população mais vulnerável. A nota lembra ainda que Eunício presidiu o diretório estadual do MDB no Ceará e integrou a Executiva Nacional do partido. Segundo a assessoria, mais informações serão divulgadas oportunamente. Nascido em 30 de setembro de 1952, em Lavras da Mangabeira (CE), Eunício Lopes de Oliveira construiu carreira como empresário antes de entrar na política. Exerceu quatro mandatos de deputado federal e foi ministro das Comunicações no primeiro governo Lula. Eleito senador em 2010, liderou a bancada do MDB, presidiu a Comissão de Constituição e Justiça (CCJ) e comandou o Senado e o Congresso no biênio 2017–2018. Voltou à Câmara dos Deputados em 2023. Agência Senado (Reprodução autorizada mediante citação da Agência Senado) MAIS NOTÍCIAS SOBRE: Presidência do Senado Senador Davi Alcolumbre Senador Eduardo Braga IMPRIMIR Quer receber notificações do portal Senado Notícias?"
+      }
+    },
+    {
+      "id": "imprensa:g1:248dea4169fd",
+      "fonte": "imprensa:g1",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Trama golpista: Decisão do STF sobre Lei da Dosimetria pode beneficiar 455 condenados por crimes graves",
+      "ementa": "O Supremo Tribunal Federal (STF) deve começar a julgar na sexta-feira (4) a validade da Lei da Dosimetria, que pode abrir caminho para a redução das penas do ex-presidente Jair Bolsonaro e de condenados pelos ataques de 8 de janeiro de 2023. Ministros avaliam de forma reservada que a tendência é que a norma seja confirmada pela maioria da Corte, podendo sofrer ajustes pontuais. Com isso, cerca de 455 condenados pelos atos antidemocráticos de 8 de janeiro de 2023 e pela tentativa de golpe de esta",
+      "data": "2026-11-29",
+      "url": "https://g1.globo.com/politica/noticia/2026/11/29/trama-golpista-decisao-do-stf-sobre-lei-da-dosimetria-pode-beneficiar-455-condenados-por-crimes-graves.ghtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "g1",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:g1-economia:a204314d05a6",
+      "fonte": "imprensa:g1-economia",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Fachin chama de 'inadequada' possibilidade de indicar a Lula nomes para compor o STF",
+      "ementa": "Sessão plenária do STF. Em destaque na foto, Edson Fachin, presidente do STF Alejandro Zambrana/STF O presidente do Supremo Tribunal Federal (STF), Edson Fachin, afirmou neste domingo (29) que considera inadequada a participação do presidente da Corte na escolha de nomes para indicação ao STF pelo presidente da República. Em declaração ao blog, Fachin afirmou considerar que a consulta fere a separação de poderes. “Tal prática contraria um princípio republicano basilar consagrado na Constituição:",
+      "data": "2026-11-29",
+      "url": "https://g1.globo.com/economia/blog/ana-flor/post/2026/11/29/fachin-chama-de-inadequada-possibilidade-de-indicar-a-lula-nomes-para-compor-o-stf.ghtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "g1-economia",
+        "secao": "economia"
+      }
+    },
+    {
+      "id": "imprensa:folha:dbba6ff062a8",
+      "fonte": "imprensa:folha",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "STF põe em xeque imunidade parlamentar e ensaia flexibilizar proteção a discursos no Congresso",
+      "ementa": "Os embates com o bolsonarismo levaram o STF (Supremo Tribunal Federal) a flexibilizar a interpretação da Constituição para viabilizar a punição de parlamentares. Leia mais (11/29/2026 - 23h00)",
+      "data": "2026-11-29",
+      "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/stf-poe-em-xeque-imunidade-parlamentar-e-ensaia-flexibilizar-protecao-a-discursos-no-congresso.shtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "folha",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:estadao:ba27f5c0f308",
+      "fonte": "imprensa:estadao",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Morre Eunício Oliveira, deputado federal e ex-presidente do Senado",
+      "ementa": "",
+      "data": "2026-11-29",
+      "url": "https://www.estadao.com.br/politica/morre-eunicio-oliveira-deputado-federal-e-ex-presidente-do-senado/",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "estadao",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:gazetadopovo:53a12d57a415",
+      "fonte": "imprensa:gazetadopovo",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Como era a relação de amizade de ex-sócio de Vorcaro e ex-líder de Lula",
+      "ementa": "Prisão de Augusto Lima, ex-sócio de Daniel Vorcaro, reacende questionamentos sobre a proximidade com o senador petista. Leia na Gazeta do Povo.",
+      "data": "2026-11-29",
+      "url": "https://www.gazetadopovo.com.br/republica/como-era-relacao-amizade-ex-socio-vorcaro-ex-lider-lula/",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "gazetadopovo",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:oeste:72fc0d209ab3",
+      "fonte": "imprensa:oeste",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Morre Eunício Oliveira, ex-presidente do Senado, aos 74 anos",
+      "ementa": "O deputado federal e ex-presidente do Senado Eunício Oliveira (MDB-CE) morreu neste domingo, 29, aos 74 anos. A informação foi confirmada pela Revista Oeste por fontes ligadas ao MDB e a familiares do político. A morte teria ocorrido em Brasília. Oliveira presidiu o Senado Federal e o Congresso Nacional entre 2017 e 2019, durante o governo do ex-presidente Michel Temer (MDB). Leia também: \"Valdemar cancela reunião com Lula depois de exposição das articulações com o PT\" O parlamentar também coman",
+      "data": "2026-11-29",
+      "url": "https://revistaoeste.com/politica/morre-eunicio-oliveira-ex-presidente-do-senado-aos-74-anos/",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "oeste",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:agenciabrasil-economia:94f23c20e2a1",
+      "fonte": "imprensa:agenciabrasil-economia",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Entenda as mudanças no rotativo do cartão de crédito",
+      "ementa": "Uma das modalidades de crédito que endivida os brasileiros passará por mudanças no próximo ano. A partir de julho de 2027, os clientes que recorrem repetidamente ao rotativo terão redução gradual dos limites dos cartões de crédito . A medida integra um pacote anunciado na última quarta-feira (25) pelo Conselho Monetário Nacional (CMN) e pelo Banco Central (BC) para segurar o superendividamento das famílias. O pacote também restringe a concessão de novos empréstimos a consumidores com dificuldade",
+      "data": "2026-11-29",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/entenda-mudancas-no-rotativo-do-cartao-de-credito",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "agenciabrasil-economia",
+        "secao": "economia",
+        "texto": "Uma das modalidades de crédito que endivida os brasileiros passará por mudanças no próximo ano. A partir de julho de 2027, os clientes que recorrem repetidamente ao rotativo terão redução gradual dos limites dos cartões de crédito . A medida integra um pacote anunciado na última quarta-feira (25) pelo Conselho Monetário Nacional (CMN) e pelo Banco Central (BC) para segurar o superendividamento das famílias. O pacote também restringe a concessão de novos empréstimos a consumidores com dificuldades financeiras e amplia a proteção na contratação e na transferência de dívidas. As instituições financeiras deverão reduzir gradualmente os limites dos cartões de clientes que, nos últimos seis meses, deixarem de pagar integralmente três ou mais faturas, em meses diferentes, e recorrerem ao crédito rotativo. A medida busca evitar o acúmulo de dívidas em uma das modalidades de crédito mais caras do mercado. A diminuição deverá seguir critérios definidos pelas instituições financeiras e previstos nos contratos. Os bancos também terão de avisar os clientes previamente. A análise deverá considerar os cartões e as dívidas do consumidor em todo o sistema financeiro, e não apenas as operações mantidas em uma única instituição. A redução poderá ser interrompida quando o consumidor: • pagar integralmente seis faturas consecutivas; • quitar toda a dívida contraída no rotativo. A regra busca incentivar a regularização das faturas e evitar que o uso frequente do crédito comprometa ainda mais a renda do consumidor. As instituições financeiras terão restrições para conceder novos empréstimos sem garantia a consumidores em situação de maior vulnerabilidade financeira. A medida será aplicada a clientes com dívidas em atraso há 90 dias ou mais em operações sem garantia, ou que apresentem sinais claros de incapacidade de pagamento. Nesses casos, os bancos não poderão ampliar a exposição ao risco por meio de novos empréstimos sem garantia. Continuarão permitidas operações como: • crédito com garantias reais suficientes; • crédito consignado; • modalidade especial com juros reduzidos prevista em lei; • pperações relacionadas à recuperação judicial ou extrajudicial. Também serão autorizadas renegociações, portabilidade e substituição da dívida por condições mais vantajosas. As novas regras determinam que a formalização de empréstimos e financiamentos ocorra pelos canais das instituições financeiras. As ofertas poderão continuar sendo feitas por telefone ou aplicativos de mensagens. No entanto, a contratação deverá ser concluída em canais autorizados, como aplicativos oficiais, internet banking ou atendimento presencial autorizado. Os bancos também deverão confirmar a identidade do cliente e registrar sua concordância com a operação. O pacote estabelece medidas de proteção para consumidores cujos empréstimos e financiamentos sejam vendidos a fundos de investimento, securitizadoras ou outros compradores fora do Sistema Financeiro Nacional. A transferência da dívida não poderá reduzir os direitos do cliente. A instituição que concedeu originalmente o crédito continuará responsável pelo atendimento e, em última instância, pela prestação de informações sobre: • saldo devedor e pagamentos realizados; • juros e demais encargos; • antecipação da quitação; • portabilidade e quitação da dívida. Também serão estabelecidos prazos mínimos para a transferência dos créditos e exigências para que a instituição vendedora mantenha parte da exposição ao risco. Os bancos deverão aprimorar os mecanismos de avaliação de risco , considerando o nível de endividamento e a capacidade de pagamento de pessoas físicas e jurídicas durante todo o ciclo do crédito. Outra proposta prevê a padronização do Comprometimento Financeiro Individual (CFI), indicador que mede quanto da capacidade mensal de pagamento de uma pessoa está comprometida com dívidas e outras obrigações financeiras. A iniciativa busca uniformizar os cálculos entre instituições e facilitar a identificação de consumidores em"
+      }
+    },
+    {
+      "id": "imprensa:cartacapital:30469aaa34db",
+      "fonte": "imprensa:cartacapital",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Lula promete mais investimentos em educação no novo mandato",
+      "ementa": "O petista citou a mobilização dos estudantes na campanha que o levou à reeleição",
+      "data": "2026-11-29",
+      "url": "https://www.cartacapital.com.br/politica/lula-promete-mais-investimentos-em-educacao-no-novo-mandato/",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "cartacapital",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:g1-amazonas:f7dff56e35ee",
+      "fonte": "imprensa:g1-amazonas",
+      "nivel": "estadual",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Mais de 5 toneladas de tambaqui são apreendidas em embarcação no interior do Amazonas",
+      "ementa": "Mais de 5 toneladas de tambaqui são apreendidas em embarcação no interior do Amazonas Foto: Reprodução/Rede Amazônica Mais de 5,3 toneladas de tambaqui foram apreendidas pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama) em uma embarcação ancorada no porto de Tefé, no interior do Amazonas. A ação ocorreu durante uma fiscalização realizada no fim de semana. O pescado está no período de defeso e apresentava irregularidades na documentação de armazenamento. O prop",
+      "data": "2026-11-29",
+      "url": "https://g1.globo.com/am/amazonas/noticia/2026/11/29/mais-de-5-toneladas-de-tambaqui-sao-apreendidas-em-embarcacao-no-interior-do-amazonas.ghtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "g1-amazonas",
+        "secao": "amazonas"
+      }
+    },
+    {
+      "id": "imprensa:acritica:344ad94bc4c5",
+      "fonte": "imprensa:acritica",
+      "nivel": "estadual",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Mega-Sena acumula, e próximo prêmio será de R$ 88 milhões",
+      "ementa": "Dezenas sorteadas são: 03 - 29 - 30 - 39 - 44 - 51",
+      "data": "2026-11-29",
+      "url": "https://www.acritica.com/geral/mega-sena-acumula-e-proximo-premio-sera-de-r-88-milhoes/",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "acritica",
+        "secao": "amazonas"
+      }
+    },
+    {
+      "id": "imprensa:g1:341b157ed2db",
+      "fonte": "imprensa:g1",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Maioridade penal: Congresso já teve mais de 50 propostas sobre o tema desde 1988",
+      "ementa": "A proposta de redução da maioridade penal, que deve ser analisada nesta semana pela Câmara dos Deputados, não é uma novidade na história do Congresso. Desde a promulgação da Constituição de 1988, ao menos 59 projetos sobre o tema foram apresentados na Câmara e no Senado sobre o tema. Os projetos previam propostas de redução da idade penal para até 12 anos e até atribuição aos juízes para determinar a maturidade do autor do crime. Levantamento feito pela TV Globo e pelo g1 mostra que a primeira t",
+      "data": "2026-11-29",
+      "url": "https://g1.globo.com/politica/noticia/2026/11/29/maioridade-penal-congresso-ja-teve-mais-de-50-propostas-sobre-o-tema-desde-1988.ghtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "g1",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:g1-economia:04a3a88dc0d9",
+      "fonte": "imprensa:g1-economia",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Mega-Sena 3092 acumula e prêmio vai a R$ 88 milhões; confira os números sorteados",
+      "ementa": "Mega-Sena, concurso 3092: confira os números sorteados O sorteio do concurso 3.092 da Mega-Sena foi realizado na manhã deste domingo (29), em São Paulo. O prêmio para as apostas que acertassem as seis dezenas era estimado em R$ 82 milhões. Nenhuma aposta levou a faixa principal, e o prêmio acumulou. A estimativa para o próximo sorteio, na terça-feira (1º), é de R$ 88 milhões. 📱Favorite o g1 no Google e acompanhe as principais notícias do dia Clique aqui para seguir o canal de Loterias do g1 no W",
+      "data": "2026-11-29",
+      "url": "https://g1.globo.com/loterias/mega-sena/noticia/2026/11/29/mega-sena-concurso-3092-confira-os-numeros-sorteados.ghtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "g1-economia",
+        "secao": "economia"
+      }
+    },
+    {
+      "id": "imprensa:folha:1b93a93058b7",
+      "fonte": "imprensa:folha",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Pedido de desculpas por perseguição a jornalista morto no Ceará chega à família após 77 anos",
+      "ementa": "Stenka do Amaral Calado tinha oito anos quando o pai, o jornalista Jaime Calado, foi assassinado a tiros, em 29 de julho de 1949, no hall do Theatro José de Alencar, durante a visita de Plínio Salgado a Fortaleza . Leia mais (11/29/2026 - 23h00)",
+      "data": "2026-11-29",
+      "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/pedido-de-desculpas-por-perseguicao-a-jornalista-morto-no-ceara-chega-a-familia-apos-77-anos.shtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "folha",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:estadao:c32375d2f351",
+      "fonte": "imprensa:estadao",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Presidente do PL cancela encontro com Lula alegando ‘distorção deliberada do próposito da reunião’",
+      "ementa": "",
+      "data": "2026-11-29",
+      "url": "https://www.estadao.com.br/politica/presidente-do-pl-cancela-encontro-com-lula-alegando-distorcao-deliberada-do-proposito-da-reuniao/",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "estadao",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:gazetadopovo:ed0058906394",
+      "fonte": "imprensa:gazetadopovo",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Michelle Bolsonaro define rumos da direita na disputa pela presidência do Senado",
+      "ementa": "Michelle Bolsonaro é peça-chave na disputa pela presidência do Senado entre Marinho e Tereza Cristina. Veja como o apoio dela impacta a direita contra Alcolumbre.",
+      "data": "2026-11-29",
+      "url": "https://www.gazetadopovo.com.br/republica/michelle-bolsonaro-define-rumos-da-direita-na-disputa-pela-presidencia-do-senado/",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "gazetadopovo",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:cartacapital:654adec86beb",
+      "fonte": "imprensa:cartacapital",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Valdemar da Costa Neto afirma que vai se reunir com Lula para discutir anistia a golpistas",
+      "ementa": "O encontro acontecerá na próxima terça-feira, segundo o presidente do PL, partido de Jair Bolsonaro",
+      "data": "2026-11-29",
+      "url": "https://www.cartacapital.com.br/politica/valdemar-da-costa-neto-afirma-que-vai-se-reunir-com-lula-para-discutir-anistia-a-golpistas/",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "cartacapital",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:g1-amazonas:1ec09f595cdf",
+      "fonte": "imprensa:g1-amazonas",
+      "nivel": "estadual",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Contas de água atrasadas da Cosama podem ser negociadas com até 100% de desconto no AM; veja como",
+      "ementa": "Clientes da Cosama podem renegociar contas atrasadas com descontos de até 100% no AM Fotos: Reprodução/Cosama Quem tem contas de água atrasadas no Amazonas poderá aproveitar descontos de até 100% em juros e multas para negociar a dívida com a Cosama a partir de terça-feira (1º). A campanha “Ano Novo, Dívida Zero! Fique em dia com a Cosama” oferece ainda parcelamento em até 48 vezes, sem necessidade de agendamento. As condições são válidas até 31 de dezembro, nas 16 agências da companhia em 15 mu",
+      "data": "2026-11-29",
+      "url": "https://g1.globo.com/am/amazonas/utilidade-publica/noticia/2026/11/29/contas-de-agua-atrasadas-da-cosama-podem-ser-negociadas-com-ate-100percent-de-desconto-no-am-veja-como.ghtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "g1-amazonas",
+        "secao": "amazonas"
+      }
+    },
+    {
+      "id": "imprensa:acritica:cafd5a4975af",
+      "fonte": "imprensa:acritica",
+      "nivel": "estadual",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Justiça mantém prisão preventiva do atacante David Corrêa, do Vasco",
+      "ementa": "Jogador do Vasco é suspeito de oferecer propina para testemunhas",
+      "data": "2026-11-29",
+      "url": "https://www.acritica.com/policia/justica-mantem-prisao-preventiva-do-atacante-david-correa-do-vasco/",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "acritica",
+        "secao": "amazonas"
+      }
+    },
+    {
+      "id": "imprensa:g1:2f3892180cee",
+      "fonte": "imprensa:g1",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Valdemar cancela reunião com Lula e diz que PL não fará parte da base do governo",
+      "ementa": "O presidente nacional do PL, Valdemar Costa Neto Beto Barata/PL/Divulgação O presidente nacional do PL, Valdemar Costa Neto, anunciou ao blog neste domingo (29) o cancelamento da reunião com o presidente Luiz Inácio Lula da Silva, prevista para terça-feira (1º), às 16h, no Palácio do Planalto. Em nota oficial, Valdemar acusou integrantes do PT de distorcerem o objetivo do encontro, que, segundo ele, seria exclusivamente discutir a anistia aos condenados pela tentativa de golpe de Estado, incluin",
+      "data": "2026-11-29",
+      "url": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/29/valdemar-cancela-reuniao-com-lula-e-diz-que-pl-nao-fara-parte-da-base-do-governo.ghtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "g1",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:g1-economia:c881b06c70b9",
+      "fonte": "imprensa:g1-economia",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Prazo para renegociar dívidas com Ibama termina em 30 de novembro",
+      "ementa": "Servidor do Ibama Divulgação/Ibama Termina na segunda-feira (30) o prazo para renegociar dívidas com o Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama) em todo o país. A medida vale para débitos de até R$ 97 mil — o equivalente a 60 salários mínimos — e oferece descontos de até 50% ou parcelamento em até 60 meses. Podem aderir ao programa pessoas físicas, microempresas e empresas de pequeno porte. A regra abrange multas ambientais ou cobranças administrativas que ",
+      "data": "2026-11-29",
+      "url": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/11/29/prazo-para-renegociar-dividas-com-ibama-termina-em-30-de-novembro.ghtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "g1-economia",
+        "secao": "economia"
+      }
+    },
+    {
+      "id": "imprensa:folha:aaa665b08dde",
+      "fonte": "imprensa:folha",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Morre o deputado Eunício Oliveira, que presidiu o Senado e foi ministro de Lula",
+      "ementa": "Morreu neste domingo (29) aos 74 anos o deputado federal Eunício Oliveira (MDB-CE), que foi presidente do Senado Federal e ministro das Comunicações. Leia mais (11/29/2026 - 21h59)",
+      "data": "2026-11-29",
+      "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/morre-o-deputado-eunicio-oliveira-que-presidiu-o-senado-e-foi-ministro-de-lula.shtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "folha",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:estadao:7c84969b40e0",
+      "fonte": "imprensa:estadao",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Associação critica fala de Lula sobre FHC: ‘Quem vive com demência não é morto-vivo’",
+      "ementa": "",
+      "data": "2026-11-29",
+      "url": "https://www.estadao.com.br/politica/associacao-critica-fala-de-lula-sobre-fhc-quem-vive-com-demencia-nao-e-morto-vivo/",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "estadao",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:gazetadopovo:5f595a5ba59f",
+      "fonte": "imprensa:gazetadopovo",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Valdemar cancela reunião com Lula sobre anistia e reafirma PL na oposição",
+      "ementa": "O presidente do PL, Valdemar Costa Neto, cancelou reunião com Lula sobre anistia. Ele acusa petistas de distorcer a pauta.",
+      "data": "2026-11-29",
+      "url": "https://www.gazetadopovo.com.br/republica/valdemar-cancela-reuniao-com-lula-sobre-anistia-e-reafirma-pl-na-oposicao/",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "gazetadopovo",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:g1-amazonas:fc941d50eb97",
+      "fonte": "imprensa:g1-amazonas",
+      "nivel": "estadual",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Pará 'não quer ajuda de ninguém' no combate a incêndios, diz vice-governador do Amazonas",
+      "ementa": "Pará 'não quer ajuda de ninguém' no combate a incêndios, diz vice-governador do Amazonas O vice-governador do Amazonas, Serafim de Corrêa, afirmou neste domingo (29) que o Governo do Pará recusou apoiar as ações do governo federal em ações de combate a incêndios na região. A declaração foi feita durante uma coletiva de imprensa no Centro Integrado de Comando e Controle do Amazonas (CICC), em Manaus. A fala ocorreu depois que o governo do Amazonas acionou o Supremo Tribunal Federal (STF) para ped",
+      "data": "2026-11-29",
+      "url": "https://g1.globo.com/am/amazonas/noticia/2026/11/29/para-nao-quer-ajuda-de-ninguem-no-combate-a-incendios-diz-vice-governador-do-am.ghtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "g1-amazonas",
+        "secao": "amazonas"
+      }
+    },
+    {
+      "id": "imprensa:acritica:4995b75cb397",
+      "fonte": "imprensa:acritica",
+      "nivel": "estadual",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Manaus troca alerta de fumaça por avisos de alagamentos após chuvas",
+      "ementa": "Em pouco mais de 24 horas, a capital passou de níveis elevados de poluição do ar a riscos de alagamentos e deslizamentos; previsão indica mais chuva nesta segunda-feira (30)",
+      "data": "2026-11-29",
+      "url": "https://www.acritica.com/manaus/manaus-troca-alerta-de-fumaca-por-avisos-de-alagamentos-apos-chuvas/",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "acritica",
+        "secao": "amazonas"
+      }
+    },
+    {
+      "id": "imprensa:g1:a204314d05a6",
+      "fonte": "imprensa:g1",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Fachin chama de 'inadequada' possibilidade de indicar a Lula nomes para compor o STF",
+      "ementa": "Sessão plenária do STF. Em destaque na foto, Edson Fachin, presidente do STF Alejandro Zambrana/STF O presidente do Supremo Tribunal Federal (STF), Edson Fachin, afirmou neste domingo (29) que considera inadequada a participação do presidente da Corte na escolha de nomes para indicação ao STF pelo presidente da República. Em declaração ao blog, Fachin afirmou considerar que a consulta fere a separação de poderes. “Tal prática contraria um princípio republicano basilar consagrado na Constituição:",
+      "data": "2026-11-29",
+      "url": "https://g1.globo.com/economia/blog/ana-flor/post/2026/11/29/fachin-chama-de-inadequada-possibilidade-de-indicar-a-lula-nomes-para-compor-o-stf.ghtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "g1",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:g1-economia:2a81a8bdf2dc",
+      "fonte": "imprensa:g1-economia",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Viajantes relaxam e contemplam a beleza de cachoeiras do oeste paulista",
+      "ementa": "Viajantes relaxam e contemplam a beleza de cachoeiras do oeste paulista Nosso Campo Em Iepê (SP), uma cachoeira escondida entre plantações de soja atrai turistas que buscam tranquilidade e beleza rural. Mensalmente, 400 visitantes passam pela queda d'água. O município é referência no turismo rural e, com a temporada de férias se aproximando, as propriedades rurais fazem sucesso por conta das cachoeiras, mas com número de visitantes limitado. Com passeios guiados, o ambiente atrai grupos de todas",
+      "data": "2026-11-29",
+      "url": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/11/29/viajantes-relaxam-e-contemplam-a-beleza-de-cachoeiras-do-oeste-paulista.ghtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "g1-economia",
+        "secao": "economia"
+      }
+    },
+    {
+      "id": "imprensa:folha:5a9885549de5",
+      "fonte": "imprensa:folha",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "PT terá comando moderado na bancada da Câmara após dois líderes de alas à esquerda",
+      "ementa": "Após dois líderes consecutivos ligados às alas mais de esquerda do PT , a bancada do partido na Câmara dos Deputados deve ter um representante da corrente moderada no comando. Leia mais (11/29/2026 - 18h00)",
+      "data": "2026-11-29",
+      "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/pt-tera-comando-moderado-na-bancada-da-camara-apos-dois-lideres-de-alas-a-esquerda.shtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "folha",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:estadao:6d403b61a4e5",
+      "fonte": "imprensa:estadao",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Fachin diz ser inadequado que presidente do STF indique nomes para a Corte a Lula",
+      "ementa": "",
+      "data": "2026-11-29",
+      "url": "https://www.estadao.com.br/politica/fachin-diz-ser-inadequado-que-presidente-do-stf-indique-nomes-para-a-corte-a-lula/",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "estadao",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:gazetadopovo:fb31c3d8e594",
+      "fonte": "imprensa:gazetadopovo",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Do que a senadora Tereza Cristina ainda não se deu conta",
+      "ementa": "Alexandre Garcia contesta Tereza Cristina sobre o risco de ruptura institucional: Constituição já foi rasgada várias vezes no Brasil.",
+      "data": "2026-11-29",
+      "url": "https://www.gazetadopovo.com.br/vozes/alexandre-garcia/alexandre-garcia-critica-fala-de-tereza-cristina-sobre-ruptura/",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "gazetadopovo",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:g1-amazonas:3f5b59bd1906",
+      "fonte": "imprensa:g1-amazonas",
+      "nivel": "estadual",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Aulas da rede estadual seguem suspensas em 25 municípios do AM nesta segunda-feira (30)",
+      "ementa": "Aulas da rede estadual seguem suspensas em 25 municípios do AM nesta segunda-feira (30) Foto: Reprodução/Rede Amazônica As aulas da rede estadual de ensino continuam suspensas nesta segunda-feira (30) em 25 municípios do Amazonas. A medida busca proteger a saúde de estudantes e profissionais da educação. A retomada das aulas presenciais dependerá da melhora da qualidade do ar nos municípios, conforme o monitoramento dos órgãos responsáveis. (veja as cidades abaixo) A suspensão segue as orientaçõ",
+      "data": "2026-11-29",
+      "url": "https://g1.globo.com/am/amazonas/noticia/2026/11/29/aulas-da-rede-estadual-seguem-suspensas-em-25-municipios-do-am-nesta-segunda-feira-30.ghtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "g1-amazonas",
+        "secao": "amazonas"
+      }
+    },
+    {
+      "id": "imprensa:acritica:da36dff3693d",
+      "fonte": "imprensa:acritica",
+      "nivel": "estadual",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Caminhada 6-6-6 ajusta horário, duração e regularidade para ‘normalizar’ atividade física",
+      "ementa": "O método consiste em seis minutos de aquecimento, 60 minutos de caminhada e outros seis minutos de desaceleração",
+      "data": "2026-11-29",
+      "url": "https://www.acritica.com/saude/caminhada-6-6-6-ajusta-horario-duracao-e-regularidade-para-normalizar-atividade-fisica/",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "acritica",
+        "secao": "amazonas"
+      }
+    },
+    {
+      "id": "imprensa:g1:3c98490ba12c",
+      "fonte": "imprensa:g1",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Edinho diz que Lula dialoga com todos, mas que anistia a golpistas é inegociável para o PT",
+      "ementa": "O presidente nacional do PT, Edinho Silva. Divulgação Um dia depois de o presidente do PL, Valdemar Costa Neto, confirmar que vai se reunir com o presidente Lula na próxima terça-feira, revelado pelo blog, e afirmar que o principal assunto do encontro será a anistia aos envolvidos nos atos golpistas de 8 de janeiro, o presidente nacional do PT, Edinho Silva, reagiu. Edinho afirmou que Lula e o PT estão dispostos a dialogar com todos os partidos que queiram apoiar o projeto de governo, mas estabe",
+      "data": "2026-11-29",
+      "url": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/29/edinho-diz-que-lula-dialoga-com-todos-mas-que-anistia-a-golpistas-e-inegociavel-para-o-pt.ghtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "g1",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:g1-economia:93b20248fa31",
+      "fonte": "imprensa:g1-economia",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Produtores de abacaxi do noroeste paulista reclamam de baixa margem de lucro",
+      "ementa": "Produtores de abacaxi do noroeste paulista reclamam de baixa margem de lucro Reprodução / TV TEM Agricultores de Guaraçaí (SP), maior polo produtor de abacaxi do estado, enfrentam dificuldades para obter lucro no fim deste ano. Apesar de o município concentrar 70% da produção paulista e ter se destacado em 2025, os produtores não conseguem repassar os custos e recebem pouco pela fruta vendida na roça, enquanto o consumidor paga caro nos mercados. Na propriedade do agricultor e vice-prefeito Antô",
+      "data": "2026-11-29",
+      "url": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/11/29/produtores-de-abacaxi-do-noroeste-paulista-reclamam-de-baixa-margem-de-lucro.ghtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "g1-economia",
+        "secao": "economia"
+      }
+    },
+    {
+      "id": "imprensa:folha:cd3d2c014f77",
+      "fonte": "imprensa:folha",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Federação PSB-PDT enfrenta divergências e disputas internas nos estados",
+      "ementa": "Criada para ser o principal bloco de centro-esquerda do país, a federação entre PSB e PDT enfrenta um cenário de embates locais, com alianças eleitorais distintas, interesses divergentes e disputas por protagonismo nos estados. Leia mais (11/29/2026 - 17h44)",
+      "data": "2026-11-29",
+      "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/federacao-psb-pdt-enfrenta-divergencias-e-disputas-internas-nos-estados.shtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "folha",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:estadao:a390549aa805",
+      "fonte": "imprensa:estadao",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Milton Leite passa mal na prisão, é hospitalizado e retorna ao presídio",
+      "ementa": "",
+      "data": "2026-11-29",
+      "url": "https://www.estadao.com.br/politica/milton-leite-passa-mal-na-prisao-e-hospitalizado-e-retorna-ao-presidio/",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "estadao",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:gazetadopovo:15b2ed3d95a8",
+      "fonte": "imprensa:gazetadopovo",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Decisão de Zanin sobre Cleitinho é precedente que pode salvar Van Hattem no STF",
+      "ementa": "STF rejeitou queixa contra Cleitinho, mas votos contra Van Hattem apontam controvérsia sobre a imunidade parlamentar. Leia na Gazeta do Povo.",
+      "data": "2026-11-29",
+      "url": "https://www.gazetadopovo.com.br/republica/precedente-zanin-cleitinho-pode-livrar-van-hattem-processo-caso-shor/",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "gazetadopovo",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:g1-amazonas:71f3a9c78cca",
+      "fonte": "imprensa:g1-amazonas",
+      "nivel": "estadual",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Piloto de helicóptero morto em confronto com a polícia no Amazonas é enterrado no interior de SP",
+      "ementa": "Leandro tinha 31 anos e morreu baleado em um confronto com policiais no estado de Amazonas Arquivo pessoal t Foi enterrado neste domingo (29), em Dois Córregos (SP), o corpo do piloto de um helicóptero que foi interceptado pela Polícia Militar de Amazonas em Carauari, no interior do estado. A aeronave foi derrubada durante uma troca de tiros entre os suspeitos e a equipe policial na manhã da última terça-feira (24). 📲 Participe do canal do g1 Bauru e Marília no WhatsApp Veja os vídeos que estão ",
+      "data": "2026-11-29",
+      "url": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/11/29/enterro-morto-em-queda-de-helicoptero-durante-confronto-com-a-pm.ghtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "g1-amazonas",
+        "secao": "amazonas"
+      }
+    },
+    {
+      "id": "imprensa:acritica:5e67bc487d3d",
+      "fonte": "imprensa:acritica",
+      "nivel": "estadual",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "“Pará está queimando e a fumaça provocada vem para Manaus”, afirma vice-governador do Amazonas",
+      "ementa": "Segundo Serafim Corrêa, Amazonas possui 'apenas' 85 focos de queimadas",
+      "data": "2026-11-29",
+      "url": "https://www.acritica.com/geral/para-esta-queimando-e-a-fumaca-provocada-bem-para-manaus-afirma-vice-governador-do-amazonas/",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "acritica",
+        "secao": "amazonas"
+      }
+    },
+    {
+      "id": "imprensa:g1:f9a36c8700e0",
+      "fonte": "imprensa:g1",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Lula participa de corrida do MEC e diz que vai continuar investindo em educação no quarto mandato: 'Será o mandato da minha vida'",
+      "ementa": "Lula deve anunciar ministros nos próximos dias O presidente Luiz Inácio Lula da Silva (PT) participou de uma corrida e caminhada do Ministério da Educação (MEC) em Brasília neste domingo (29). Após o evento, o presidente discursou. Ele reafirmou que vai continuar investindo em educação no próximo ano e agradeceu os apoiadores que votaram nele nas eleições. O petista disse ainda que o quarto mandato será o \"mandato de sua vida\". \"Eu quero dizer para vocês que este meu quarto mandato faço questão ",
+      "data": "2026-11-29",
+      "url": "https://g1.globo.com/politica/noticia/2026/11/29/lula-participa-de-corrida-do-mec-e-diz-que-vai-continuar-investindo-em-educacao-no-quarto-mandato-sera-o-mandato-da-minha-vida.ghtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "g1",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:g1-economia:577db4019f68",
+      "fonte": "imprensa:g1-economia",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Mel de aroeira, que pode custa até 60% mais, vira shampoo e é estudado contra bactéria do estômago",
+      "ementa": "Mel de aroeira é estudado por potencial contra bactéria ligada ao câncer de estômago O mel de aroeira pode custar até 60% mais do que outros tipos de mel. A diferença de preço tem uma explicação: o produto tem diversos benefícios. Cientistas da Universidade Estadual de Montes Claros (Unimontes) têm desenvolvido uma série de estudos com o alimento e acreditam que ele pode até ajudar no combate à bactéria H.pylori. Ela vive no estômago e pode causar gastrite, úlcera e, em alguns casos, câncer. 🗒️ ",
+      "data": "2026-11-29",
+      "url": "https://g1.globo.com/economia/agronegocios/globo-rural/noticia/2026/11/29/mel-de-aroeira-que-pode-custa-ate-60percent-mais-vira-shampoo-e-e-estudado-contra-bacteria-do-estomago.ghtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "g1-economia",
+        "secao": "economia"
+      }
+    },
+    {
+      "id": "imprensa:folha:821da48fa1fa",
+      "fonte": "imprensa:folha",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "PL empurra o centrão para Lula",
+      "ementa": "Lula começará o quarto mandato diante de uma Câmara mais conservadora . Ainda assim, o crescimento do PL pode ajudá-lo a montar uma maioria. Leia mais (11/29/2026 - 15h29)",
+      "data": "2026-11-29",
+      "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/lara-mesquita/2026/11/pl-empurra-o-centrao-para-lula.shtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "folha",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:estadao:4a507382c7c4",
+      "fonte": "imprensa:estadao",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Aliados de Tarcísio projetam saída em massa de prefeitos do PSD de Kassab em São Paulo",
+      "ementa": "",
+      "data": "2026-11-29",
+      "url": "https://www.estadao.com.br/politica/aliados-de-tarcisio-projetam-saida-em-massa-de-prefeitos-do-psd-de-kassab-em-sao-paulo/",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "estadao",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:gazetadopovo:fa10f43fdba1",
+      "fonte": "imprensa:gazetadopovo",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Exilado do 8 de Janeiro morre na Argentina após reencontrar a família",
+      "ementa": "Jesildo de Oliveira Lacerda morreu na Argentina poucas horas após reencontrar a família. Morte reacende debate sobre a anistia.",
+      "data": "2026-11-29",
+      "url": "https://www.gazetadopovo.com.br/republica/exilado-do-8-de-janeiro-morre-na-argentina-apos-reencontrar-a-familia/",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "gazetadopovo",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:g1-amazonas:7c76ef9f02ab",
+      "fonte": "imprensa:g1-amazonas",
+      "nivel": "estadual",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Após previsão de corte de 90% na verba para 2027, governador do AM diz que vai rever orçamento para combate às queimadas",
+      "ementa": "Roberto Cidade e Serafim Corrêa durante coletiva de imprensa realizada neste domingo (29), em Manaus. Ronaldo Lima/Rede Amazônica O governador do Amazonas, Roberto Cidade (União Brasil), afirmou neste domingo (29) que vai rever a previsão de recursos destinados ao combate às queimadas no estado em 2027. A declaração ocorre dois dias após a divulgação de uma proposta orçamentária que prevê reduzir em 90% os recursos destinados à política de desenvolvimento sustentável e de prevenção e controle do",
+      "data": "2026-11-29",
+      "url": "https://g1.globo.com/am/amazonas/noticia/2026/11/29/apos-previsao-de-corte-de-90percent-na-verba-para-2027-governador-do-am-diz-que-vai-rever-orcamento-para-combate-as-queimadas.ghtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "g1-amazonas",
+        "secao": "amazonas"
+      }
+    },
+    {
+      "id": "imprensa:acritica:c4e524427118",
+      "fonte": "imprensa:acritica",
+      "nivel": "estadual",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Artilheiro em 2026, lateral David Luís retorna ao Manaus FC para nova temporada",
+      "ementa": "O lateral é o 27º nome confirmado do clube esmeraldino, que se apresenta para a pré-temporada nesta segunda-feira",
+      "data": "2026-11-29",
+      "url": "https://www.acritica.com/esportes/artilheiro-em-2026-lateral-david-luis-retorna-ao-manaus-fc-para-nova-temporada/",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "acritica",
+        "secao": "amazonas"
+      }
+    },
+    {
+      "id": "imprensa:g1:214a689ff213",
+      "fonte": "imprensa:g1",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Associação Brasileira de Alzheimer reage à fala de Lula sobre FHC: 'Pessoa com demência vive e merece viver com dignidade'",
+      "ementa": "Lula comenta saúde de FHC e chama de 'morto-vivo' A Associação Brasileira de Alzheimer (ABRAz) reagiu à declaração do presidente Luiz Inácio Lula da Silva (PT) sobre o estado de saúde do ex-presidente Fernando Henrique Cardoso (FHC), de 95 anos, diagnosticado com Alzheimer em estágio avançado. Em carta aberta divulgada neste sábado (28), a entidade afirmou que pessoas que vivem com demência continuam tendo história, direitos e dignidade, independentemente do estágio da doença. \"Uma pessoa com de",
+      "data": "2026-11-29",
+      "url": "https://g1.globo.com/saude/noticia/2026/11/29/associacao-brasileira-de-alzheimer-reage-a-fala-de-lula-sobre-fhc.ghtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "g1",
+        "secao": "politica"
+      }
+    }
+  ],
+  "mundo": [
+    {
+      "id": "mundo:bbc-brasil:17f747aaef9b",
+      "fonte": "mundo",
+      "nivel": "mundo",
+      "categoria": "mundo",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "O paradoxo de Alberto Núñez Feijóo, o político moderado que precisa da direita radical para virar primeiro-ministro",
+      "ementa": "Feijóo construiu toda a sua trajetória política apresentando-se como um gestor moderado, mas, para obter os votos necessários no Parlamento e ser confirmado como primeiro-ministro, terá de negociar com o Vox, de direita radical.",
+      "data": "2026-11-29",
+      "url": "https://www.bbc.com/portuguese/articles/c8wy5k3n2n4zo?at_medium=RSS&at_campaign=rss",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "bbc-brasil",
+        "organizacao": "BBC"
+      }
+    },
+    {
+      "id": "mundo:dw-brasil:eeccefc59f57",
+      "fonte": "mundo",
+      "nivel": "mundo",
+      "categoria": "mundo",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Direita vence eleição na Espanha e deve decretar fim do governo do socialista Pedro Sánchez",
+      "ementa": "Conservadores do PP lideram contagem e ultradireitista Vox amplia bancada. Juntos, partidos têm cadeiras suficientes para eleger o próximo primeiro-ministro e encerrar governo de esquerda de Sánchez, no poder desde 2018.",
+      "data": "2026-11-29",
+      "url": "https://www.dw.com/pt-br/direita-vence-eleição-na-espanha-e-deve-decretar-fim-do-governo-do-socialista-pedro-sánchez/a-80092874?maca=bra-rss-br-all-1030-rdf",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "dw-brasil",
+        "organizacao": "DW"
+      }
+    },
+    {
+      "id": "mundo:agenciabrasil-internacional:495c14ee43bf",
+      "fonte": "mundo",
+      "nivel": "mundo",
+      "categoria": "mundo",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Direita espanhola vence eleições e pode governar com extrema-direita",
+      "ementa": "Com 94% dos votos apurados, a direita espanhola comemora a vitória nas eleições parlamentares. O Partido Popular, legenda conservadora e de direita liderada por Alberto Núñez Feijóo, alcançou 133 cadeiras no Parlamento, enquanto o Partido Socialista Operário Espanhol (PSOE), do primeiro-ministro Pedro Sánchez, estava em segundo lugar, com 115 eleitos. Notícias relacionadas: Médicos Sem Fronteiras condena ataque que matou 2 funcionários em Gaza. Brasil quer aproximar Mercosul de mercados do Carib",
+      "data": "2026-11-29",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/direita-espanhola-vence-eleicoes-e-pode-governar-com-extrema-direita",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "agenciabrasil-internacional",
+        "organizacao": "Agência Brasil"
+      }
+    },
+    {
+      "id": "mundo:bbc-brasil:90a60376dce2",
+      "fonte": "mundo",
+      "nivel": "mundo",
+      "categoria": "mundo",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Como a imprensa sensacionalista do século 19 transformou em mito Jack, o Estripador",
+      "ementa": "Os crimes ocorreram em uma Londres marcada pelo surgimento da imprensa sensacionalista, dos pasquins com histórias macabras e dos romances de mistério.",
+      "data": "2026-11-29",
+      "url": "https://www.bbc.com/portuguese/articles/c95y1kn2z2k1o?at_medium=RSS&at_campaign=rss",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "bbc-brasil",
+        "organizacao": "BBC"
+      }
+    },
+    {
+      "id": "mundo:dw-brasil:4b1286431508",
+      "fonte": "mundo",
+      "nivel": "mundo",
+      "categoria": "mundo",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Pela 1ª vez, promotoria de Israel pedirá pena de morte para um palestino com base nova lei",
+      "ementa": "Com base em nova lei criticada por grupos de direitos humanos, promotoria militar informou que pedirá pena capital para palestino acusado de matar colono israelense na Cisjordânia ocupada.",
+      "data": "2026-11-29",
+      "url": "https://www.dw.com/pt-br/pela-1ª-vez-promotoria-de-israel-pedirá-pena-de-morte-para-um-palestino-com-base-nova-lei/a-80092640?maca=bra-rss-br-all-1030-rdf",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "dw-brasil",
+        "organizacao": "DW"
+      }
+    },
+    {
+      "id": "mundo:bbc-brasil:8a91b5c4e68d",
+      "fonte": "mundo",
+      "nivel": "mundo",
+      "categoria": "mundo",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Dois homens em minha vida: como um acidente de carro me ensinou novas formas de amor",
+      "ementa": "Brandon era o amor da adolescência de Kris e seu \"Príncipe Encantado\", mas, quando ele sofreu um acidente automobilístico catastrófico, ela teve que encontrar uma nova forma de amá-lo.",
+      "data": "2026-11-29",
+      "url": "https://www.bbc.com/portuguese/articles/cqwy4nr40wvvo?at_medium=RSS&at_campaign=rss",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "bbc-brasil",
+        "organizacao": "BBC"
+      }
+    },
+    {
+      "id": "mundo:dw-brasil:2f07e35816ac",
+      "fonte": "mundo",
+      "nivel": "mundo",
+      "categoria": "mundo",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Varejistas alemães se frustram com vendas da Black Friday",
+      "ementa": "Pesquisa aponta que maioria dos varejistas da Alemanha ficaram insatisfeitos com volume de vendas da Black Friday e da Black Week. Apenas 23% celebraram resultados.",
+      "data": "2026-11-29",
+      "url": "https://www.dw.com/pt-br/varejistas-alemães-se-frustram-com-vendas-da-black-friday/a-80092054?maca=bra-rss-br-all-1030-rdf",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "dw-brasil",
+        "organizacao": "DW"
+      }
+    },
+    {
+      "id": "mundo:bbc-brasil:12c73ccb65ce",
+      "fonte": "mundo",
+      "nivel": "mundo",
+      "categoria": "mundo",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Por que o caçador que sobreviveu a um ataque de urso e inspirou filme com DiCaprio ainda fascina historiadores",
+      "ementa": "Hugh Glass sobreviveu a um ataque brutal de urso. Sua história foi tema do filme 'O Regresso', ganhador do Oscar.",
+      "data": "2026-11-29",
+      "url": "https://www.bbc.com/portuguese/articles/cw987d8plejzo?at_medium=RSS&at_campaign=rss",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "bbc-brasil",
+        "organizacao": "BBC"
+      }
+    },
+    {
+      "id": "mundo:dw-brasil:f491ac4d19b7",
+      "fonte": "mundo",
+      "nivel": "mundo",
+      "categoria": "mundo",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Ex-coronel é preso por massacre de indígenas na Guatemala nos anos 1980",
+      "ementa": "Militar reformado foi detido por envolvimento na morte de cerca de 400 indígenas guatemaltecos em 1982, durante a longa guerra civil do país.",
+      "data": "2026-11-29",
+      "url": "https://www.dw.com/pt-br/ex-coronel-é-preso-por-massacre-de-indígenas-na-guatemala-nos-anos-1980/a-80091411?maca=bra-rss-br-all-1030-rdf",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "dw-brasil",
+        "organizacao": "DW"
+      }
+    },
+    {
+      "id": "mundo:bbc-brasil:1a070e0f6afe",
+      "fonte": "mundo",
+      "nivel": "mundo",
+      "categoria": "mundo",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "'Últimos na fila': os brasileiros afetados pela crise habitacional espanhola que levou às eleições antecipadas",
+      "ementa": "Problema atinge desproporcionalmente imigrantes e foi agravado por quebra de empresas do setor em 2007 e pelo boom do turismo e da imigração. Em cinco anos, os preços dos aluguéis no país subiram 45%.",
+      "data": "2026-11-29",
+      "url": "https://www.bbc.com/portuguese/articles/cqly46kx24j4o?at_medium=RSS&at_campaign=rss",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "bbc-brasil",
+        "organizacao": "BBC"
+      }
+    },
+    {
+      "id": "mundo:dw-brasil:f2a3932a0050",
+      "fonte": "mundo",
+      "nivel": "mundo",
+      "categoria": "mundo",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Tentativa de formar governo de unidade fracassa em Israel",
+      "ementa": "Reunião entre Eisenkot e Netanyahu termina sem avanços após premiê propor rodízio na chefia de governo, em manobra vista por opositores como enganosa. Partidos árabes pedem o fim do governo liderado pelo Likud.",
+      "data": "2026-11-29",
+      "url": "https://www.dw.com/pt-br/tentativa-de-formar-governo-de-unidade-fracassa-em-israel/a-80091119?maca=bra-rss-br-all-1030-rdf",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "dw-brasil",
+        "organizacao": "DW"
+      }
+    },
+    {
+      "id": "mundo:bbc-brasil:d272f3948bc0",
+      "fonte": "mundo",
+      "nivel": "mundo",
+      "categoria": "mundo",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Por que fazer refeições com outras pessoas faz tão bem à saúde?",
+      "ementa": "La comensalía, el acto de compartir comidas, puede reducir los riesgos de la depresión y la demencia.",
+      "data": "2026-11-29",
+      "url": "https://www.bbc.com/portuguese/articles/cqx2xrx7p4pko?at_medium=RSS&at_campaign=rss",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "bbc-brasil",
+        "organizacao": "BBC"
+      }
+    },
+    {
+      "id": "mundo:dw-brasil:503a334885ad",
+      "fonte": "mundo",
+      "nivel": "mundo",
+      "categoria": "mundo",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Suíça decide proibir rojões e fogos de artifício barulhentos",
+      "ementa": "Apoiadores da iniciativa destacaram que rojões causavam estresse em animais e afetavam idosos e pessoas com transtornos de ansiedade. Projeto de iniciativa popular recebeu quase 60% dos votos em referendo.",
+      "data": "2026-11-29",
+      "url": "https://www.dw.com/pt-br/suíça-decide-proibir-rojões-e-fogos-de-artifício-barulhentos/a-80090995?maca=bra-rss-br-all-1030-rdf",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "dw-brasil",
+        "organizacao": "DW"
+      }
+    },
+    {
+      "id": "mundo:bbc-world:45b0592a857c",
+      "fonte": "mundo",
+      "nivel": "mundo",
+      "categoria": "mundo",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Musetti leads Italy to fourth straight Davis Cup",
+      "ementa": "Italy extend their extraordinary recent Davis Cup dominance by beating Carlos Alcaraz's Spain in a deciding doubles match to win a fourth successive title.",
+      "data": "2026-11-29",
+      "url": "https://www.bbc.co.uk/sport/tennis/articles/c6174941dke1o?at_medium=RSS&at_campaign=rss",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "bbc-world",
+        "organizacao": "BBC"
+      }
+    },
+    {
+      "id": "mundo:dw-brasil:2a5407415f5a",
+      "fonte": "mundo",
+      "nivel": "mundo",
+      "categoria": "mundo",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Suíça flexibiliza exportação de armas e reabre debate sobre neutralidade",
+      "ementa": "País muda postura histórica alegando pressão gerada pela guerra na Ucrânia. Referendo expõe contraste entre tradições de neutralidade com preocupações de segurança e uma indústria bélica bilionária.",
+      "data": "2026-11-29",
+      "url": "https://www.dw.com/pt-br/suíça-flexibiliza-exportação-de-armas-e-reabre-debate-sobre-neutralidade/a-80090706?maca=bra-rss-br-all-1030-rdf",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "dw-brasil",
+        "organizacao": "DW"
+      }
+    },
+    {
+      "id": "mundo:bbc-world:b817c72d072e",
+      "fonte": "mundo",
+      "nivel": "mundo",
+      "categoria": "mundo",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+      "ementa": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
+      "data": "2026-11-29",
+      "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "bbc-world",
+        "organizacao": "BBC"
+      }
+    },
+    {
+      "id": "mundo:dw-brasil:88e6d0db1674",
+      "fonte": "mundo",
+      "nivel": "mundo",
+      "categoria": "mundo",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Sigla populista de esquerda alemã desafia bloqueio à AfD e aprofunda divisão interna",
+      "ementa": "BSW decide não compor alianças formais com a ultradireita, mas aceita cooperar em \"questões específicas\", decisão que levou à renúncia de dezenas de dirigentes. Líder da legenda se diz contra a \"demonização\" da AfD.",
+      "data": "2026-11-29",
+      "url": "https://www.dw.com/pt-br/sigla-populista-de-esquerda-alemã-desafia-bloqueio-à-afd-e-aprofunda-divisão-interna/a-80089959?maca=bra-rss-br-all-1030-rdf",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "dw-brasil",
+        "organizacao": "DW"
+      }
+    },
+    {
+      "id": "mundo:bbc-world:7978368930d6",
+      "fonte": "mundo",
+      "nivel": "mundo",
+      "categoria": "mundo",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Harry Styles fan injured after falling from balcony at concert",
+      "ementa": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
+      "data": "2026-11-29",
+      "url": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "bbc-world",
+        "organizacao": "BBC"
+      }
+    },
+    {
+      "id": "mundo:dw-brasil:42e494d2f2fb",
+      "fonte": "mundo",
+      "nivel": "mundo",
+      "categoria": "mundo",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Sem poder se consultar com homens, mulheres ficam sem acesso a médicos no Afeganistão",
+      "ementa": "Médicos homens são proibidos de atender mulheres em várias regiões do país. Medida reforça \"apartheid de gênero\" imposto pelo regime fundamentalista.",
+      "data": "2026-11-29",
+      "url": "https://www.dw.com/pt-br/sem-poder-se-consultar-com-homens-mulheres-ficam-sem-acesso-a-médicos-no-afeganistão/a-80057790?maca=bra-rss-br-all-1030-rdf",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "dw-brasil",
+        "organizacao": "DW"
+      }
+    },
+    {
+      "id": "mundo:bbc-world:ed7d5a599c7f",
+      "fonte": "mundo",
+      "nivel": "mundo",
+      "categoria": "mundo",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+      "ementa": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
+      "data": "2026-11-29",
+      "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "bbc-world",
+        "organizacao": "BBC"
+      }
+    },
+    {
+      "id": "mundo:dw-world:e9fdf73475e1",
+      "fonte": "mundo",
+      "nivel": "mundo",
+      "categoria": "mundo",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Informer TV owner Vucicevic arrested: Has the reckoning with Serbia's pro-Vucic media machine begun?",
+      "ementa": "The arrest of media owner Dragan J. Vucicevic raises questions about whether Serbia is holding the people behind the country's pro-Vucic media accountable — or whether this is another political power struggle.",
+      "data": "2026-11-29",
+      "url": "https://www.dw.com/en/informer-tv-owner-vucicevic-arrested-has-the-reckoning-with-serbia-s-pro-vucic-media-machine-begun/a-80074650?maca=en-rss-en-world-4025-rdf",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "dw-world",
+        "organizacao": "DW"
+      }
+    },
+    {
+      "id": "mundo:bbc-world:b9b99290b5a0",
+      "fonte": "mundo",
+      "nivel": "mundo",
+      "categoria": "mundo",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+      "ementa": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
+      "data": "2026-11-29",
+      "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "bbc-world",
+        "organizacao": "BBC"
+      }
+    },
+    {
+      "id": "mundo:dw-world:4da5fda07683",
+      "fonte": "mundo",
+      "nivel": "mundo",
+      "categoria": "mundo",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Kurds in the Middle East: Does 2026 mark the end of all political hopes?",
+      "ementa": "2026 has been a year of political setbacks for the Kurds in their traditional areas of residence. Even in Iraq, they are now facing increasing pressure.",
+      "data": "2026-11-29",
+      "url": "https://www.dw.com/en/kurds-in-the-middle-east-does-2026-mark-the-end-of-all-political-hopes/a-80073867?maca=en-rss-en-world-4025-rdf",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "dw-world",
+        "organizacao": "DW"
+      }
+    },
+    {
+      "id": "mundo:bbc-world:6dead00c43de",
+      "fonte": "mundo",
+      "nivel": "mundo",
+      "categoria": "mundo",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Switzerland votes to ease strict arms export rules",
+      "ementa": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
+      "data": "2026-11-29",
+      "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "bbc-world",
+        "organizacao": "BBC"
+      }
+    },
+    {
+      "id": "mundo:dw-world:ca8dd7cb3dbb",
+      "fonte": "mundo",
+      "nivel": "mundo",
+      "categoria": "mundo",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Why are there so many systems for tracking inequality and deprivation?",
+      "ementa": "President Donald Trump says US poverty is at a record low. Senator Bernie Sanders says it's a global disgrace. Statistics say they're both right. DW looks at how governments and global organizations track poverty.",
+      "data": "2026-11-29",
+      "url": "https://www.dw.com/en/why-are-there-so-many-systems-for-tracking-inequality-and-deprivation/a-80027986?maca=en-rss-en-world-4025-rdf",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "dw-world",
+        "organizacao": "DW"
+      }
+    },
+    {
+      "id": "mundo:bbc-world:4ec9418b8c20",
+      "fonte": "mundo",
+      "nivel": "mundo",
+      "categoria": "mundo",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "The Beach Boys co-founder Mike Love dies aged 85",
+      "ementa": "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around.",
+      "data": "2026-11-29",
+      "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "bbc-world",
+        "organizacao": "BBC"
+      }
+    },
+    {
+      "id": "mundo:bbc-world:6622dde81b54",
+      "fonte": "mundo",
+      "nivel": "mundo",
+      "categoria": "mundo",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "What you need to know about Rodrigo Duterte’s historic ICC trial",
+      "ementa": "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court.",
+      "data": "2026-11-29",
+      "url": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "bbc-world",
+        "organizacao": "BBC"
+      }
+    },
+    {
+      "id": "mundo:bbc-world:1af6f54f6508",
+      "fonte": "mundo",
+      "nivel": "mundo",
+      "categoria": "mundo",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Why Spain's election is so important",
+      "ementa": "Millions of Spaniards have voted in an election that could see the far-right return to power.",
+      "data": "2026-11-29",
+      "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "bbc-world",
+        "organizacao": "BBC"
+      }
+    },
+    {
+      "id": "mundo:bbc-world:024667471f20",
+      "fonte": "mundo",
+      "nivel": "mundo",
+      "categoria": "mundo",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "BBQ restaurants are a sign of new wealth in North Korea - but where is the money from?",
+      "ementa": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
+      "data": "2026-11-29",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "bbc-world",
+        "organizacao": "BBC"
+      }
+    }
+  ],
+  "menores": [
+    {
+      "id": "camara:2660263",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PDL",
+      "titulo": "PDL 1260/2026",
+      "ementa": "Aprova o ato que autoriza a Associação Comunitária e Cultural de Izacolândia a executar, pelo prazo de dez anos, sem direito de exclusividade, serviço de radiodifusão comunitária no Município de Petrolina, Estado de Pernambuco.",
+      "data": "2026-11-26",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660263",
+      "autores": [
+        {
+          "nome": "Comissão de Comunicação",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3205903",
+      "extra": {
+        "indexacao": "Aprovação; Radiodifusão comunitária; Rádio comunitária; Petrolina (PE); Pernambuco"
+      }
+    },
+    {
+      "id": "camara:2660265",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PDL",
+      "titulo": "PDL 1261/2026",
+      "ementa": "Aprova o ato que autoriza a Associação Cultural e Educacional de Jaqueira a executar, pelo prazo de dez anos, sem direito de exclusividade, serviço de radiodifusão comunitária no Município de Jaqueira, Estado de Pernambuco.",
+      "data": "2026-11-26",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660265",
+      "autores": [
+        {
+          "nome": "Comissão de Comunicação",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3205905",
+      "extra": {
+        "indexacao": "Aprovação; Radiodifusão comunitária; Rádio comunitária; Jaqueira (PE); Pernambuco"
+      }
+    },
+    {
+      "id": "camara:2660266",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PDL",
+      "titulo": "PDL 1262/2026",
+      "ementa": "Aprova o ato que autoriza a Associação Comunitária e Cultural do Jatobá a executar, pelo prazo de dez anos, sem direito de exclusividade, serviço de radiodifusão comunitária no Município de Petrolina, Estado de Pernambuco.",
+      "data": "2026-11-26",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660266",
+      "autores": [
+        {
+          "nome": "Comissão de Comunicação",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3205906",
+      "extra": {
+        "indexacao": "Aprovação; Radiodifusão comunitária; Rádio comunitária; Petrolina (PE); Pernambuco"
+      }
+    },
+    {
+      "id": "camara:2660267",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PDL",
+      "titulo": "PDL 1263/2026",
+      "ementa": "Aprova o ato que renova a outorga à Fundação Educativa Nordeste para executar serviço de radiodifusão sonora em frequência modulada, no Município de Soledade, Estado do Rio Grande do Sul.",
+      "data": "2026-11-26",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660267",
+      "autores": [
+        {
+          "nome": "Comissão de Comunicação",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3205907",
+      "extra": {
+        "indexacao": "Aprovação; Radiodifusão sonora em frequência modulada; Soledade (RS); Rio Grande do Sul"
+      }
+    },
+    {
+      "id": "camara:2660269",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PLP",
+      "titulo": "PLP 322/2026",
+      "ementa": "Altera a Lei Complementar nº 212, de 13 de janeiro de 2025, para suspender, pelo prazo de 12 meses, a exigibilidade do pagamento das obrigações financeiras devidas pelos Estados e pelo Distrito Federal no âmbito do Programa de Pleno Pagamento de Dívidas dos Estados (Propag), em decorrência da reprogramação das entregas de recursos de que trata a Lei Complementar nº 176, de 29 de dezembro de 2020.",
+      "data": "2026-11-26",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660269",
+      "autores": [
+        {
+          "nome": "Zé Vitor",
+          "partido": "PL",
+          "uf": "MG"
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3205908",
+      "extra": {
+        "indexacao": "alteração; Lei complementar; Suspensão de prazo; exigibilidade; Distrito Federal (Brasil); Ente federado; pagamento; Obrigação financeira; Programa de Pleno Pagamento de Dívidas dos Estados (Propag); Contrato de refinanciamento de dívida"
+      }
+    },
+    {
+      "id": "camara:2660270",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PDL",
+      "titulo": "PDL 1264/2026",
+      "ementa": "Aprova o ato que renova a permissão outorgada à Empresa de Radiodifusão Pantaneira Ltda. para executar serviço de radiodifusão sonora em frequência modulada, no Município de Miranda, Estado do Mato Grosso do Sul.",
+      "data": "2026-11-26",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660270",
+      "autores": [
+        {
+          "nome": "Comissão de Comunicação",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3205909",
+      "extra": {
+        "indexacao": "Aprovação; Radiodifusão sonora em frequência modulada; Miranda (MS); Mato Grosso do Sul"
+      }
+    },
+    {
+      "id": "camara:2660271",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PDL",
+      "titulo": "PDL 1265/2026",
+      "ementa": "Aprova o ato que autoriza a Associação de Desenvolvimento Comunitário de Carrapateira a executar, pelo prazo de dez anos, sem direito de exclusividade, serviço de radiodifusão comunitária no Município de Carrapateira, Estado da Paraíba.",
+      "data": "2026-11-26",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660271",
+      "autores": [
+        {
+          "nome": "Comissão de Comunicação",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3205910",
+      "extra": {}
+    },
+    {
+      "id": "camara:2660272",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PDL",
+      "titulo": "PDL 1266/2026",
+      "ementa": "Aprova o ato que renova a outorga conferida à Rádio Baré Ltda. para explorar serviço de radiodifusão sonora em onda média, posteriormente adaptado para o serviço de radiodifusão sonora em frequência modulada, no Município de Manaus, Estado do Amazonas.",
+      "data": "2026-11-26",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660272",
+      "autores": [
+        {
+          "nome": "Comissão de Comunicação",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3205911",
+      "extra": {
+        "indexacao": "Aprovação; Radiodifusão sonora em ondas médias; Radiodifusão sonora em frequência modulada; Manaus (AM); Amazonas"
+      }
+    },
+    {
+      "id": "camara:2660273",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PDL",
+      "titulo": "PDL 1267/2026",
+      "ementa": "Aprova o ato que renova a outorga à Fundação Educativa Nordeste para explorar, pelo prazo de dez anos, sem direito de exclusividade, serviço de radiodifusão sonora em onda média, posteriormente adaptado para o serviço de radiodifusão sonora em frequência modulada, no Município de Soledade, Estado do Rio Grande do Sul.",
+      "data": "2026-11-26",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660273",
+      "autores": [
+        {
+          "nome": "Comissão de Comunicação",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3205913",
+      "extra": {
+        "indexacao": "Aprovação; Radiodifusão sonora em ondas médias; Radiodifusão sonora em frequência modulada; Soledade (RS); Rio Grande do Sul"
+      }
+    },
+    {
+      "id": "camara:2660274",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PDL",
+      "titulo": "PDL 1268/2026",
+      "ementa": "Aprova o ato que autoriza a Associação Comunitária de Radiodifusão de Porto dos Gaúchos a executar, pelo prazo de dez anos, sem direito de exclusividade, serviço de radiodifusão comunitária no Município de Porto dos Gaúchos, Estado de Mato Grosso.",
+      "data": "2026-11-26",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660274",
+      "autores": [
+        {
+          "nome": "Comissão de Comunicação",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3205915",
+      "extra": {
+        "indexacao": "Aprovação; Radiodifusão comunitária; Rádio comunitária; Porto dos Gaúchos (MT); Mato Grosso"
+      }
+    },
+    {
+      "id": "camara:2660275",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PDL",
+      "titulo": "PDL 1269/2026",
+      "ementa": "Aprova o ato que autoriza a Associação de Radiodifusão Estrela Dalva FM a executar, pelo prazo de dez anos, sem direito de exclusividade, serviço de radiodifusão comunitária no Município de Luziânia, Estado de Goiás.",
+      "data": "2026-11-26",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660275",
+      "autores": [
+        {
+          "nome": "Comissão de Comunicação",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3205916",
+      "extra": {
+        "indexacao": "Aprovação; Radiodifusão comunitária; Rádio comunitária; Luziânia (GO); Goiás"
+      }
+    },
+    {
+      "id": "camara:2660276",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PDL",
+      "titulo": "PDL 1270/2026",
+      "ementa": "Aprova o ato que autoriza a Associação O Canto do Japiim a executar, pelo prazo de dez anos, sem direito de exclusividade, serviço de radiodifusão comunitária no Município de Mâncio Lima, Estado do Acre.",
+      "data": "2026-11-26",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660276",
+      "autores": [
+        {
+          "nome": "Comissão de Comunicação",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3205917",
+      "extra": {
+        "indexacao": "Aprovação; Radiodifusão comunitária; Rádio comunitária; Mâncio Lima (AC); Acre"
+      }
+    },
+    {
+      "id": "camara:2660278",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PDL",
+      "titulo": "PDL 1271/2026",
+      "ementa": "Aprova o ato que renova a outorga à Sociedade Rádio Difusora de Campo Grande Ltda. para explorar serviço de radiodifusão sonora em onda média, posteriormente adaptado para o serviço de radiodifusão sonora em frequência modulada, no Município de Campo Grande, Estado do Mato Grosso do Sul.",
+      "data": "2026-11-26",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660278",
+      "autores": [
+        {
+          "nome": "Comissão de Comunicação",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3205919",
+      "extra": {
+        "indexacao": "Aprovação; Radiodifusão sonora em ondas médias; Radiodifusão sonora em frequência modulada; Campo Grande (MS); Mato Grosso do Sul"
+      }
+    },
+    {
+      "id": "camara:2660279",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PDL",
+      "titulo": "PDL 1272/2026",
+      "ementa": "Aprova o ato que renova a outorga à Rádio Cruzeiro FM Ltda. para executar serviço de radiodifusão sonora em frequência modulada, no Município de Cruzeiro do Sul, Estado do Rio Grande do Sul.",
+      "data": "2026-11-26",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660279",
+      "autores": [
+        {
+          "nome": "Comissão de Comunicação",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3205921",
+      "extra": {
+        "indexacao": "Aprovação; Radiodifusão sonora em frequência modulada; Cruzeiro do Sul (RS); Rio Grande do Sul"
+      }
+    },
+    {
+      "id": "camara:2660280",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PDL",
+      "titulo": "PDL 1273/2026",
+      "ementa": "Aprova o ato que renova a autorização outorgada à Associação Movimento Comunitário Rádio Comunitária FM para executar, pelo prazo de dez anos, sem direito de exclusividade, serviço de radiodifusão comunitária no Município de Taquarussu, Estado do Mato Grosso do Sul.",
+      "data": "2026-11-26",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660280",
+      "autores": [
+        {
+          "nome": "Comissão de Comunicação",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3205922",
+      "extra": {
+        "indexacao": "Aprovação; Radiodifusão comunitária; Rádio comunitária; Taquarussu (MS); Mato Grosso do Sul"
+      }
+    },
+    {
+      "id": "camara:2660281",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PDL",
+      "titulo": "PDL 1274/2026",
+      "ementa": "Aprova o ato que autoriza a Associação de Rádio Comunitária Bela Ema FM a executar, pelo prazo de dez anos, sem direito de exclusividade, serviço de radiodifusão comunitária no Município de Iracema, Estado do Ceará.",
+      "data": "2026-11-26",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660281",
+      "autores": [
+        {
+          "nome": "Comissão de Comunicação",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3205923",
+      "extra": {
+        "indexacao": "aprovação; Radiodifusão comunitária; Rádio comunitária; Iracema (CE); Ceará"
+      }
+    },
+    {
+      "id": "camara:2660283",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PDL",
+      "titulo": "PDL 1275/2026",
+      "ementa": "Aprova o ato que renova a permissão outorgada à Fundação Educativa Nordeste para executar serviço de radiodifusão sonora em frequência modulada, no Município de Lagoa Vermelha, Estado do Rio Grande do Sul.",
+      "data": "2026-11-26",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660283",
+      "autores": [
+        {
+          "nome": "Comissão de Comunicação",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3205925",
+      "extra": {
+        "indexacao": "Aprovação; Radiodifusão sonora em frequência modulada; Lagoa Vermelha (RS); Rio Grande do Sul"
+      }
+    },
+    {
+      "id": "camara:2660285",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PDL",
+      "titulo": "PDL 1276/2026",
+      "ementa": "Aprova o ato que renova a outorga à Rádio Cruzeiro FM Ltda. para executar serviço de radiodifusão sonora em frequência modulada, no Município de Glorinha, Estado do Rio Grande do Sul.",
+      "data": "2026-11-26",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660285",
+      "autores": [
+        {
+          "nome": "Comissão de Comunicação",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3205927",
+      "extra": {
+        "indexacao": "Aprovação; Radiodifusão sonora em frequência modulada; Glorinha (RS); Rio Grande do Sul"
+      }
+    },
+    {
+      "id": "camara:2660287",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PDL",
+      "titulo": "PDL 1277/2026",
+      "ementa": "Aprova o ato que renova a permissão outorgada ao Sistema de Rádio Jornal Cultura do Ceará Ltda. para executar serviço de radiodifusão sonora em frequência modulada, no Município de Santana do Acaraú, Estado do Ceará.",
+      "data": "2026-11-26",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660287",
+      "autores": [
+        {
+          "nome": "Comissão de Comunicação",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3205929",
+      "extra": {
+        "indexacao": "Aprovação; Radiodifusão sonora em frequência modulada; Santana do Acaraú (CE); Ceará"
+      }
+    },
+    {
+      "id": "camara:2660289",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PDL",
+      "titulo": "PDL 1278/2026",
+      "ementa": "Aprova o ato que renova a autorização outorgada à Associação Rádio Comunitária - Campo Redondo/RN para executar, pelo prazo de dez anos, sem direito de exclusividade, serviço de radiodifusão comunitária no Município de Campo Redondo, Estado do Rio Grande do Norte.",
+      "data": "2026-11-26",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660289",
+      "autores": [
+        {
+          "nome": "Comissão de Comunicação",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3205931",
+      "extra": {
+        "indexacao": "Aprovação; Rádio comunitária; Radiodifusão comunitária; Campo Redondo (RN); Rio Grande do Norte"
+      }
+    },
+    {
+      "id": "camara:2660291",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PDL",
+      "titulo": "PDL 1279/2026",
+      "ementa": "Aprova o ato que renova a autorização outorgada à Associação Comunitária Cultural e Folclórica de Feliz Natal - MT para executar, pelo prazo de dez anos, sem direito de exclusividade, serviço de radiodifusão comunitária no Município de Feliz Natal, Estado do Mato Grosso.",
+      "data": "2026-11-26",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660291",
+      "autores": [
+        {
+          "nome": "Comissão de Comunicação",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3205933",
+      "extra": {
+        "indexacao": "Aprovação; Radiodifusão comunitária; Rádio comunitária; Feliz Natal (MT); Mato Grosso"
+      }
+    },
+    {
+      "id": "camara:2660293",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PDL",
+      "titulo": "PDL 1280/2026",
+      "ementa": "Aprova o ato que autoriza a Associação de Rádio Comunitária Líder FM a executar, pelo prazo de dez anos, sem direito de exclusividade, serviço de radiodifusão comunitária no Município de Cumaru do Norte, Estado do Pará.",
+      "data": "2026-11-26",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660293",
+      "autores": [
+        {
+          "nome": "Comissão de Comunicação",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3205935",
+      "extra": {
+        "indexacao": "aprovação; Radiodifusão comunitária; Rádio comunitária; Cumaru do Norte (PA); Pará (Estado)"
+      }
+    },
+    {
+      "id": "camara:2660294",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PDL",
+      "titulo": "PDL 1281/2026",
+      "ementa": "Aprova o ato que autoriza a Associação Comunitária Amigos do Poxim a executar, pelo prazo de dez anos, sem direito de exclusividade, serviço de radiodifusão comunitária no Município de Coruripe, Estado de Alagoas.",
+      "data": "2026-11-26",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660294",
+      "autores": [
+        {
+          "nome": "Comissão de Comunicação",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3205936",
+      "extra": {
+        "indexacao": "Aprovação; Radiodifusão comunitária; Rádio comunitária; Coruripe (AL); Alagoas"
+      }
+    },
+    {
+      "id": "camara:2660296",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PDL",
+      "titulo": "PDL 1282/2026",
+      "ementa": "Aprova o ato que renova a outorga à Rádio e TV Difusora do Maranhão Ltda. para explorar, pelo prazo de dez anos, sem direito de exclusividade, serviço de radiodifusão sonora em onda média, posteriormente adaptado para o serviço de radiodifusão sonora em frequência modulada, no Município de São Luís, Estado do Maranhão.",
+      "data": "2026-11-26",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660296",
+      "autores": [
+        {
+          "nome": "Comissão de Comunicação",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3205938",
+      "extra": {
+        "indexacao": "Aprovação; Radiodifusão sonora em ondas médias; Radiodifusão sonora em frequência modulada; São Luís (MA); Maranhão"
+      }
+    },
+    {
+      "id": "camara:2660298",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PDL",
+      "titulo": "PDL 1283/2026",
+      "ementa": "Aprova o ato que autoriza a Associação Comunitária Tecnológica e Educacional de Uruana a executar, pelo prazo de dez anos, sem direito de exclusividade, serviço de radiodifusão comunitária no Município de Uruana, Estado de Goiás.",
+      "data": "2026-11-26",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660298",
+      "autores": [
+        {
+          "nome": "Comissão de Comunicação",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3205940",
+      "extra": {
+        "indexacao": "Aprovação; Radiodifusão comunitária; Rádio comunitária; Uruana (GO); Goiás"
+      }
+    },
+    {
+      "id": "camara:2660300",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PDL",
+      "titulo": "PDL 1284/2026",
+      "ementa": "Aprova o ato que autoriza a Associação Comunitária Princesa das Fronteiras - ACPF a executar, pelo prazo de dez anos, sem direito de exclusividade, serviço de radiodifusão comunitária no Município de São José da Laje, Estado de Alagoas.",
+      "data": "2026-11-26",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660300",
+      "autores": [
+        {
+          "nome": "Comissão de Comunicação",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3205942",
+      "extra": {
+        "indexacao": "Aprovação; Radiodifusão comunitária; Rádio comunitária; São José da Laje (AL); Alagoas"
+      }
+    },
+    {
+      "id": "camara:2660301",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PDL",
+      "titulo": "PDL 1285/2026",
+      "ementa": "Aprova o ato que renova a outorga conferida à Rádio Araripe de Campos Sales Ltda. para explorar serviço de radiodifusão sonora em onda média, posteriormente adaptado para o serviço de radiodifusão sonora em frequência modulada, no Município de Campos Sales, Estado do Ceará.",
+      "data": "2026-11-26",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660301",
+      "autores": [
+        {
+          "nome": "Comissão de Comunicação",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3205944",
+      "extra": {
+        "indexacao": "Aprovação; Radiodifusão sonora em ondas médias; Radiodifusão sonora em frequência modulada; Campos Sales (CE); Ceará"
+      }
+    },
+    {
+      "id": "camara:2660302",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PDL",
+      "titulo": "PDL 1286/2026",
+      "ementa": "Aprova o ato que renova a outorga à Rádio Mirante do Maranhão Ltda. posteriormente transferida à Upaon-Açú Comunicações Ltda. para explorar serviço de radiodifusão sonora em onda média, posteriormente adaptado para o serviço de radiodifusão sonora em frequência modulada, no Município de Imperatriz, Estado do Maranhão.",
+      "data": "2026-11-26",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660302",
+      "autores": [
+        {
+          "nome": "Comissão de Comunicação",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3205945",
+      "extra": {
+        "indexacao": "Aprovação; Radiodifusão sonora em ondas médias; Radiodifusão sonora em frequência modulada; Imperatriz (MA); Maranhão"
+      }
+    },
+    {
+      "id": "camara:2660303",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PDL",
+      "titulo": "PDL 1287/2026",
+      "ementa": "Aprova o ato que renova a outorga à Fundação Maranata de Comunicação Social para executar serviço de radiodifusão sonora em frequência modulada, no Município de Sapiranga, Estado do Rio Grande do Sul.",
+      "data": "2026-11-26",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660303",
+      "autores": [
+        {
+          "nome": "Comissão de Comunicação",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3205946",
+      "extra": {
+        "indexacao": "Aprovação; Radiodifusão sonora em frequência modulada; Sapiranga (RS); Rio Grande do Sul"
+      }
+    },
+    {
+      "id": "camara:2660304",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PDL",
+      "titulo": "PDL 1288/2026",
+      "ementa": "Aprova o ato que autoriza a Associação Comunitária de Radiodifusão de Inhangapi - ACRI a executar, pelo prazo de dez anos, sem direito de exclusividade, serviço de radiodifusão comunitária no Município de Inhangapi, Estado do Pará.",
+      "data": "2026-11-26",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660304",
+      "autores": [
+        {
+          "nome": "Comissão de Comunicação",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3205947",
+      "extra": {
+        "indexacao": "Aprovação; Radiodifusão comunitária; Rádio comunitária; Inhangapi (PA); Pará (Estado)"
+      }
+    },
+    {
+      "id": "camara:2660305",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PDL",
+      "titulo": "PDL 1289/2026",
+      "ementa": "Aprova o ato que autoriza a Associação Comunitária de Radiodifusão de Ulianópolis a executar, pelo prazo de dez anos, sem direito de exclusividade, serviço de radiodifusão comunitária no Município de Ulianópolis, Estado do Pará.",
+      "data": "2026-11-26",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660305",
+      "autores": [
+        {
+          "nome": "Comissão de Comunicação",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3205949",
+      "extra": {
+        "indexacao": "Aprovação; Radiodifusão comunitária; Rádio comunitária; Ulianópolis (PA); Pará (Estado)"
+      }
+    },
+    {
+      "id": "camara:2660306",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PDL",
+      "titulo": "PDL 1290/2026",
+      "ementa": "Aprova o ato que autoriza a Associação Comunitária Dona Lindu a executar, pelo prazo de dez anos, sem direito de exclusividade, serviço de radiodifusão comunitária no Município de Panelas, Estado de Pernambuco.",
+      "data": "2026-11-26",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660306",
+      "autores": [
+        {
+          "nome": "Comissão de Comunicação",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3205950",
+      "extra": {
+        "indexacao": "Aprovação; Radiodifusão comunitária; Rádio comunitária; Panelas (PE); Pernambuco"
+      }
+    },
+    {
+      "id": "imprensa:g1:978fb00cfaf5",
+      "fonte": "imprensa:g1",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Reforma do Judiciário: mudança dependerá de acordo entre Lula e novo Congresso, dizem especialistas",
+      "ementa": "A Justiça, escultura localizada em frente ao palácio do Supremo Tribunal Federal (STF) Gustavo Moreno/STF Uma nova reforma do Judiciário deve entrar na agenda do novo governo Lula. A implementação das mudanças, porém, dependerá de um cenário político complexo. Diante de um Congresso fortemente oposicionista a partir de 2027, o presidente terá de negociar propostas que envolvem interesses distintos e questões sensíveis, como a atuação do Supremo Tribunal Federal (STF), os critérios de escolha de ",
+      "data": "2026-11-29",
+      "url": "https://g1.globo.com/politica/noticia/2026/11/29/reforma-do-judiciario-mudanca-dependera-de-acordo-entre-lula-e-novo-congresso-dizem-especialistas.ghtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "g1",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:g1:a196b758635d",
+      "fonte": "imprensa:g1",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Congresso tem 150 propostas sobre mudanças do judiciário",
+      "ementa": "Cúpula do Senado Federal e prédio do Congresso Nacional durante o amanhecer. Pedro França/Agência Senado O Congresso Nacional tem em tramitação pelo menos 150 propostas de emenda à Constituição (PECs) que preveem mudanças no Judiciário, segundo levantamento do g1. Desse total, 107 estão na Câmara dos Deputados e 43 no Senado. LEIA TAMBÉM: Reforma do Judiciário: mudança dependerá de acordo entre Lula e novo Congresso, dizem especialistas As propostas incluem medidas como a criação de um código de",
+      "data": "2026-11-29",
+      "url": "https://g1.globo.com/politica/noticia/2026/11/29/congresso-pecs-judiciario-levantamento.ghtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "g1",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:g1-economia:e131bcedc4fe",
+      "fonte": "imprensa:g1-economia",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Preço do tomate dispara no ES com chuvas, falta de mão de obra e alta dos insumos",
+      "ementa": "Produtores falam sobre as dificuldades na produção do tomate em Venda Nova do Imigrante O preço do tomate disparou no Espírito Santo e chegou a R$ 8,98 o quilo em outubro, uma alta de quase 209% em relação a dezembro do ano passado. A escalada é resultado da queda na produção, afetada pela falta de mão de obra, pelas mudanças climáticas e pelo aumento dos custos de cultivo. Com menos oferta do produto no mercado, o consumidor sente o impacto no bolso, enquanto os produtores também enfrentam difi",
+      "data": "2026-11-29",
+      "url": "https://g1.globo.com/es/espirito-santo/agronegocios/noticia/2026/11/29/preco-do-tomate-dispara-no-es-com-chuvas-falta-de-mao-de-obra-e-alta-dos-insumos.ghtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "g1-economia",
+        "secao": "economia"
+      }
+    },
+    {
+      "id": "imprensa:g1-economia:ae57e3352b42",
+      "fonte": "imprensa:g1-economia",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Para que serve o carimbo na carne? Preciso tirar antes de comer? Saiba o que ele significa",
+      "ementa": "Carimbo na carne: saiba o que significa e se ele oferece riscos Você já reparou, ao comprar uma peça inteira de carne suína, que ela vem com um carimbo? O Geraldo da Rosa perguntou ao Globo Rural se é preciso descartar a parte marcada antes do consumo. Esse carimbo é feito pelo Serviço de Inspeção Federal (SIF), do Ministério da Agricultura e Pecuária. Ele indica que o alimento é considerado seguro, explica Enrico Ortolani, consultor do Globo Rural. A tinta utilizada no carimbo não é tóxica. Ela",
+      "data": "2026-11-29",
+      "url": "https://g1.globo.com/economia/agronegocios/globo-rural/noticia/2026/11/29/para-que-serve-o-carimbo-na-carne-preciso-tirar-antes-de-comer-saiba-o-que-ele-significa.ghtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "g1-economia",
+        "secao": "economia"
+      }
+    },
+    {
+      "id": "imprensa:g1-economia:c878d06779b0",
+      "fonte": "imprensa:g1-economia",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "IA no carro vale a pena? O g1 testou o Gemini no Renault Boreal e conta os pontos fortes e fracos",
+      "ementa": "Renault Boreal André Fogaça/g1 A inteligência artificial já pensa, trabalha, toma decisões por nós e até conversa com você em ligações de telemarketing. Aos poucos, a tecnologia também chega aos carros, mas de forma bem mais limitada. É o que mostrou o teste do g1 com o Renault Boreal, que recebeu o Gemini, a IA do Google, por meio de uma atualização de software após a primeira avaliação do carro. ✅ Clique aqui para seguir o canal do g1 Carros no WhatsApp O assistente entende pedidos, ajuda a en",
+      "data": "2026-11-29",
+      "url": "https://g1.globo.com/carros/noticia/2026/11/29/ia-no-carro-vale-a-pena-o-g1-testou-o-gemini-no-renault-boreal-e-conta-os-pontos-fortes-e-fracos.ghtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "g1-economia",
+        "secao": "economia"
+      }
+    },
+    {
+      "id": "imprensa:g1-economia:f645a6a0802c",
+      "fonte": "imprensa:g1-economia",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Minha semana usando o Muse, a grande aposta da Meta na corrida de IA: 'Útil, mas atrapalhado'",
+      "ementa": "Muse é a grande aposta da Meta na corrida de IA. Getty Images via BBC Acabei de passar uma semana usando o Muse, o agente de inteligência artificial da Meta que será lançado nesta terça-feira (24/11) no Reino Unido. Ainda não há data para lançamento no Brasil. Os agentes são sistemas que não apenas respondem a perguntas, mas também podem executar tarefas para você. Com o Muse, a Meta dá exemplos de \"buscar uma empresa que oferece conta de luz mais barata\" ou \"organizar o calendário escolar\". 🗒️T",
+      "data": "2026-11-29",
+      "url": "https://g1.globo.com/inovacao/noticia/2026/11/29/minha-semana-usando-o-muse-a-grande-aposta-da-meta-na-corrida-de-ia-util-mas-atrapalhado.ghtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "g1-economia",
+        "secao": "economia"
+      }
+    },
+    {
+      "id": "imprensa:g1-economia:fecfe17b7dd0",
+      "fonte": "imprensa:g1-economia",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "13º salário começa a ser pago até segunda; calculadora do g1 mostra quanto você pode receber",
+      "ementa": "Décimo terceiro: gastar, pagar dívidas ou guardar dinheiro? Os trabalhadores têm até esta segunda-feira (30) para receber a primeira parcela ou a parcela única do 13º salário. Já o pagamento da segunda parcela deve ser feito até 18 de dezembro, já que o prazo legal termina em um domingo neste ano. O benefício, conhecido como um salário extra, é garantido por lei aos trabalhadores com carteira assinada. Em 2026, porém, parte deles poderá receber um valor líquido maior do que em anos anteriores de",
+      "data": "2026-11-29",
+      "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/11/29/13o-salario-prazo-calculadora-valores.ghtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "g1-economia",
+        "secao": "economia"
+      }
+    },
+    {
+      "id": "imprensa:g1-economia:e7df1722259e",
+      "fonte": "imprensa:g1-economia",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Ela abriu uma lojinha dentro do próprio restaurante e hoje fatura R$ 450 mil por mês; entenda",
+      "ementa": "Clientes queriam levar os sabores do restaurante para casa; chef criou fábrica que fatura R$ 250 mil por mês. Quem visita o restaurante de Tereza Paim, em um casarão histórico de Salvador (BA), leva mais do que uma refeição na memória. Muitos clientes gostaram tanto dos sabores da casa que passaram a querer levar um pedaço da experiência para casa. Foi desse movimento que nasceu um segundo negócio, responsável por transformar receitas e temperos baianos em produtos comercializados em diferentes ",
+      "data": "2026-11-29",
+      "url": "https://g1.globo.com/empreendedorismo/pegn/noticia/2026/11/29/lojinha-dentro-do-proprio-restaurante.ghtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "g1-economia",
+        "secao": "economia"
+      }
+    },
+    {
+      "id": "imprensa:g1-economia:6066a208ff50",
+      "fonte": "imprensa:g1-economia",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Black Friday: qual loja ofereceu mais descontos?",
+      "ementa": "Black Friday 2026: Guia de Compras do g1 monitora os preços de 74 produtos g1 As lojas on-line Amazon e Magalu dominaram os descontos em produtos na Black Friday, de acordo com o levantamento de preços de 74 itens feitos pelo Guia de Compras do g1. Foi o terceiro ano seguido em que o Guia de Compras realizou o levantamento, mas foi a primeira vez que foi feita uma análise das lojas com maiores ofertas. A pesquisa foi feita com base em buscas regulares nas principais lojas da internet (leia mais ",
+      "data": "2026-11-29",
+      "url": "https://g1.globo.com/guia/guia-de-compras/black-friday-saiba-qual-loja-ofereceu-mais-descontos.ghtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "g1-economia",
+        "secao": "economia"
+      }
+    },
+    {
+      "id": "imprensa:g1-economia:38be3fd0074e",
+      "fonte": "imprensa:g1-economia",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Mega-Sena 3092 pode pagar R$ 82 milhões neste domingo; g1 transmite ao vivo",
+      "ementa": "Como funciona a Mega-Sena? O concurso 3.092 da Mega-Sena pode pagar um prêmio de R$ 82 milhões para os apostadores que acertarem as seis dezenas. O sorteio ocorre às 11h deste domingo (29), em São Paulo. 📱Favorite o g1 no Google e acompanhe as principais notícias do dia Clique aqui para seguir o canal de Loterias do g1 no WhatsApp No concurso da última quinta-feira (26), nenhuma aposta acertou a faixa principal e o valor acumulou. O g1 transmite todos os sorteios das Loterias Caixa, ao vivo. A t",
+      "data": "2026-11-29",
+      "url": "https://g1.globo.com/loterias/mega-sena/noticia/2026/11/29/mega-sena-3092-pode-pagar-r-82-milhoes-neste-domingo-g1-transmite-ao-vivo.ghtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "g1-economia",
+        "secao": "economia"
+      }
+    },
+    {
+      "id": "imprensa:folha:45d17abf4f06",
+      "fonte": "imprensa:folha",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Deputados do PL resgatam registros de favorito de André do Prado para presidir Alesp com Lula",
+      "ementa": "Deputados do PL na Assembleia Legislativa de São Paulo ( Alesp ) têm espalhado fotos e vídeos do colega recém-eleito Rogério Franco declarando apoio e fazendo campanha para o presidente Lula (PT) na eleição de 2022, contra Jair Bolsonaro (PL). Leia mais (11/29/2026 - 14h37)",
+      "data": "2026-11-29",
+      "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/deputados-do-pl-resgatam-registros-de-favorito-de-andre-do-prado-para-presidir-alesp-com-lula.shtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "folha",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:folha:01f3da85ea93",
+      "fonte": "imprensa:folha",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Desenterrando a propina",
+      "ementa": "Pouco depois das três da manhã de 14 de junho de 2016, José López tocou a campainha de um mosteiro nos arredores de Buenos Aires, onde só havia duas monjas reclusas e a madre superiora de 94 anos. Levava US$ 9 milhões em bolsas. Um vizinho chamou a polícia. López, que comandara a Secretaria de Obras Públicas dos Kirchner, foi preso e condenado. Leia mais (11/29/2026 - 14h30)",
+      "data": "2026-11-29",
+      "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/marcus-melo/2026/11/desenterrando-a-propina.shtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "folha",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:folha:b0efa3497737",
+      "fonte": "imprensa:folha",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Valdemar diz que nenhum deputado do PL apoiará governo e cancela encontro com Lula",
+      "ementa": "O presidente do PL , Valdemar Costa Neto , cancelou a reunião marcada com o presidente Lula (PT) para esta terça-feira (1º) e disse que o partido não integrará a base do governo. Leia mais (11/29/2026 - 14h06)",
+      "data": "2026-11-29",
+      "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/11/valdemar-rebate-presidente-do-pt-diz-que-pl-nao-quer-ministerio-mas-negociar-anistia.shtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "folha",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:folha:c3bd36b2ac4f",
+      "fonte": "imprensa:folha",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Dois terços do centrão votaram com o governo ao longo de Lula 3",
+      "ementa": "Cerca de dois terços dos parlamentares de partidos do centrão acompanharam a posição defendida pelo governo Lula (PT) nas votações no Congresso desde 2023, início do atual mandato, segundo análise da Folha com dados extraídos dos sistemas da Câmara e do Senado. Leia mais (11/29/2026 - 13h00)",
+      "data": "2026-11-29",
+      "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/dois-tercos-do-centrao-votaram-com-o-governo-ao-longo-de-lula-3.shtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "folha",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:folha:76fbf4d446c4",
+      "fonte": "imprensa:folha",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Não aceitamos anistia a quem planejou golpe, diz presidente do PT antes de reunião de Lula com PL",
+      "ementa": "O presidente do PT , Edinho Silva, citou a anistia para a tentativa de golpe de Estado como exemplo de bandeira inegociável nas tratativas com outros partidos que buscam apoio e participação no governo Lula (PT). A declaração foi feita às vésperas de uma reunião do chefe do Executivo com Valdemar Costa Neto , presidente do PL . Leia mais (11/29/2026 - 12h47)",
+      "data": "2026-11-29",
+      "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/nao-aceitamos-anistia-a-quem-planejou-golpe-diz-presidente-do-pt-antes-de-reuniao-de-lula-com-pl.shtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "folha",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:folha:652c56e1eafb",
+      "fonte": "imprensa:folha",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Fachin diz que não cabe a ele indicar nome para o STF e que Senado deve analisar escolha de Lula",
+      "ementa": "O presidente do STF (Supremo Tribunal Federal), Edson Fachin , afirmou neste domingo (29) considerar inadequado ele indicar nomes ao presidente Lula (PT) para a vaga aberta na corte e que cabe ao Senado avaliar o nome escolhido pelo chefe do Executivo. Leia mais (11/29/2026 - 12h27)",
+      "data": "2026-11-29",
+      "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/fachin-diz-que-nao-cabe-a-ele-indicar-nome-para-o-stf-e-que-senado-deve-analisar-escolha-de-lula.shtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "folha",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:folha:5ac62dcc6aea",
+      "fonte": "imprensa:folha",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Lula participa de corrida do MEC ao lado de Janja, ministros e Janones",
+      "ementa": "O presidente Lula ( PT ) participou de uma corrida em comemoração aos 96 anos de criação do MEC (Ministério da Educação ), neste domingo (29), em Brasília. Leia mais (11/29/2026 - 10h03)",
+      "data": "2026-11-29",
+      "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/11/lula-participa-de-corrida-do-mec-ao-lado-de-janja-ministros-e-janones.shtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "folha",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:folha:ca95350d05b3",
+      "fonte": "imprensa:folha",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "MDB tenta evitar que pasta das Cidades vá para o PSD, de Gilberto Kassab",
+      "ementa": "Integrantes do MDB tentam evitar que o Ministério das Cidades no próximo governo Lula saia da alçada do partido e passe para o PSD . Leia mais (11/29/2026 - 10h00)",
+      "data": "2026-11-29",
+      "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/mdb-tenta-evitar-que-pasta-das-cidades-va-para-o-psd.shtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "folha",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:folha:adb12e528251",
+      "fonte": "imprensa:folha",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "MST volta a subir o tom contra Desenvolvimento Agrário em meio a definição de novo governo",
+      "ementa": "Após uma trégua que durava desde o fim de 2025, o MST (Movimento dos Trabalhadores Rurais Sem Terra) voltou a subir o tom das críticas ao Ministério do Desenvolvimento Agrário. Leia mais (11/29/2026 - 06h00)",
+      "data": "2026-11-29",
+      "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/mst-volta-a-subir-o-tom-contra-desenvolvimento-agrario-em-meio-a-definicao-de-novo-governo.shtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "folha",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:estadao:969f67f2d916",
+      "fonte": "imprensa:estadao",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Após Valdemar confirmar visita a Lula, Edinho diz que PT não negociará anistia aos presos do 8/1",
+      "ementa": "",
+      "data": "2026-11-29",
+      "url": "https://www.estadao.com.br/politica/apos-valdemar-confirmar-visita-a-lula-edinho-diz-que-pt-nao-negociara-anistia-aos-presos-do-81/",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "estadao",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:estadao:cb95c2bd7929",
+      "fonte": "imprensa:estadao",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Carlos Bolsonaro quer herdar gabinete do irmão Flávio no Senado",
+      "ementa": "",
+      "data": "2026-11-29",
+      "url": "https://www.estadao.com.br/politica/coluna-do-estadao/carlos-bolsonaro-quer-herdar-gabinete-do-irmao-flavio-no-senado/",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "estadao",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:estadao:2fd4222c59e1",
+      "fonte": "imprensa:estadao",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Padilha sobre seguir no Ministério da Saúde: ‘Quem decide é o presidente’",
+      "ementa": "",
+      "data": "2026-11-29",
+      "url": "https://www.estadao.com.br/politica/padilha-sobre-seguir-no-ministerio-da-saude-quem-decide-e-o-presidente/",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "estadao",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:estadao:a95b82c606bd",
+      "fonte": "imprensa:estadao",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Fim do inquérito das fake news não encerra era dos ‘superprocessos’ no STF",
+      "ementa": "",
+      "data": "2026-11-29",
+      "url": "https://www.estadao.com.br/politica/fim-do-inquerito-das-fake-news-nao-encerra-era-dos-superprocessos-no-stf/",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "estadao",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:estadao:3ff3bbb1096f",
+      "fonte": "imprensa:estadao",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Paulo Pimenta pode ser o novo Marcola de Lula",
+      "ementa": "",
+      "data": "2026-11-29",
+      "url": "https://www.estadao.com.br/politica/coluna-do-estadao/paulo-pimenta-pode-ser-o-novo-marcola-de-lula/",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "estadao",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:estadao:236f79511923",
+      "fonte": "imprensa:estadao",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Trump será convidado para posse de Lula; diplomatas veem caso distinto ao de Milei",
+      "ementa": "",
+      "data": "2026-11-29",
+      "url": "https://www.estadao.com.br/politica/coluna-do-estadao/trump-sera-convidado-para-posse-de-lula-diplomatas-veem-caso-distinto-ao-de-milei/",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "estadao",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:gazetadopovo:74032db32fec",
+      "fonte": "imprensa:gazetadopovo",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Fachin rejeita interferência na escolha de Lula para novo ministro do STF",
+      "ementa": "Presidente do Supremo defende que indicação de novo ministro é prerrogativa de Lula e que cabe ao Senado avaliar o escolhido. Leia na Gazeta do Povo.",
+      "data": "2026-11-29",
+      "url": "https://www.gazetadopovo.com.br/republica/fachin-rejeita-interferencia-escolha-lula-novo-ministro-stf/",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "gazetadopovo",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:gazetadopovo:e12fa0b40fc8",
+      "fonte": "imprensa:gazetadopovo",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Carlos Bolsonaro reage a Edinho Silva e critica veto do PT à anistia",
+      "ementa": "Presidente do PT chama anistia aos condenados pelo 8 de Janeiro de inegociável; declaração ocorre antes de reunião entre Lula e Valdemar. Leia na Gazeta do Povo.",
+      "data": "2026-11-29",
+      "url": "https://www.gazetadopovo.com.br/republica/carlos-bolsonaro-reage-edinho-silva-critica-veto-pt-anistia/",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "gazetadopovo",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:gazetadopovo:990bb01e1a02",
+      "fonte": "imprensa:gazetadopovo",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Lula cobra mais investimentos e diz que Brasil precisa acelerar crescimento",
+      "ementa": "Presidente defendeu investimentos superiores a 20% do PIB, mais indústria e exportação de tecnologia e conhecimento. Leia na Gazeta do Povo.",
+      "data": "2026-11-29",
+      "url": "https://www.gazetadopovo.com.br/republica/lula-cobra-mais-investimentos-brasil-precisa-acelerar-crescimento/",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "gazetadopovo",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:gazetadopovo:7b5907be87d1",
+      "fonte": "imprensa:gazetadopovo",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "PT fecha a porta para anistia do 8 de Janeiro antes de reunião entre Lula e Valdemar",
+      "ementa": "Edinho Silva diz que benefício é inegociável. Encontro entre Lula e o chefe do PL deve discutir anistia e apoio político ao governo. Leia na Gazeta do Povo.",
+      "data": "2026-11-29",
+      "url": "https://www.gazetadopovo.com.br/republica/pt-fecha-a-porta-para-anistia-do-8-de-janeiro-antes-de-reuniao-entre-lula-e-valdemar/",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "gazetadopovo",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:gazetadopovo:8fb459ea1089",
+      "fonte": "imprensa:gazetadopovo",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Bolsonaro evolui alimentação no hospital, mas sem previsão de alta",
+      "ementa": "Saúde do ex-presidente apresenta melhora após quadro de suboclusão intestinal e broncopneumonia. Leia na Gazeta do Povo.",
+      "data": "2026-11-29",
+      "url": "https://www.gazetadopovo.com.br/republica/bolsonaro-evolui-alimentacao-hospital-sem-previsao-alta/",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "gazetadopovo",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:gazetadopovo:f43af430d82c",
+      "fonte": "imprensa:gazetadopovo",
+      "nivel": "federal",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "O que impede o PL de lançar uma candidatura competitiva contra Hugo Motta",
+      "ementa": "PL precisa vencer racha interno, falta de votos e a máquina de Hugo Motta para disputar o comando da Câmara. Leia na Gazeta do Povo.",
+      "data": "2026-11-29",
+      "url": "https://www.gazetadopovo.com.br/republica/o-que-impede-o-pl-de-lancar-uma-candidatura-competitiva-contra-hugo-motta/",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "gazetadopovo",
+        "secao": "politica"
+      }
+    },
+    {
+      "id": "imprensa:g1-amazonas:4952f283c78b",
+      "fonte": "imprensa:g1-amazonas",
+      "nivel": "estadual",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Ingressos do Festival Amazônia POP continuam válidos após adiamento por causa da fumaça em Manaus, diz organização",
+      "ementa": "Ingressos do Festival Amazônia POP continuam válidos após adiamento por causa da fumaça em Manaus, diz organização Foto: Reprodução Os ingressos já adquiridos para o Festival Amazônia POP, que seria realizado nos dias 6, 7 e 8 de dezembro continuarão válidos para as novas datas, sem necessidade de troca. O festival foi adiado por causa da fumaça que atinge a capital amazonense. A informação foi divulgada pela organização. As novas datas ainda não foram divulgadas. O evento estava previsto para o",
+      "data": "2026-11-29",
+      "url": "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/11/29/ingressos-do-festival-amazonia-pop-continuam-validos-apos-adiamento-por-causa-da-fumaca-em-manaus-diz-organizacao.ghtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "g1-amazonas",
+        "secao": "amazonas"
+      }
+    },
+    {
+      "id": "imprensa:g1-amazonas:ad039c80a24c",
+      "fonte": "imprensa:g1-amazonas",
+      "nivel": "estadual",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "VÍDEOS: Amazônia Agro - Acre deste domingo, 29 de novembro de 2026",
+      "ementa": "Site g1 AC transmite os telejornais ao vivo.",
+      "data": "2026-11-29",
+      "url": "https://g1.globo.com/ac/acre/playlist/videos-amazonia-agro-acre-deste-domingo-29-de-novembro-de-2026.ghtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "g1-amazonas",
+        "secao": "amazonas"
+      }
+    },
+    {
+      "id": "imprensa:g1-amazonas:a7f9ba7bbd00",
+      "fonte": "imprensa:g1-amazonas",
+      "nivel": "estadual",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Defesa Civil emite alerta de risco severo para alagamentos em Manaus; qualidade do ar varia entre boa e moderada",
+      "ementa": "Defesa Civil envia alerta de risco severo de alagamento em Manaus A Defesa Civil emitiu um alerta de risco severo de alagamentos e um outro de deslizamento para os celulares da população de Manaus na manhã e início da tarde deste domingo (29), em meio à previsão de chuva ao longo do dia. A precipitação, no entanto, pode ajudar a reduzir a concentração de fumaça e melhorar a qualidade do ar, que variava entre boa e moderada na manhã deste domingo. Além do aviso enviado aos celulares da capital, a",
+      "data": "2026-11-29",
+      "url": "https://g1.globo.com/am/amazonas/noticia/2026/11/29/defesa-civil-emite-alerta-de-risco-severo-para-alagamentos-em-manaus-qualidade-do-ar-varia-entre-boa-e-moderada.ghtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "g1-amazonas",
+        "secao": "amazonas"
+      }
+    },
+    {
+      "id": "imprensa:g1-amazonas:3e150db8bf86",
+      "fonte": "imprensa:g1-amazonas",
+      "nivel": "estadual",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Espetáculo em homenagem a Sérgio Vieira Cardoso convida público a vivenciar a música de Erik Satie em Manaus",
+      "ementa": "Espetáculo em homenagem a Sérgio Vieira Cardoso convida público a vivenciar a música de Erik Satie Foto: Divulgação A música que acompanhava o processo criativo do artista Sérgio Vieira Cardoso será o ponto de partida para uma experiência sensorial neste domingo (29), às 19h, no Centro Cultural Palácio da Justiça (CCPJ), em Manaus. Intitulado “SATIE | O ATELIÊ DOS SONHOS”, o espetáculo presta homenagem ao artista por meio de obras do compositor francês Erik Satie (1866–1925), com uma proposta po",
+      "data": "2026-11-29",
+      "url": "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/11/29/espetaculo-em-homenagem-a-sergio-vieira-cardoso-convida-publico-a-vivenciar-a-musica-de-erik-satie-em-manaus.ghtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "g1-amazonas",
+        "secao": "amazonas"
+      }
+    },
+    {
+      "id": "imprensa:g1-amazonas:668868c96e2a",
+      "fonte": "imprensa:g1-amazonas",
+      "nivel": "estadual",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Assista ao Amazônia Agro deste domingo, 29 de novembro de 2026.",
+      "ementa": "",
+      "data": "2026-11-29",
+      "url": "https://g1.globo.com/am/amazonas/playlist/assista-ao-amazonia-agro-deste-domingo-29-de-novembro-de-2026.ghtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "g1-amazonas",
+        "secao": "amazonas"
+      }
+    },
+    {
+      "id": "imprensa:g1-amazonas:0383aac4c16c",
+      "fonte": "imprensa:g1-amazonas",
+      "nivel": "estadual",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Descarga elétrica mata dois trabalhadores durante serviço em Benjamin Constant, no Amazonas",
+      "ementa": "Cidade de Benjamin Constant, no interior do Amazonas. Rede Amazônica Dois trabalhadores morreram e outros dois ficaram feridos após serem atingidos por uma descarga elétrica durante um serviço em um terreno próximo a uma usina termelétrica, em Benjamin Constant, no interior do Amazonas. O acidente aconteceu na manhã de sábado (28), no bairro Alzenir Magalhães. Segundo informações da Polícia Militar, os quatro trabalhadores faziam uma sondagem do solo nos fundos da usina da empresa Aggreko quando",
+      "data": "2026-11-29",
+      "url": "https://g1.globo.com/am/amazonas/noticia/2026/11/29/descarga-eletrica-mata-dois-trabalhadores-durante-servico-em-benjamin-constant-no-amazonas.ghtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "g1-amazonas",
+        "secao": "amazonas"
+      }
+    },
+    {
+      "id": "imprensa:g1-amazonas:0520fa691342",
+      "fonte": "imprensa:g1-amazonas",
+      "nivel": "estadual",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Nhamundá registra pior qualidade do ar do Amazonas neste domingo (29); índice varia entre ruim e péssimo em 10 municípios",
+      "ementa": "Em Parintins, na região central, o índice da qualidade do ar era de 77,2 µg/m³ Nhamundá, no interior do Amazonas, registrou a pior qualidade do ar do estado na manhã deste domingo (29). Por volta das 8h, a concentração de partículas finas de poluição do tipo MP2.5 chegou a 160,4 microgramas por metro cúbico (µg/m³), índice classificado como péssimo. O município era o único do estado nessa faixa naquele horário. Os dados são do Sistema Eletrônico de Vigilância Ambiental (Selva), da Universidade d",
+      "data": "2026-11-29",
+      "url": "https://g1.globo.com/am/amazonas/noticia/2026/11/29/nhamunda-registra-pior-qualidade-do-ar-do-amazonas-neste-domingo-29-indice-varia-entre-ruim-e-pessimo-em-10-municipios.ghtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "g1-amazonas",
+        "secao": "amazonas"
+      }
+    },
+    {
+      "id": "imprensa:g1-amazonas:9daa464b13c4",
+      "fonte": "imprensa:g1-amazonas",
+      "nivel": "estadual",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Testes com café Robusta Amazônico crescem e atingem média nacional de produtividade em Roraima",
+      "ementa": "Café Robusta Amazônico é produzido em propriedade no Canta, em Roraima. Luiz de Matos/Rede Amazônica Testes com o cultivo de café Robusta Amazônico no município do Cantá, no Norte de Roraima, alcançaram potencial de produtividade equivalente à média nacional ainda no primeiro ano de colheita. A lavoura experimental, iniciada há um ano e dez meses, estima produzir entre 40 e 45 sacas por hectare. Os resultados positivos impulsionam a ampliação do projeto. A fazenda, que hoje conta com cinco hecta",
+      "data": "2026-11-29",
+      "url": "https://g1.globo.com/rr/roraima/noticia/2026/11/29/testes-com-cafe-robusta-amazonico-crescem-e-atingem-media-nacional-de-produtividade-em-roraima.ghtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "g1-amazonas",
+        "secao": "amazonas"
+      }
+    },
+    {
+      "id": "imprensa:g1-amazonas:498b8791c988",
+      "fonte": "imprensa:g1-amazonas",
+      "nivel": "estadual",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Previsão do tempo hoje para Manaus (AM): sol com algumas nuvens; chove rápido durante o dia e à noite",
+      "ementa": "Previsão do tempo hoje em Manaus g1 A previsão do tempo para este domingo (29) para Manaus (AM) é de sol com algumas nuvens. Chove rápido durante o dia e à noite. As máximas são de 31ºC e as mínimas de 25ºC. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol, pancadas de chuva e trovoadas. No período da tarde, sol, pancadas de chuva e trovoadas. À noite, pancadas de chuva e trovoadas. Previsão do tempo para amanhã em Manaus, segunda (30) Para esta segunda (30), a previsão é d",
+      "data": "2026-11-29",
+      "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/11/29/previsao-do-tempo-hoje-para-manaus-am-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "g1-amazonas",
+        "secao": "amazonas"
+      }
+    },
+    {
+      "id": "imprensa:g1-amazonas:e5b257c872fe",
+      "fonte": "imprensa:g1-amazonas",
+      "nivel": "estadual",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Dia da Onça-Pintada: zoológico de Manaus abriga 11 animais, de filhotes resgatados à mais velha do mundo",
+      "ementa": "Dia da Onça-Pintada: zoológico de Manaus abriga 11 animais, de filhotes resgatados à mais No dia 29 de novembro, é celebrado o Dia Internacional da Onça-Pintada, um dos maiores símbolos da biodiversidade brasileira. Solitárias, excelentes nadadoras e donas de uma das mordidas mais fortes entre os grandes felinos, as onças-pintadas têm características físicas e comportamentais muito próprias, que muitas vezes não são conhecidas pela população em geral. A Panthera onca é o maior felino das América",
+      "data": "2026-11-29",
+      "url": "https://g1.globo.com/am/amazonas/noticia/2026/11/29/dia-da-onca-pintada-zoologico-de-manaus-abriga-11-animais-de-filhotes-resgatados-a-mais-velha-do-mundo.ghtml",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "g1-amazonas",
+        "secao": "amazonas"
+      }
+    },
+    {
+      "id": "imprensa:acritica:80a4d934532d",
+      "fonte": "imprensa:acritica",
+      "nivel": "estadual",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Sine Manaus oferta 846 vagas de emprego nesta segunda-feira",
+      "ementa": "Os interessados devem estar munidos do comprovante de vacinação (Covid–19), currículo, certificados de cursos e documentos pessoais (RG, CPF, PIS, CTPS, comprovante de escolaridade e residência)",
+      "data": "2026-11-29",
+      "url": "https://www.acritica.com/geral/sine-manaus-oferta-846-vagas-de-emprego-nesta-segunda-feira/",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "acritica",
+        "secao": "amazonas"
+      }
+    },
+    {
+      "id": "imprensa:acritica:cc8d1d77f122",
+      "fonte": "imprensa:acritica",
+      "nivel": "estadual",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Definidos os oito treinadores do Barezão 2027; Veja quem são",
+      "ementa": "O certame começa nos dias 9 e 10 de janeiro, com direito ao clássico Pai-Filho iniciando",
+      "data": "2026-11-29",
+      "url": "https://www.acritica.com/esportes/definidos-os-oito-treinadores-do-barezao-2027-veja-quem-sao/",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "acritica",
+        "secao": "amazonas"
+      }
+    },
+    {
+      "id": "imprensa:acritica:e282338bf0d3",
+      "fonte": "imprensa:acritica",
+      "nivel": "estadual",
+      "categoria": "noticia",
+      "sigla_tipo": "NOTICIA",
+      "titulo": "Santarém, no Pará, tem 172 casos de intoxicação por fumaça e decreta emergência",
+      "ementa": "Qualidade do ar segue em nível muito ruim no município paraense",
+      "data": "2026-11-29",
+      "url": "https://www.acritica.com/geral/santarem-no-para-tem-172-casos-de-intoxicacao-por-fumaca-e-decreta-emergencia/",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "veiculo": "acritica",
+        "secao": "amazonas"
+      }
+    }
+  ],
+  "fontes_indisponiveis": [],
+  "primeira_vez": {
+    "camara:2660383": "2026-11-27",
+    "camara:2660396": "2026-11-27",
+    "camara:2660404": "2026-11-27",
+    "camara:2660437": "2026-11-27",
+    "camara:2660442": "2026-11-27",
+    "camara:2660450": "2026-11-27",
+    "camara:2660453": "2026-11-27",
+    "camara:2660464": "2026-11-27",
+    "camara:2660478": "2026-11-27",
+    "camara:2660479": "2026-11-27",
+    "camara:2660480": "2026-11-27",
+    "camara:2660485": "2026-11-27",
+    "camara:2660486": "2026-11-27",
+    "camara:2660488": "2026-11-27",
+    "camara:2660498": "2026-11-27",
+    "aleam:materia:185249": "2026-11-24",
+    "aleam:materia:185255": "2026-11-25",
+    "aleam:materia:185256": "2026-11-25",
+    "cmm:materia:53196": "2026-11-25",
+    "cmm:materia:53197": "2026-11-25"
+  }
+}

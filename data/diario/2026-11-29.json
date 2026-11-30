@@ -1,0 +1,39 @@
+{
+  "data": "2026-11-29",
+  "temas": [
+    {
+      "slug": "lei-da-dosimetria",
+      "novo_hoje": "O STF começa a julgar a Lei da Dosimetria em 4 de dezembro, no plenário virtual. Uma estimativa do g1 aponta cerca de 455 condenados que poderiam ser beneficiados.",
+      "aviso_fonte_unica": "A estimativa de 455 condenados vem só do g1.",
+      "nome_curto": "Dosimetria no STF",
+      "linha_capa": "Ações contra a lei de penas do 8 de janeiro vão a julgamento em 4 de dezembro"
+    }
+  ],
+  "fichas": [
+    "camara:2660396",
+    "camara:2660450",
+    "camara:2660453",
+    "camara:2660442",
+    "camara:2660383",
+    "camara:2660404",
+    "camara:2660437",
+    "camara:2660464",
+    "camara:2660478",
+    "camara:2660479",
+    "camara:2660480",
+    "camara:2660485",
+    "camara:2660486",
+    "camara:2660488",
+    "camara:2660498",
+    "aleam:materia:185249",
+    "aleam:materia:185255",
+    "aleam:materia:185256",
+    "cmm:materia:53196",
+    "cmm:materia:53197"
+  ],
+  "mundo": [
+    "mundo:2026-11-29:1",
+    "mundo:2026-11-29:2",
+    "mundo:2026-11-29:3"
+  ]
+}
