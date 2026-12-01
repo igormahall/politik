@@ -1,99 +1,239 @@
 [
   {
     "item": {
-      "id": "senado:9141063",
+      "id": "camara:2660587",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 6018/2026",
+      "ementa": "Assegura aos trabalhadores terceirizados que exerçam atividades ou operações perigosas, nos termos da Norma Regulamentadora nº 16 do Ministério do Trabalho e Emprego, o direito ao adicional de periculosidade em condições de igualdade com os empregados contratados diretamente pela empresa tomadora dos serviços, dispõe sobre a perícia técnica independente para caracterização da periculosidade e dá outras providências.",
+      "data": "2026-11-30",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660587",
+      "autores": [
+        {
+          "nome": "Lindbergh Farias",
+          "partido": "PT",
+          "uf": "RJ"
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3206977",
+      "extra": {}
+    },
+    "primeira_vez": "2026-11-30"
+  },
+  {
+    "item": {
+      "id": "camara:2660589",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 6019/2026",
+      "ementa": "Altera as Leis nº 8.213, de 24 de julho de 1991, e nº 8.742, de 7 de dezembro de 1993, para estabelecer a obrigatoriedade de comunicação prévia aos beneficiários convocados para a realização de perícia médica ou avaliação periódica, bem como para disciplinar os procedimentos de bloqueio e suspensão dos benefícios em caso de não atendimento à convocação",
+      "data": "2026-11-30",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660589",
+      "autores": [
+        {
+          "nome": "Ana Paula Lima",
+          "partido": "PT",
+          "uf": "SC"
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3206979",
+      "extra": {}
+    },
+    "primeira_vez": "2026-11-30"
+  },
+  {
+    "item": {
+      "id": "camara:2660591",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 6020/2026",
+      "ementa": "Acrescenta o § 12 ao art. 26 da Lei nº 9.394, de 20 de dezembro de 1996, para prever o ensino da proteção animal e do direito dos animais como tema transversal e integrador nos currículos do ensino fundamental e do ensino médio.",
+      "data": "2026-11-30",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660591",
+      "autores": [
+        {
+          "nome": "Delegado Matheus Laiola",
+          "partido": "UNIÃO",
+          "uf": "PR"
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3206981",
+      "extra": {}
+    },
+    "primeira_vez": "2026-11-30"
+  },
+  {
+    "item": {
+      "id": "camara:2660714",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 4366/2024",
+      "ementa": "Altera a Lei nº 14.606, de 20 de junho de 2023, para instituir o uso do cordão com desenhos de tulipas vermelhas para identificação da pessoa com doença de Parkinson.",
+      "data": "2026-11-30",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660714",
+      "autores": [
+        {
+          "nome": "Senado Federal - Romário",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207188",
+      "extra": {
+        "indexacao": "alteração; Lei federal; Cordão tulipa vermelha; identificação; Pessoa com deficiência; Doença de Parkinson; obrigatoriedade; Documento"
+      }
+    },
+    "primeira_vez": "2026-11-30"
+  },
+  {
+    "item": {
+      "id": "camara:2660724",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 6021/2026",
+      "ementa": "Altera a Lei nº 10.703, de 18 de julho de 2003, para tornar obrigatória a verificação biométrica por reconhecimento facial na identificação dos titulares de linhas de telefonia móvel pré-paga.",
+      "data": "2026-11-30",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660724",
+      "autores": [
+        {
+          "nome": "Cezinha de Madureira",
+          "partido": "PL",
+          "uf": "SP"
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207199",
+      "extra": {}
+    },
+    "primeira_vez": "2026-11-30"
+  },
+  {
+    "item": {
+      "id": "camara:2660725",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 6022/2026",
+      "ementa": "Altera a Lei nº 12.007, de 29 de julho de 2009, para assegurar aos consumidores de serviços públicos ou privados, inclusive de abastecimento de água, esgotamento sanitário, distribuição de energia elétrica e serviços de valor adicionado, o acesso eletrônico a comprovantes individualizados de quitação de faturas.",
+      "data": "2026-11-30",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660725",
+      "autores": [
+        {
+          "nome": "Cezinha de Madureira",
+          "partido": "PL",
+          "uf": "SP"
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207200",
+      "extra": {}
+    },
+    "primeira_vez": "2026-11-30"
+  },
+  {
+    "item": {
+      "id": "camara:2660729",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 6023/2026",
+      "ementa": "Altera a Lei nº 9.394, de 20 de dezembro de 1996, para determinar que os dias de trabalho educacional e de efetivo trabalho escolar na educação básica ocorram exclusivamente em dias úteis.",
+      "data": "2026-11-30",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660729",
+      "autores": [
+        {
+          "nome": "Duda Salabert",
+          "partido": "PSOL",
+          "uf": "MG"
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207204",
+      "extra": {}
+    },
+    "primeira_vez": "2026-11-30"
+  },
+  {
+    "item": {
+      "id": "camara:2660730",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 6024/2026",
+      "ementa": "Altera o Código de Trânsito Brasileiro para prever plano de saída segura em eventos com impacto viário relevante e estabelecer critério de prioridade para a fiscalização de alcoolemia.",
+      "data": "2026-11-30",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660730",
+      "autores": [
+        {
+          "nome": "Clarissa Tércio",
+          "partido": "PP",
+          "uf": "PE"
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207205",
+      "extra": {}
+    },
+    "primeira_vez": "2026-11-30"
+  },
+  {
+    "item": {
+      "id": "camara:2660762",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PLP",
+      "titulo": "PLP 324/2026",
+      "ementa": "Dispõe sobre a securitização de créditos tributários contra a União relativos à Contribuição sobre Bens e Serviços (CBS), à Contribuição o PIS/Pasep, à Contribuição para o Financiamento da Seguridade Social (Cofins) e ao Imposto sobre Produtos Industrializados (IPI).",
+      "data": "2026-11-30",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2660762",
+      "autores": [
+        {
+          "nome": "Carlos Gomes",
+          "partido": "REPUBLICANOS",
+          "uf": "RS"
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207238",
+      "extra": {}
+    },
+    "primeira_vez": "2026-11-30"
+  },
+  {
+    "item": {
+      "id": "senado:9141111",
       "fonte": "senado",
       "nivel": "federal",
       "categoria": "proposicao",
       "sigla_tipo": "PL",
-      "titulo": "PL 6005/2026",
-      "ementa": "Institui medidas de prevenção e proteção da saúde dos trabalhadores contra a exposição ao calor excessivo e altera a Consolidação das Leis do Trabalho (CLT), aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943.",
-      "data": "2026-11-27",
-      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176628",
+      "titulo": "PL 6008/2026",
+      "ementa": "Estabelece diretrizes para a divulgação e a utilização de informações gerenciais no Setor Público, com a finalidade de promover a eficiência, aprimorar os serviços públicos e subsidiar o controle parlamentar e social.",
+      "data": "2026-11-30",
+      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176629",
       "autores": [
         {
-          "nome": "Jader Barbalho",
-          "partido": "MDB",
-          "uf": "PA"
+          "nome": "Renzo Braz",
+          "partido": "PP",
+          "uf": "MG"
         }
       ],
-      "url_documento": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/d4265ae5-a5b5-4e57-93b9-46713cb2aadd",
+      "url_documento": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/17b98354-6b18-4b21-900d-30161527dc70",
       "extra": {
         "tipoDocumento": "Projeto de Lei Ordinária",
         "situacaoAtual": "AGUARDANDO DESPACHO",
-        "codigoMateria": 176628
+        "codigoMateria": 176629
       }
     },
-    "primeira_vez": "2026-11-27"
-  },
-  {
-    "item": {
-      "id": "aleam:materia:185257",
-      "fonte": "aleam",
-      "nivel": "estadual",
-      "categoria": "proposicao",
-      "sigla_tipo": "PL",
-      "titulo": "Projeto de Lei Ordinária nº 648 de 2026",
-      "ementa": "Institui o Selo Amigo do Igarapé no âmbito do Estado do Amazonas.",
-      "data": "2026-11-25",
-      "url": "https://sapl.al.am.leg.br/materia/185257",
-      "autores": [
-        {
-          "nome": "Daniel Almeida",
-          "partido": "AVANTE",
-          "uf": "AM"
-        }
-      ],
-      "url_documento": "http://sapl.al.am.leg.br/media/sapl/public/materialegislativa/2026/185257/047492.pdf",
-      "extra": {}
-    },
-    "primeira_vez": "2026-11-25"
-  },
-  {
-    "item": {
-      "id": "aleam:materia:185258",
-      "fonte": "aleam",
-      "nivel": "estadual",
-      "categoria": "proposicao",
-      "sigla_tipo": "PL",
-      "titulo": "Projeto de Lei Ordinária nº 649 de 2026",
-      "ementa": "Dispõe sobre a proibição da diluição artificial de efluentes líquidos no âmbito do Estado do Amazonas.",
-      "data": "2026-11-25",
-      "url": "https://sapl.al.am.leg.br/materia/185258",
-      "autores": [
-        {
-          "nome": "Daniel Almeida",
-          "partido": "AVANTE",
-          "uf": "AM"
-        }
-      ],
-      "url_documento": "http://sapl.al.am.leg.br/media/sapl/public/materialegislativa/2026/185258/047493.pdf",
-      "extra": {}
-    },
-    "primeira_vez": "2026-11-25"
-  },
-  {
-    "item": {
-      "id": "aleam:materia:185259",
-      "fonte": "aleam",
-      "nivel": "estadual",
-      "categoria": "proposicao",
-      "sigla_tipo": "PL",
-      "titulo": "Projeto de Lei Ordinária nº 650 de 2026",
-      "ementa": "Dispõe diretrizes para a rastreabilidade, a transparência, a comprovação de resultados e a inclusão socioprodutiva nos sistemas de logística reversa no âmbito do Estado do Amazonas.",
-      "data": "2026-11-25",
-      "url": "https://sapl.al.am.leg.br/materia/185259",
-      "autores": [
-        {
-          "nome": "Daniel Almeida",
-          "partido": "AVANTE",
-          "uf": "AM"
-        }
-      ],
-      "url_documento": "http://sapl.al.am.leg.br/media/sapl/public/materialegislativa/2026/185259/047495.pdf",
-      "extra": {}
-    },
-    "primeira_vez": "2026-11-25"
+    "primeira_vez": "2026-11-30"
   },
   {
     "item": {
@@ -275,52 +415,6 @@
   },
   {
     "item": {
-      "id": "cmm:materia:53198",
-      "fonte": "cmm",
-      "nivel": "municipal",
-      "categoria": "proposicao",
-      "sigla_tipo": "PL",
-      "titulo": "Projeto de Lei nº 887 de 2026",
-      "ementa": "Estabelece diretrizes para o incentivo à empregabilidade, à capacitação tecnológica e ao empreendedorismo de mulheres a partir de 50 anos, instituindo o programa \"Mulher Manauara 50+\" no Município de Manaus.",
-      "data": "2026-11-25",
-      "url": "https://sapl.cmm.am.gov.br/materia/53198",
-      "autores": [
-        {
-          "nome": "DIEGO AFONSO",
-          "partido": "UNIÃO",
-          "uf": "AM"
-        }
-      ],
-      "url_documento": "http://sapl.cmm.am.gov.br/media/sapl/public/materialegislativa/2026/53198/pl_887_2026_diego_afonso_incentivo_a_empregabilidade_mulher_manauara_50.pdf",
-      "extra": {}
-    },
-    "primeira_vez": "2026-11-25"
-  },
-  {
-    "item": {
-      "id": "cmm:materia:53199",
-      "fonte": "cmm",
-      "nivel": "municipal",
-      "categoria": "proposicao",
-      "sigla_tipo": "PL",
-      "titulo": "Projeto de Lei nº 888 de 2026",
-      "ementa": "CONCEDE revisão salarial aos servidores públicos da Câmara Municipal de Manaus, com base no art. 37, X da Constituição Federal.",
-      "data": "2026-11-25",
-      "url": "https://sapl.cmm.am.gov.br/materia/53199",
-      "autores": [
-        {
-          "nome": "Mesa Diretora da CMM",
-          "partido": null,
-          "uf": null
-        }
-      ],
-      "url_documento": "http://sapl.cmm.am.gov.br/media/sapl/public/materialegislativa/2026/53199/pl_888_2026_mesa_diretora_revisao_salarial_cmm.pdf",
-      "extra": {}
-    },
-    "primeira_vez": "2026-11-25"
-  },
-  {
-    "item": {
       "id": "cmm:materia:53200",
       "fonte": "cmm",
       "nivel": "municipal",
@@ -479,5 +573,436 @@
       "extra": {}
     },
     "primeira_vez": "2026-11-27"
+  },
+  {
+    "item": {
+      "id": "cmm:materia:53207",
+      "fonte": "cmm",
+      "nivel": "municipal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "Projeto de Lei nº 896 de 2026",
+      "ementa": "ALTERA dispositivo da Lei n. 1.955, de 29 de dezembro de 2014, e dá outras providências. Mensagem n. 111/2026.",
+      "data": "2026-11-30",
+      "url": "https://sapl.cmm.am.gov.br/materia/53207",
+      "autores": [
+        {
+          "nome": "Executivo Municipal",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "http://sapl.cmm.am.gov.br/media/sapl/public/materialegislativa/2026/53207/pl_896_2026_exe__mun_mens._111_2026_altera_a_lei_1.955.pdf",
+      "extra": {}
+    },
+    "primeira_vez": "2026-11-30"
+  },
+  {
+    "item": {
+      "id": "cmm:materia:53209",
+      "fonte": "cmm",
+      "nivel": "municipal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "Projeto de Lei nº 897 de 2026",
+      "ementa": "ALTERA a Lei n. 2.218, de 4 de maio de 2017, que institui o Fundo Manaus Solidária (FMS). Mensagem n. 112/2026.",
+      "data": "2026-11-30",
+      "url": "https://sapl.cmm.am.gov.br/materia/53209",
+      "autores": [
+        {
+          "nome": "Executivo Municipal",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "http://sapl.cmm.am.gov.br/media/sapl/public/materialegislativa/2026/53209/pl_897_2026_exe__mun_mens._112_2026_altera_a_lei_2.218_fundo_manaus_solidario.pdf",
+      "extra": {}
+    },
+    "primeira_vez": "2026-11-30"
+  },
+  {
+    "item": {
+      "id": "cmm:materia:53210",
+      "fonte": "cmm",
+      "nivel": "municipal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "Projeto de Lei nº 898 de 2026",
+      "ementa": "Dispõe sobre a obrigatoriedade de identificação visual, por meio de pulseira na cor vermelha, de pacientes que possuam alergia a medicamentos, substâncias ou alimentos, nos hospitais, clínicas e unidades de pronto atendimento da rede privada no município de Manaus, e dá outras providências.",
+      "data": "2026-11-30",
+      "url": "https://sapl.cmm.am.gov.br/materia/53210",
+      "autores": [
+        {
+          "nome": "DIEGO AFONSO",
+          "partido": "UNIÃO",
+          "uf": "AM"
+        }
+      ],
+      "url_documento": "http://sapl.cmm.am.gov.br/media/sapl/public/materialegislativa/2026/53210/pl_898_2026_diego_afonso_identificacao_de_pacientes_com_alergia_pulseira_vermelho.pdf",
+      "extra": {}
+    },
+    "primeira_vez": "2026-11-30"
+  },
+  {
+    "item": {
+      "id": "cmm:materia:53211",
+      "fonte": "cmm",
+      "nivel": "municipal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "Projeto de Lei nº 899 de 2026",
+      "ementa": "Dispõe sobre a reserva de vagas e o estabelecimento de critério de desempate, em concursos públicos e processos seletivos simplificados promovidos pelos Poderes Executivo e Legislativo do Município de Manaus, para candidatos doadores regulares de sangue, e dá outras providências.",
+      "data": "2026-11-30",
+      "url": "https://sapl.cmm.am.gov.br/materia/53211",
+      "autores": [
+        {
+          "nome": "DIEGO AFONSO",
+          "partido": "UNIÃO",
+          "uf": "AM"
+        }
+      ],
+      "url_documento": "http://sapl.cmm.am.gov.br/media/sapl/public/materialegislativa/2026/53211/pl_899_2026_diego_afonso_criterios_de_desempate_candidatos_doadores_regulares_de_sangue.pdf",
+      "extra": {}
+    },
+    "primeira_vez": "2026-11-30"
+  },
+  {
+    "item": {
+      "id": "cmm:materia:53212",
+      "fonte": "cmm",
+      "nivel": "municipal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "Projeto de Lei nº 900 de 2026",
+      "ementa": "DISPÕE sobre a garantia de atendimento em pavimento acessível às pessoas idosas, às gestantes, às pessoas com criança de colo ou de até 5 (cinco) anos de idade, às pessoas com deficiência e às pessoas com transtorno do espectro autista (TEA) nas agências bancárias do Município de Manaus, e dá outras providências.",
+      "data": "2026-11-30",
+      "url": "https://sapl.cmm.am.gov.br/materia/53212",
+      "autores": [
+        {
+          "nome": "IVO NETO",
+          "partido": "DEMOCRATA",
+          "uf": "AM"
+        }
+      ],
+      "url_documento": "http://sapl.cmm.am.gov.br/media/sapl/public/materialegislativa/2026/53212/pl_900_2026_ivo_neto_atendimento_prioridade_agencias_bancarias.pdf",
+      "extra": {}
+    },
+    "primeira_vez": "2026-11-30"
+  },
+  {
+    "item": {
+      "id": "cmm:materia:53213",
+      "fonte": "cmm",
+      "nivel": "municipal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "Projeto de Lei nº 901 de 2026",
+      "ementa": "DISPÕE sobre a obrigatoriedade de as empresas prestadoras de serviços informarem previamente aos consumidores os dados dos funcionários que executarão serviços em suas residências ou sedes no Município de Manaus, e dá outras providências.",
+      "data": "2026-11-30",
+      "url": "https://sapl.cmm.am.gov.br/materia/53213",
+      "autores": [
+        {
+          "nome": "IVO NETO",
+          "partido": "DEMOCRATA",
+          "uf": "AM"
+        }
+      ],
+      "url_documento": "http://sapl.cmm.am.gov.br/media/sapl/public/materialegislativa/2026/53213/pl_901_2026_ivo_neto_dados_funcionarios_prestadores_de_servico.pdf",
+      "extra": {}
+    },
+    "primeira_vez": "2026-11-30"
+  },
+  {
+    "item": {
+      "id": "cmm:materia:53214",
+      "fonte": "cmm",
+      "nivel": "municipal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "Projeto de Lei nº 902 de 2026",
+      "ementa": "INSTITUI o Selo “Cultura Viva 60+ Manaus” como instrumento de reconhecimento e estímulo a iniciativas culturais voltadas à inclusão e ao protagonismo das pessoas idosas, e dá outras providências.",
+      "data": "2026-11-30",
+      "url": "https://sapl.cmm.am.gov.br/materia/53214",
+      "autores": [
+        {
+          "nome": "IVO NETO",
+          "partido": "DEMOCRATA",
+          "uf": "AM"
+        }
+      ],
+      "url_documento": null,
+      "extra": {}
+    },
+    "primeira_vez": "2026-11-30"
+  },
+  {
+    "item": {
+      "id": "cmm:materia:53215",
+      "fonte": "cmm",
+      "nivel": "municipal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "Projeto de Lei nº 903 de 2026",
+      "ementa": "CRIA o Selo “Profissional Contábil Amigo da Criança e da Pessoa Idosa”, no âmbito do Município de Manaus, e dá outras providências.",
+      "data": "2026-11-30",
+      "url": "https://sapl.cmm.am.gov.br/materia/53215",
+      "autores": [
+        {
+          "nome": "IVO NETO",
+          "partido": "DEMOCRATA",
+          "uf": "AM"
+        }
+      ],
+      "url_documento": "http://sapl.cmm.am.gov.br/media/sapl/public/materialegislativa/2026/53215/pl_903_2026_ivo_neto_profissional_contabil_amigo_da_crianca_e_da_pessoa_idosa.pdf",
+      "extra": {}
+    },
+    "primeira_vez": "2026-11-30"
+  },
+  {
+    "item": {
+      "id": "cmm:materia:53216",
+      "fonte": "cmm",
+      "nivel": "municipal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "Projeto de Lei nº 904 de 2026",
+      "ementa": "ESTABELECE diretrizes para a instalação de rampas de acesso entre o passeio público e a entrada dos estabelecimentos comerciais, industriais e de prestação de serviços no Município de Manaus, e dá outras providências.",
+      "data": "2026-11-30",
+      "url": "https://sapl.cmm.am.gov.br/materia/53216",
+      "autores": [
+        {
+          "nome": "IVO NETO",
+          "partido": "DEMOCRATA",
+          "uf": "AM"
+        }
+      ],
+      "url_documento": "http://sapl.cmm.am.gov.br/media/sapl/public/materialegislativa/2026/53216/pl_904_2026_ivo_neto_rampas_entre_o_passeio_publico_e_a_entrada_de_estabelecimentos.pdf",
+      "extra": {}
+    },
+    "primeira_vez": "2026-11-30"
+  },
+  {
+    "item": {
+      "id": "cmm:materia:53217",
+      "fonte": "cmm",
+      "nivel": "municipal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "Projeto de Lei nº 905 de 2026",
+      "ementa": "DISPÕE sobre os níveis máximos de emissão de ruídos, sons e vibrações no Município de Manaus, em regulamentação ao parágrafo único do art. 113 da Lei n. 605, de 24 de julho de 2001 (Código Ambiental do Município de Manaus), e dá outras providências.",
+      "data": "2026-11-30",
+      "url": "https://sapl.cmm.am.gov.br/materia/53217",
+      "autores": [
+        {
+          "nome": "IVO NETO",
+          "partido": "DEMOCRATA",
+          "uf": "AM"
+        }
+      ],
+      "url_documento": "http://sapl.cmm.am.gov.br/media/sapl/public/materialegislativa/2026/53217/pl_905_2026_ivo_neto_niveis_maximos_de_emissao_de_ruidos.pdf",
+      "extra": {}
+    },
+    "primeira_vez": "2026-11-30"
+  },
+  {
+    "item": {
+      "id": "cmm:materia:53218",
+      "fonte": "cmm",
+      "nivel": "municipal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "Projeto de Lei nº 906 de 2026",
+      "ementa": "INSTITUI diretrizes para a transparência, o mapeamento colaborativo e o acompanhamento histórico de pontos críticos de infraestrutura urbana nos bairros e comunidades do Município de Manaus, e dá outras providências.",
+      "data": "2026-11-30",
+      "url": "https://sapl.cmm.am.gov.br/materia/53218",
+      "autores": [
+        {
+          "nome": "PAI AMADO",
+          "partido": "AVANTE",
+          "uf": "AM"
+        }
+      ],
+      "url_documento": "http://sapl.cmm.am.gov.br/media/sapl/public/materialegislativa/2026/53218/pl_906_2026_pai_amado_acompanhamento_pontos_criticos_infraestrutura_urbana.pdf",
+      "extra": {}
+    },
+    "primeira_vez": "2026-11-30"
+  },
+  {
+    "item": {
+      "id": "cmm:materia:53219",
+      "fonte": "cmm",
+      "nivel": "municipal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "Projeto de Lei nº 907 de 2026",
+      "ementa": "INSTITUI diretrizes para o Programa Municipal “Memória Viva”, de conscientização, prevenção e apoio às pessoas com doença de Alzheimer e outras \r\ndemências e a seus familiares e cuidadores, no Município de Manaus, e dá outras providências.",
+      "data": "2026-11-30",
+      "url": "https://sapl.cmm.am.gov.br/materia/53219",
+      "autores": [
+        {
+          "nome": "IVO NETO",
+          "partido": "DEMOCRATA",
+          "uf": "AM"
+        }
+      ],
+      "url_documento": null,
+      "extra": {}
+    },
+    "primeira_vez": "2026-11-30"
+  },
+  {
+    "item": {
+      "id": "cmm:materia:53220",
+      "fonte": "cmm",
+      "nivel": "municipal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "Projeto de Lei nº 908 de 2026",
+      "ementa": "ESTABELECE diretrizes para o atendimento humanizado nos serviços públicos de saúde do Município de Manaus, e dá outras providências.",
+      "data": "2026-11-30",
+      "url": "https://sapl.cmm.am.gov.br/materia/53220",
+      "autores": [
+        {
+          "nome": "IVO NETO",
+          "partido": "DEMOCRATA",
+          "uf": "AM"
+        }
+      ],
+      "url_documento": "http://sapl.cmm.am.gov.br/media/sapl/public/materialegislativa/2026/53220/pl_908_2026_ivo_neto_atendimento_humanizado_nos_servicos_publicos_de_saude.pdf",
+      "extra": {}
+    },
+    "primeira_vez": "2026-11-30"
+  },
+  {
+    "item": {
+      "id": "cmm:materia:53221",
+      "fonte": "cmm",
+      "nivel": "municipal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "Projeto de Lei nº 909 de 2026",
+      "ementa": "INSTITUI o Programa Municipal de Incentivo à Bioeconomia Amazônica para Pequenos Produtores Urbanos e Rurais no Município de Manaus, e dá outras providências.",
+      "data": "2026-11-30",
+      "url": "https://sapl.cmm.am.gov.br/materia/53221",
+      "autores": [
+        {
+          "nome": "IVO NETO",
+          "partido": "DEMOCRATA",
+          "uf": "AM"
+        }
+      ],
+      "url_documento": "http://sapl.cmm.am.gov.br/media/sapl/public/materialegislativa/2026/53221/pl_909_2026_ivo_neto_incentivo_a_bioeconomia_amazonica.pdf",
+      "extra": {}
+    },
+    "primeira_vez": "2026-11-30"
+  },
+  {
+    "item": {
+      "id": "cmm:materia:53222",
+      "fonte": "cmm",
+      "nivel": "municipal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "Projeto de Lei nº 910 de 2026",
+      "ementa": "INSTITUI diretrizes para o Programa “Carreta da Saúde Animal” no Município de Manaus, e dá outras providências.",
+      "data": "2026-11-30",
+      "url": "https://sapl.cmm.am.gov.br/materia/53222",
+      "autores": [
+        {
+          "nome": "IVO NETO",
+          "partido": "DEMOCRATA",
+          "uf": "AM"
+        }
+      ],
+      "url_documento": "http://sapl.cmm.am.gov.br/media/sapl/public/materialegislativa/2026/53222/pl_910_2026_ivo_neto_programa_carreta_da_saude_animal.pdf",
+      "extra": {}
+    },
+    "primeira_vez": "2026-11-30"
+  },
+  {
+    "item": {
+      "id": "cmm:materia:53223",
+      "fonte": "cmm",
+      "nivel": "municipal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "Projeto de Lei nº 911 de 2026",
+      "ementa": "ALTERA o caput do art. 1º da lei n. 539, de 12 de julho de 2023, que dispõe sobre a Verba de Gabinete dos Vereadores da Câmara Municipal de Manaus e dá outras providências.",
+      "data": "2026-11-30",
+      "url": "https://sapl.cmm.am.gov.br/materia/53223",
+      "autores": [
+        {
+          "nome": "Mesa Diretora da CMM",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "http://sapl.cmm.am.gov.br/media/sapl/public/materialegislativa/2026/53223/pl_911_2026_mesa_diretora_verba_de_gabinete.pdf",
+      "extra": {}
+    },
+    "primeira_vez": "2026-11-30"
+  },
+  {
+    "item": {
+      "id": "cmm:materia:53224",
+      "fonte": "cmm",
+      "nivel": "municipal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "Projeto de Lei nº 912 de 2026",
+      "ementa": "INSTITUI o Circuito Presença Negra no Centro Histórico de Manaus, e dá outras providências.",
+      "data": "2026-11-30",
+      "url": "https://sapl.cmm.am.gov.br/materia/53224",
+      "autores": [
+        {
+          "nome": "IVO NETO",
+          "partido": "DEMOCRATA",
+          "uf": "AM"
+        }
+      ],
+      "url_documento": "http://sapl.cmm.am.gov.br/media/sapl/public/materialegislativa/2026/53224/pl_912_2026_ivo_neto_circuito_presenca_negra.pdf",
+      "extra": {}
+    },
+    "primeira_vez": "2026-11-30"
+  },
+  {
+    "item": {
+      "id": "cmm:materia:53225",
+      "fonte": "cmm",
+      "nivel": "municipal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "Projeto de Lei nº 913 de 2026",
+      "ementa": "ALTERA dispositivos da Lei nº 552, de 14 de dezembro de 2023, que dispõe sobre o Plano de Cargos, Carreiras e Remuneração dos Servidores da Câmara Municipal  de  Manaus, e dá outras providências.",
+      "data": "2026-11-30",
+      "url": "https://sapl.cmm.am.gov.br/materia/53225",
+      "autores": [
+        {
+          "nome": "Mesa Diretora da CMM",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "http://sapl.cmm.am.gov.br/media/sapl/public/materialegislativa/2026/53225/pl_913_2026_mesa_diretora_altera_lei_n.552__2023_pccr_cmm_.pdf",
+      "extra": {}
+    },
+    "primeira_vez": "2026-11-30"
+  },
+  {
+    "item": {
+      "id": "cmm:materia:53208",
+      "fonte": "cmm",
+      "nivel": "municipal",
+      "categoria": "proposicao",
+      "sigla_tipo": "VETO",
+      "titulo": "Veto nº 32 de 2026",
+      "ementa": "VETO TOTAL ao Projeto de Lei n. 259/2026, de autoria do Vereador José Ricardo Wendling que “DISPÕE sobre a criação do Programa Permanente de Exames Preventivos do Câncer de Mama e do Colo do Útero no município de Manaus”. Mensagem n. 110/2026.",
+      "data": "2026-11-30",
+      "url": "https://sapl.cmm.am.gov.br/materia/53208",
+      "autores": [],
+      "url_documento": "http://sapl.cmm.am.gov.br/media/sapl/public/materialegislativa/2026/53208/vt_032_pl_259-2026_ver.ze_ricardo_mens.110_2026.pdf",
+      "extra": {}
+    },
+    "primeira_vez": "2026-11-30"
   }
 ]

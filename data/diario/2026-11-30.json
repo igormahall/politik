@@ -1,0 +1,60 @@
+{
+  "data": "2026-11-30",
+  "temas": [
+    {
+      "slug": "caso-master",
+      "novo_hoje": "A PF indiciou Daniel Vorcaro e outras 13 pessoas no inquérito sobre a “Turma”, grupo suspeito de vigiar adversários e obter informações sigilosas. O documento foi enviado ao STF.",
+      "aviso_fonte_unica": null,
+      "nome_curto": "Caso Master",
+      "linha_capa": "PF indicia Vorcaro e outras 13 pessoas na investigação da “Turma”"
+    },
+    {
+      "slug": "prisao-domiciliar-bolsonaro",
+      "novo_hoje": "O boletim médico de segunda-feira (30) diz que Bolsonaro tem evolução clínica satisfatória e melhora significativa. Ele segue internado, sem previsão de alta.",
+      "aviso_fonte_unica": null,
+      "nome_curto": "Internação de Bolsonaro",
+      "linha_capa": "Boletim médico aponta melhora clínica, mas sem previsão de alta"
+    },
+    {
+      "slug": "saida-de-flavio-bolsonaro-do-pais",
+      "novo_hoje": "A Primeira Turma do STF manteve a suspensão dos passaportes de Flávio Bolsonaro, que está nos EUA. Os ministros seguiram o voto de Alexandre de Moraes.",
+      "aviso_fonte_unica": null,
+      "nome_curto": "Saída de Flávio",
+      "linha_capa": "STF mantém passaportes do senador cancelados"
+    },
+    {
+      "slug": "pec-da-seguranca-publica",
+      "novo_hoje": "Lula convidou o vice-presidente Geraldo Alckmin para comandar o Ministério da Segurança Pública, que deve começar a funcionar em 2027. A PEC aguarda promulgação.",
+      "aviso_fonte_unica": null,
+      "nome_curto": "PEC da Segurança",
+      "linha_capa": "Lula convida Alckmin para comandar nova pasta de 2027"
+    }
+  ],
+  "fichas": [
+    "senado:9122817:sit:2026-11-30",
+    "senado:9128515:sit:2026-11-30",
+    "dou:leg:44479282",
+    "camara:2660534",
+    "camara:2660535",
+    "camara:2660539",
+    "camara:2660541",
+    "camara:2660626",
+    "senado:9118955:sit:2026-11-30",
+    "senado:9120441:sit:2026-11-30",
+    "dou:leg:44476782",
+    "dou:leg:44476734",
+    "camara:2660527",
+    "camara:2660533",
+    "camara:2660542",
+    "aleam:materia:185257",
+    "aleam:materia:185258",
+    "aleam:materia:185259",
+    "cmm:materia:53198",
+    "cmm:materia:53199"
+  ],
+  "mundo": [
+    "mundo:2026-11-30:1",
+    "mundo:2026-11-30:2",
+    "mundo:2026-11-30:3"
+  ]
+}
