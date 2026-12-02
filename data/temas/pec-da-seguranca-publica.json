@@ -3,10 +3,10 @@
   "nome": "PEC da Segurança Pública",
   "inicio": "2026-03-01",
   "ativo": true,
-  "ultima_novidade": "2026-11-30",
+  "ultima_novidade": "2026-12-01",
   "palavras_chave": ["PEC da Segurança Pública", "PEC 18/2025", "Sistema Único de Segurança Pública", "Rogério Carvalho"],
-  "resumo_ate_aqui": "O Senado aprovou em dois turnos, em 3 de novembro de 2026, a PEC da Segurança Pública, que já tinha sido aprovada pela Câmara. As emendas sobre redução da maioridade penal foram separadas e vão tramitar como outra proposta. Em 5 de novembro, Lula disse, segundo apenas a Agência Brasil, que vai enviar uma medida provisória criando o Ministério da Segurança Pública. Em 6 de novembro, segundo apenas o g1, Lula marcou reunião para discutir a recriação da pasta. Em 22 de novembro, segundo apenas o g1, a PEC exige que a polícia municipal seja mantida com dinheiro da própria prefeitura. Em 30 de novembro, Lula convidou Geraldo Alckmin para comandar o Ministério da Segurança Pública, que começa a funcionar em 2027.",
-  "explica_do_zero": "Em março de 2026, a Câmara aprovou a PEC da Segurança Pública por 461 votos a 14, segundo o presidente da Casa, Hugo Motta. A CCJ do Senado aprovou o texto-base no início de setembro, com o mesmo conteúdo já aprovado pelos deputados.\n\nEm 3 de novembro, o plenário do Senado aprovou a PEC em dois turnos, com 73 votos no primeiro e 75 no segundo, sem votos contrários. Os senadores também aprovaram, por 38 votos a 36, separar as emendas sobre redução da maioridade penal, que passaram a tramitar como propostas próprias.\n\nSegundo apenas a Agência Brasil, o presidente Lula prometeu, depois da aprovação, criar o Ministério da Segurança Pública. Em 5 de novembro, disse que vai enviar a medida provisória (MP) que cria o ministério, e que a discussão sobre ela começaria no dia seguinte.\n\nSegundo apenas a Folha, o prefeito Ricardo Nunes (MDB) vai voltar a chamar a GCM (Guarda Civil Metropolitana) de Polícia Municipal, após a aprovação da PEC.\n\nEm 6 de novembro, segundo apenas o g1, Lula marcou uma reunião para discutir a recriação do Ministério da Segurança Pública, pasta que existiu no governo Temer. O mesmo veículo informa que o texto aprovado seguiu para promulgação.\n\nSegundo apenas o g1, em 22 de novembro, a PEC permite que municípios criem polícia municipal, do zero ou a partir de guardas civis, mas exige que a corporação seja mantida com dinheiro arrecadado pela própria prefeitura, sem contar repasses federais e estaduais. O deputado Aluisio Mendes (Republicanos–MA), que presidiu a comissão especial da Câmara, estima que a maioria das cidades terá dificuldade para cumprir a regra.",
+  "resumo_ate_aqui": "O Senado aprovou em dois turnos, em 3 de novembro de 2026, a PEC da Segurança Pública, que já tinha sido aprovada pela Câmara. Em 30 de novembro, Lula convidou Geraldo Alckmin para comandar o Ministério da Segurança Pública, que começa a funcionar em 2027. A promulgação da PEC está marcada para quinta-feira (3 de dezembro), às 10h, em sessão do Congresso no plenário do Senado.",
+  "explica_do_zero": "Em março de 2026, a Câmara aprovou a PEC da Segurança Pública por 461 votos a 14, segundo o presidente da Casa, Hugo Motta. Segundo apenas a Agência Brasil, a CCJ do Senado aprovou o texto-base em setembro, com o mesmo conteúdo.\n\nEm 3 de novembro, o plenário do Senado aprovou a PEC em dois turnos, com 73 e 75 votos e sem votos contrários. Os senadores também separaram as emendas sobre redução da maioridade penal, que passaram a tramitar como outra proposta.\n\nSegundo apenas a Agência Brasil, Lula prometeu criar o Ministério da Segurança Pública depois da aprovação. Em 30 de novembro, convidou o vice-presidente Geraldo Alckmin para comandar a pasta.\n\nSegundo apenas o g1, a PEC permite que municípios criem polícia municipal, mas exige que ela seja mantida com dinheiro da própria prefeitura, sem contar repasses federais e estaduais.\n\nO texto será promulgado na quinta-feira (3 de dezembro), às 10h, em sessão do Congresso no plenário do Senado, conduzida por Davi Alcolumbre.",
   "linha_do_tempo": [
     {
       "data": "2026-03-01",
@@ -83,6 +83,16 @@
         {"nome": "Agência Brasil", "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/alckmin-vai-comandar-o-ministerio-da-seguranca-publica"},
         {"nome": "g1", "url": "https://g1.globo.com/politica/noticia/2026/11/30/alcolumbre-parabeniza-geraldo-alckmin-apos-vice-presidente-ser-indicado-a-ministro-da-seguranca-publica.ghtml"},
         {"nome": "Agência Senado", "url": "https://www12.senado.leg.br/noticias/materias/2026/11/30/davi-celebra-indicacao-de-geraldo-alckmin-para-ministerio-da-seguranca-publica"}
+      ],
+      "fonte_unica": false
+    },
+    {
+      "data": "2026-12-01",
+      "fato": "O Congresso promulga a PEC da Segurança Pública na quinta-feira (3), às 10h, em sessão solene no plenário do Senado, conduzida por Davi Alcolumbre.",
+      "fontes": [
+        {"nome": "Agência Senado", "url": "https://www12.senado.leg.br/noticias/materias/2026/12/01/congresso-nacional-vai-promulgar-pec-da-seguranca-publica-nesta-quinta-feira"},
+        {"nome": "Agência Câmara", "url": "https://www.camara.leg.br/noticias/1324739-pec-da-seguranca-publica-sera-promulgada-nesta-quinta-feira"},
+        {"nome": "g1", "url": "https://g1.globo.com/politica/noticia/2026/12/01/apos-lula-escolher-alckmin-como-ministro-alcolumbre-marca-promulgacao-da-pec-da-seguranca-publica.ghtml"}
       ],
       "fonte_unica": false
     }

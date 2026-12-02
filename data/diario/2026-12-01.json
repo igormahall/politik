@@ -1,0 +1,54 @@
+{
+  "data": "2026-12-01",
+  "temas": [
+    {
+      "slug": "caso-master",
+      "novo_hoje": "Paulo Gonet pediu a Edson Fachin que a PF complemente o relatório sobre ministros do STF com o Banco Master, porque o documento inicial não incluiu áudios e imagens. Segundo apenas o Estadão, a PGR diz que Fachin impôs “limites de atuação” à PF nesses relatórios.",
+      "aviso_fonte_unica": "A informação de que Fachin impôs limites de atuação à PF vem só do Estadão.",
+      "nome_curto": "Caso Master",
+      "linha_capa": "Gonet pede à PF que complete relatório sobre ministros do STF"
+    },
+    {
+      "slug": "nova-chefia-da-fazenda-2027",
+      "novo_hoje": "Em seu primeiro discurso público como futuro ministro, no almoço da Febraban, Trabuco disse que vai cumprir as metas fiscais, conter despesas e estabilizar a dívida pública. No mesmo dia, o Ibovespa caiu 2,08%, segundo a Agência Brasil e a Gazeta do Povo.",
+      "aviso_fonte_unica": null,
+      "nome_curto": "Novo ministro da Fazenda",
+      "linha_capa": "Trabuco promete cumprir metas fiscais em primeiro discurso público"
+    },
+    {
+      "slug": "pec-da-seguranca-publica",
+      "novo_hoje": "O Congresso promulga a PEC da Segurança Pública na quinta-feira (3), às 10h, em sessão solene no plenário do Senado, com Davi Alcolumbre conduzindo a cerimônia.",
+      "aviso_fonte_unica": null,
+      "nome_curto": "PEC da Segurança",
+      "linha_capa": "Congresso promulga na quinta (3) mudanças contra o crime organizado"
+    }
+  ],
+  "fichas": [
+    "dou:leg:44489421",
+    "dou:leg:44489762",
+    "dou:leg:44491014",
+    "dou:leg:44491112",
+    "dou:leg:44491388",
+    "dou:leg:44491176",
+    "dou:leg:44490886",
+    "dou:leg:44490656",
+    "dou:leg:44491269",
+    "dou:leg:44490362",
+    "dou:leg:44490726",
+    "dou:leg:44490292",
+    "dou:leg:44490082",
+    "dou:leg:44491084",
+    "dou:leg:44490222",
+    "aleam:materia:185284",
+    "aleam:materia:185260",
+    "aleam:materia:185261",
+    "cmm:materia:53200",
+    "cmm:materia:53201"
+  ],
+  "mundo": [
+    "mundo:2026-12-01:1",
+    "mundo:2026-12-01:2",
+    "mundo:2026-12-01:3",
+    "mundo:2026-12-01:4"
+  ]
+}
