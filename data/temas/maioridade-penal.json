@@ -3,10 +3,10 @@
   "nome": "Redução da maioridade penal",
   "inicio": "2026-11-03",
   "ativo": true,
-  "ultima_novidade": "2026-12-01",
+  "ultima_novidade": "2026-12-02",
   "palavras_chave": ["maioridade penal", "PEC 19/2026", "PEC 20/2026", "PEC 32/2015", "Rogério Marinho", "Camilo Santana"],
-  "resumo_ate_aqui": "Duas propostas (PEC 19/2026 e PEC 20/2026) tratam de reduzir a maioridade penal, hoje de 18 anos. A Câmara analisa a PEC 32/2015 em comissão especial, cujo relator, Mendonça Filho (PL–PE), vai apresentar parecer favorável à redução. Em 30 de novembro, a Agência Câmara informou que a comissão especial adiou para quarta-feira (2) a votação do parecer.",
-  "explica_do_zero": "A maioridade penal hoje é de 18 anos. Em 3 de novembro, o Senado aprovou a PEC da Segurança Pública e separou dela as emendas sobre o tema. As emendas viraram a PEC 19/2026, de Rogério Marinho (PL–RN), que reduz para 16 anos como regra geral e para 14 em crimes hediondos, e a PEC 20/2026, de Camilo Santana (PT–CE), que reduz para 16 anos só nos crimes hediondos.\n\nEm 4 de novembro, Alcolumbre tirou o tema da pauta do Senado e disse que vai aguardar a Câmara, onde a PEC 32/2015 está em comissão especial.\n\nEm novembro, a comissão ouviu o governo, que defende a redução só para crimes hediondos, e magistrados da infância e da juventude, que se opõem. Segundo apenas a Agência Câmara, o relator Mendonça Filho marcou a votação do parecer para 1º de dezembro, e a comissão a adiou para 2 de dezembro.\n\nSegundo apenas a Folha, o relatório só deve ser apresentado no início de dezembro, e a votação no plenário da Câmara só deve ocorrer a partir de 7 de dezembro.\n\nEm 1º de dezembro, segundo apenas a Folha, magistrados da Justiça Juvenil de fóruns do país assinaram, na quinta-feira (26), uma carta contra a PEC.",
+  "resumo_ate_aqui": "Duas propostas (PEC 19/2026 e PEC 20/2026) tratam de reduzir a maioridade penal, hoje de 18 anos. A Câmara analisa a PEC 32/2015 em comissão especial, cujo relator, Mendonça Filho (PL–PE), vai apresentar parecer favorável à redução. Em 2 de dezembro, o relator apresentou parecer que propõe reduzir a maioridade penal para 16 anos em qualquer crime. A comissão pediu vista coletiva e adiou a votação para terça-feira (8).",
+  "explica_do_zero": "A maioridade penal hoje é de 18 anos. Em 3 de novembro, o Senado aprovou a PEC da Segurança Pública e separou dela as emendas sobre o tema. As emendas viraram a PEC 19/2026, de Rogério Marinho (PL–RN), que reduz para 16 anos como regra geral e para 14 em crimes hediondos, e a PEC 20/2026, de Camilo Santana (PT–CE), que reduz para 16 anos só nos crimes hediondos.\n\nEm 4 de novembro, Alcolumbre tirou o tema da pauta do Senado e disse que vai aguardar a Câmara, onde a PEC 32/2015 está em comissão especial.\n\nEm novembro, a comissão ouviu o governo, que defende a redução só para crimes hediondos, e magistrados da infância e da juventude, que se opõem. Segundo apenas a Agência Câmara, o relator Mendonça Filho marcou a votação do parecer para 1º de dezembro, e a comissão a adiou para 2 de dezembro.\n\nSegundo apenas a Folha, o relatório só deve ser apresentado no início de dezembro, e a votação no plenário da Câmara só deve ocorrer a partir de 7 de dezembro.\n\nEm 1º de dezembro, segundo apenas a Folha, magistrados da Justiça Juvenil de fóruns do país assinaram, na quinta-feira (26), uma carta contra a PEC.\n\nEm 2 de dezembro, o relator Mendonça Filho (PL–PE) apresentou o parecer, que propõe 16 anos para qualquer crime e regras separadas para presos de 16 e 17 anos. A comissão pediu vista coletiva e adiou a votação para terça-feira (8). Segundo apenas a Agência Câmara, o presidente da Câmara, Hugo Motta, indicou que a PEC pode ir ao plenário no mesmo dia em que a comissão a aprovar.",
   "linha_do_tempo": [
     {
       "data": "2026-11-03",
@@ -255,6 +255,36 @@
       "fato": "Segundo apenas a Folha, magistrados da Justiça Juvenil de fóruns do Brasil assinaram, na quinta-feira (26), uma carta contra a PEC que reduz a maioridade penal para 16 anos.",
       "fontes": [{"nome": "Folha de S.Paulo", "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/magistrados-da-justica-juvenil-divulgam-carta-contra-pec-da-reducao-da-maioriade-penal.shtml"}],
       "fonte_unica": true
+    },
+    {
+      "data": "2026-12-02",
+      "fato": "O relator, Mendonça Filho (PL–PE), apresentou parecer que propõe reduzir a maioridade penal de 18 para 16 anos para qualquer crime, e não só para os hediondos. Os integrantes da comissão pediram vista coletiva, e a votação foi adiada para terça-feira (8).",
+      "fontes": [{"nome": "Agência Câmara", "url": "https://www.camara.leg.br/noticias/1325227-relator-propoe-reduzir-maioridade-penal-de-18-para-16-anos-para-todos-os-crimes-votacao-sera-no-dia-8"}, {"nome": "Agência Brasil", "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/relator-apresenta-parecer-por-reducao-da-maioridade-penal-para-16-anos"}, {"nome": "g1", "url": "https://g1.globo.com/politica/noticia/2026/12/02/relator-da-camara-propoe-reduzir-maioridade-penal-para-16-anos-para-todos-os-crimes.ghtml"}],
+      "fonte_unica": false
+    },
+    {
+      "data": "2026-12-02",
+      "fato": "O parecer separa os jovens de 16 e 17 anos condenados dos presos adultos, com penas que podem ser menores que as dos adultos. Uma lei posterior, aprovada em até seis meses após a promulgação da emenda, detalharia as regras.",
+      "fontes": [{"nome": "Agência Câmara", "url": "https://www.camara.leg.br/noticias/1325227-relator-propoe-reduzir-maioridade-penal-de-18-para-16-anos-para-todos-os-crimes-votacao-sera-no-dia-8"}, {"nome": "Agência Brasil", "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/relator-apresenta-parecer-por-reducao-da-maioridade-penal-para-16-anos"}],
+      "fonte_unica": false
+    },
+    {
+      "data": "2026-12-02",
+      "fato": "Segundo apenas a Agência Câmara, o presidente da Câmara, Hugo Motta, indicou que a PEC pode ir ao plenário no mesmo dia em que a comissão a aprovar.",
+      "fontes": [{"nome": "Agência Câmara", "url": "https://www.camara.leg.br/noticias/1325227-relator-propoe-reduzir-maioridade-penal-de-18-para-16-anos-para-todos-os-crimes-votacao-sera-no-dia-8"}],
+      "fonte_unica": true
+    },
+    {
+      "data": "2026-12-02",
+      "fato": "Segundo apenas a Agência Brasil, o presidente da Câmara, Hugo Motta, se comprometeu a levar a PEC ao plenário ainda em dezembro.",
+      "fontes": [{"nome": "Agência Brasil", "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/relator-apresenta-parecer-por-reducao-da-maioridade-penal-para-16-anos"}],
+      "fonte_unica": true
+    },
+    {
+      "data": "2026-12-02",
+      "fato": "A Câmara registrou quatro requerimentos sobre a PEC 32/2015: três para retirá-la da pauta e um para adiar a discussão. A fonte não diz o resultado das votações.",
+      "fontes": [{"nome": "Câmara dos Deputados", "url": "https://www.camara.leg.br/propostas-legislativas/2661254"}, {"nome": "Câmara dos Deputados", "url": "https://www.camara.leg.br/propostas-legislativas/2661255"}, {"nome": "Câmara dos Deputados", "url": "https://www.camara.leg.br/propostas-legislativas/2661264"}, {"nome": "Câmara dos Deputados", "url": "https://www.camara.leg.br/propostas-legislativas/2661279"}],
+      "fonte_unica": false
     }
   ]
 }

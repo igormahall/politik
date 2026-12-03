@@ -1,0 +1,73 @@
+{
+  "data": "2026-12-02",
+  "temas": [
+    {
+      "slug": "maioridade-penal",
+      "novo_hoje": "O relator, Mendonça Filho (PL–PE), apresentou parecer que reduz a maioridade penal de 18 para 16 anos para qualquer crime. A votação na comissão foi adiada para terça-feira (8), após pedido de vista.",
+      "aviso_fonte_unica": null,
+      "nome_curto": "Maioridade penal",
+      "linha_capa": "Relator propõe 16 anos para todos os crimes; votação fica para dia 8"
+    },
+    {
+      "slug": "pl-dos-mercados-digitais",
+      "novo_hoje": "A Câmara registrou um pedido para tirar o projeto da pauta. O relator apresentou nova versão que amplia de quatro para seis os critérios para uma empresa ser enquadrada como de relevância sistêmica, e Hugo Motta prometeu votação na quinta-feira (3).",
+      "aviso_fonte_unica": "A nova versão do relator vem só da Agência Brasil, e a promessa de votação na quinta vem só da Folha.",
+      "nome_curto": "Regulação das big techs",
+      "linha_capa": "Câmara registra pedido para retirar projeto de plataformas digitais da pauta"
+    },
+    {
+      "slug": "nova-chefia-da-fazenda-2027",
+      "novo_hoje": "Durigan disse que Trabuco vai participar de todas as decisões da equipe econômica até o fim do ano, inclusive da PEC fiscal. Os dois se reuniram com Lula no Palácio do Planalto nesta quarta-feira (2).",
+      "aviso_fonte_unica": null,
+      "nome_curto": "Novo ministro da Fazenda",
+      "linha_capa": "Durigan diz que Trabuco dividirá as decisões da equipe até o fim do ano"
+    },
+    {
+      "slug": "pacote-de-ajuste-fiscal-2027",
+      "novo_hoje": "Durigan disse que a nova PEC de ajuste fiscal é para os próximos anos e que o governo quer enviá-la ao Congresso ainda em dezembro. A proposta não está fechada, e a decisão final é de Lula.",
+      "aviso_fonte_unica": null,
+      "nome_curto": "Ajuste fiscal de 2027",
+      "linha_capa": "Durigan diz que nova PEC é para os próximos anos; Lula dá a palavra final"
+    },
+    {
+      "slug": "lei-da-dosimetria",
+      "novo_hoje": "Segundo apenas a Gazeta do Povo, Moraes rejeitou pedido do PSOL–Rede para que o julgamento da lei fosse presencial, e a análise segue no plenário virtual.",
+      "aviso_fonte_unica": null,
+      "nome_curto": "Penas do 8 de janeiro",
+      "linha_capa": "Ações contra a lei seguem para julgamento no plenário virtual do STF"
+    },
+    {
+      "slug": "violencia-e-assedio-eleitoral-2026",
+      "novo_hoje": "A Câmara registrou a PRC 57/2026, que prevê no código de ética da Casa o conceito de violência política de gênero e raça. Moraes rejeitou pedido do ex-ministro Ciro Gomes para derrubar condenação por violência política de gênero.",
+      "aviso_fonte_unica": "A decisão de Moraes sobre Ciro Gomes vem só da CartaCapital.",
+      "nome_curto": "Assédio eleitoral",
+      "linha_capa": "Câmara registra proposta sobre violência política de gênero e raça no código"
+    }
+  ],
+  "fichas": [
+    "camara:2661474",
+    "camara:2661254",
+    "camara:2661255",
+    "camara:2661264",
+    "camara:2661279",
+    "camara:2661427",
+    "camara:2661430",
+    "camara:2661457",
+    "camara:2661459",
+    "camara:2661488",
+    "camara:2661489",
+    "camara:2661512",
+    "camara:2661516",
+    "camara:2661517",
+    "camara:2661535",
+    "aleam:materia:185262",
+    "aleam:materia:185263",
+    "aleam:materia:185264",
+    "cmm:materia:53202",
+    "cmm:materia:53203"
+  ],
+  "mundo": [
+    "mundo:2026-12-02:1",
+    "mundo:2026-12-02:2"
+  ]
+}
