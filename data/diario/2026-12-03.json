@@ -1,0 +1,65 @@
+{
+  "data": "2026-12-03",
+  "temas": [
+    {
+      "slug": "pl-dos-mercados-digitais",
+      "novo_hoje": "A Câmara aprovou o PL dos mercados digitais por 311 votos a 160 e duas abstenções, e o texto segue para o Senado. O relator apresentou um substitutivo com mudanças antes da votação.",
+      "aviso_fonte_unica": null,
+      "nome_curto": "PL dos mercados digitais",
+      "linha_capa": "Câmara aprova regras do Cade para big techs e envia texto ao Senado"
+    },
+    {
+      "slug": "pec-da-seguranca-publica",
+      "novo_hoje": "O Congresso promulgou nesta quinta-feira (3) a Emenda Constitucional 142, que inclui o Sistema Único de Segurança Pública na Constituição. Lula assinou a medida provisória que cria o Ministério da Segurança Pública, comandado por Geraldo Alckmin.",
+      "aviso_fonte_unica": "A assinatura da medida provisória que cria o ministério vem só da Agência Brasil.",
+      "nome_curto": "PEC da Segurança Pública",
+      "linha_capa": "Congresso promulga emenda que põe o Susp na Constituição"
+    },
+    {
+      "slug": "lei-da-dosimetria",
+      "novo_hoje": "Moraes rejeitou o pedido do PSOL–Rede para julgamento presencial, e a análise da lei segue no plenário virtual, que começa nesta sexta-feira (4). O Instituto Vladimir Herzog também pediu julgamento presencial, e diz que a proximidade com reunião entre Moraes e líderes do Congresso levanta suspeitas.",
+      "aviso_fonte_unica": "O pedido do Instituto Vladimir Herzog vem só da CartaCapital.",
+      "nome_curto": "Lei da Dosimetria",
+      "linha_capa": "STF começa a julgar nesta sexta redução de penas do 8 de janeiro"
+    },
+    {
+      "slug": "caso-master",
+      "novo_hoje": "Fachin determinou que a PF complemente os relatórios sobre as relações de ministros do STF com Daniel Vorcaro, e reforçou o dever de a PF comunicar indícios de crimes.",
+      "aviso_fonte_unica": null,
+      "nome_curto": "Caso Master",
+      "linha_capa": "Fachin manda PF complementar relatórios sobre ministros do STF"
+    },
+    {
+      "slug": "pacote-de-ajuste-fiscal-2027",
+      "novo_hoje": "O governo prepara uma segunda etapa do ajuste fiscal, com medidas para conter despesas e aumentar a arrecadação. O dólar fechou em alta de 1,77%, a R$ 5,68, e a Secom negou que Lula tenha recuado sobre os limites para saúde e educação.",
+      "aviso_fonte_unica": "A alta do dólar e a nota da Secom vêm só da Agência Brasil.",
+      "nome_curto": "Pacote de ajuste fiscal"
+    }
+  ],
+  "fichas": [
+    "camara:2661583",
+    "camara:2661585",
+    "camara:2661587",
+    "camara:2661588",
+    "camara:2661590",
+    "camara:2661591",
+    "camara:2661781",
+    "camara:2661782",
+    "camara:2661788",
+    "camara:2661789",
+    "camara:2661807",
+    "camara:2661808",
+    "camara:2661834",
+    "camara:2661835",
+    "camara:2661848",
+    "aleam:materia:185291",
+    "aleam:materia:185292",
+    "aleam:materia:185293",
+    "cmm:materia:53204",
+    "cmm:materia:53205"
+  ],
+  "mundo": [
+    "mundo:2026-12-03:1",
+    "mundo:2026-12-03:2"
+  ]
+}

@@ -3,10 +3,10 @@
   "nome": "PEC da Segurança Pública",
   "inicio": "2026-03-01",
   "ativo": true,
-  "ultima_novidade": "2026-12-01",
+  "ultima_novidade": "2026-12-03",
   "palavras_chave": ["PEC da Segurança Pública", "PEC 18/2025", "Sistema Único de Segurança Pública", "Rogério Carvalho"],
-  "resumo_ate_aqui": "O Senado aprovou em dois turnos, em 3 de novembro de 2026, a PEC da Segurança Pública, que já tinha sido aprovada pela Câmara. Em 30 de novembro, Lula convidou Geraldo Alckmin para comandar o Ministério da Segurança Pública, que começa a funcionar em 2027. A promulgação da PEC está marcada para quinta-feira (3 de dezembro), às 10h, em sessão do Congresso no plenário do Senado.",
-  "explica_do_zero": "Em março de 2026, a Câmara aprovou a PEC da Segurança Pública por 461 votos a 14, segundo o presidente da Casa, Hugo Motta. Segundo apenas a Agência Brasil, a CCJ do Senado aprovou o texto-base em setembro, com o mesmo conteúdo.\n\nEm 3 de novembro, o plenário do Senado aprovou a PEC em dois turnos, com 73 e 75 votos e sem votos contrários. Os senadores também separaram as emendas sobre redução da maioridade penal, que passaram a tramitar como outra proposta.\n\nSegundo apenas a Agência Brasil, Lula prometeu criar o Ministério da Segurança Pública depois da aprovação. Em 30 de novembro, convidou o vice-presidente Geraldo Alckmin para comandar a pasta.\n\nSegundo apenas o g1, a PEC permite que municípios criem polícia municipal, mas exige que ela seja mantida com dinheiro da própria prefeitura, sem contar repasses federais e estaduais.\n\nO texto será promulgado na quinta-feira (3 de dezembro), às 10h, em sessão do Congresso no plenário do Senado, conduzida por Davi Alcolumbre.",
+  "resumo_ate_aqui": "O Senado aprovou em dois turnos, em 3 de novembro de 2026, a PEC da Segurança Pública, que já tinha sido aprovada pela Câmara. Em 30 de novembro, Lula convidou Geraldo Alckmin para comandar o Ministério da Segurança Pública, que começa a funcionar em 2027. O Congresso promulgou a PEC na quinta-feira (3 de dezembro), em sessão no plenário do Senado. Segundo apenas a Agência Brasil, Lula assinou no mesmo dia a medida provisória que cria o Ministério da Segurança Pública.",
+  "explica_do_zero": "Em março de 2026, a Câmara aprovou a PEC da Segurança Pública por 461 votos a 14, segundo o presidente da Casa, Hugo Motta. Segundo apenas a Agência Brasil, a CCJ do Senado aprovou o texto-base em setembro, com o mesmo conteúdo.\n\nEm 3 de novembro, o plenário do Senado aprovou a PEC em dois turnos, com 73 e 75 votos e sem votos contrários. Os senadores também separaram as emendas sobre redução da maioridade penal, que passaram a tramitar como outra proposta.\n\nSegundo apenas a Agência Brasil, Lula prometeu criar o Ministério da Segurança Pública depois da aprovação. Em 30 de novembro, convidou o vice-presidente Geraldo Alckmin para comandar a pasta.\n\nSegundo apenas o g1, a PEC permite que municípios criem polícia municipal, mas exige que ela seja mantida com dinheiro da própria prefeitura, sem contar repasses federais e estaduais.\n\nO Congresso promulgou o texto na quinta-feira (3 de dezembro), em sessão no plenário do Senado, como Emenda Constitucional 142. Segundo apenas a Agência Brasil, Lula assinou no mesmo dia a medida provisória que cria o Ministério da Segurança Pública, com Geraldo Alckmin à frente, e a Polícia Federal, a PRF e a Penal Federal passam para a nova pasta.",
   "linha_do_tempo": [
     {
       "data": "2026-03-01",
@@ -95,6 +95,21 @@
         {"nome": "g1", "url": "https://g1.globo.com/politica/noticia/2026/12/01/apos-lula-escolher-alckmin-como-ministro-alcolumbre-marca-promulgacao-da-pec-da-seguranca-publica.ghtml"}
       ],
       "fonte_unica": false
+    },
+    {
+      "data": "2026-12-03",
+      "fato": "O Congresso promulgou a PEC da Segurança Pública, que inclui o Sistema Único de Segurança Pública na Constituição, estabelece regras para polícias municipais e endurece o combate a chefes de facções e milícias.",
+      "fontes": [
+        {"nome": "Agência Brasil", "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-promulga-emenda-com-novo-pacto-federativo-para-seguranca"},
+        {"nome": "Agência Senado", "url": "https://www12.senado.leg.br/noticias/audios/2026/12/congresso-promulga-novas-regras-para-a-seguranca-publica"}
+      ],
+      "fonte_unica": false
+    },
+    {
+      "data": "2026-12-03",
+      "fato": "Segundo apenas a Agência Brasil, Lula assinou a medida provisória que cria o Ministério da Segurança Pública. A Polícia Federal, a PRF e a Penal Federal passam para a nova pasta, e a Abin vai para o Ministério da Justiça.",
+      "fontes": [{"nome": "Agência Brasil", "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ministerio-da-seguranca-publica-fica-com-pf-e-prf-abin-vai-para-o-mj"}],
+      "fonte_unica": true
     }
   ]
 }
