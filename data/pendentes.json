@@ -1,267 +1,6 @@
 [
   {
     "item": {
-      "id": "camara:2661849",
-      "fonte": "camara",
-      "nivel": "federal",
-      "categoria": "proposicao",
-      "sigla_tipo": "RPD",
-      "titulo": "RPD 35/0",
-      "ementa": "Votação Nominal do Destaque de Emenda - PL 4675/2025-Destaque de Emenda - PL 4675/2025",
-      "data": "2026-12-03",
-      "url": "https://www.camara.leg.br/propostas-legislativas/2661849",
-      "autores": [],
-      "url_documento": null,
-      "extra": {}
-    },
-    "primeira_vez": "2026-12-03"
-  },
-  {
-    "item": {
-      "id": "camara:2661850",
-      "fonte": "camara",
-      "nivel": "federal",
-      "categoria": "proposicao",
-      "sigla_tipo": "DTQ",
-      "titulo": "DTQ 5/0",
-      "ementa": "Destaque de Emenda - PL 4675/2025",
-      "data": "2026-12-03",
-      "url": "https://www.camara.leg.br/propostas-legislativas/2661850",
-      "autores": [],
-      "url_documento": null,
-      "extra": {}
-    },
-    "primeira_vez": "2026-12-03"
-  },
-  {
-    "item": {
-      "id": "camara:2661851",
-      "fonte": "camara",
-      "nivel": "federal",
-      "categoria": "proposicao",
-      "sigla_tipo": "RPD",
-      "titulo": "RPD 36/0",
-      "ementa": "Votação Nominal do Destaque de Emenda - PL 4675/2025-Destaque de Emenda - PL 4675/2025",
-      "data": "2026-12-03",
-      "url": "https://www.camara.leg.br/propostas-legislativas/2661851",
-      "autores": [],
-      "url_documento": null,
-      "extra": {}
-    },
-    "primeira_vez": "2026-12-03"
-  },
-  {
-    "item": {
-      "id": "camara:2661857",
-      "fonte": "camara",
-      "nivel": "federal",
-      "categoria": "proposicao",
-      "sigla_tipo": "RPD",
-      "titulo": "RPD 37/0",
-      "ementa": "Requerimento de Retirada de Matéria da Pauta - PL 4675/2025",
-      "data": "2026-12-03",
-      "url": "https://www.camara.leg.br/propostas-legislativas/2661857",
-      "autores": [],
-      "url_documento": null,
-      "extra": {}
-    },
-    "primeira_vez": "2026-12-03"
-  },
-  {
-    "item": {
-      "id": "camara:2661859",
-      "fonte": "camara",
-      "nivel": "federal",
-      "categoria": "proposicao",
-      "sigla_tipo": "RPD",
-      "titulo": "RPD 38/0",
-      "ementa": "Votação Nominal do Requerimento de Retirada de Pauta - PL 4675/2025-Requerimento de Retirada de Matéria da Pauta - PL 4675/2025",
-      "data": "2026-12-03",
-      "url": "https://www.camara.leg.br/propostas-legislativas/2661859",
-      "autores": [],
-      "url_documento": null,
-      "extra": {}
-    },
-    "primeira_vez": "2026-12-03"
-  },
-  {
-    "item": {
-      "id": "camara:2661877",
-      "fonte": "camara",
-      "nivel": "federal",
-      "categoria": "proposicao",
-      "sigla_tipo": "REQ",
-      "titulo": "REQ 77/2026",
-      "ementa": "Requer a realização de Audiência Pública para debater a atuação da Comissão de Valores Mobiliários (CVM) na apreciação de pedido de abertura de contratos de eventos (“mercados preditivos”) a investidores de varejo, à luz da proibição das apostas de quota fixa pela Medida Provisória nº 1.394, de 2026, e da Resolução CMN nº 5.298, de 2026.",
-      "data": "2026-12-03",
-      "url": "https://www.camara.leg.br/propostas-legislativas/2661877",
-      "autores": [
-        {
-          "nome": "Aureo Ribeiro",
-          "partido": "SOLIDARIEDADE",
-          "uf": "RJ"
-        }
-      ],
-      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3209672",
-      "extra": {}
-    },
-    "primeira_vez": "2026-12-03"
-  },
-  {
-    "item": {
-      "id": "camara:2661918",
-      "fonte": "camara",
-      "nivel": "federal",
-      "categoria": "proposicao",
-      "sigla_tipo": "RPD",
-      "titulo": "RPD 39/0",
-      "ementa": "Requerimento Procedimental Genérico - PL 4675/2025",
-      "data": "2026-12-03",
-      "url": "https://www.camara.leg.br/propostas-legislativas/2661918",
-      "autores": [],
-      "url_documento": null,
-      "extra": {}
-    },
-    "primeira_vez": "2026-12-03"
-  },
-  {
-    "item": {
-      "id": "camara:2661919",
-      "fonte": "camara",
-      "nivel": "federal",
-      "categoria": "proposicao",
-      "sigla_tipo": "DTQ",
-      "titulo": "DTQ 6/0",
-      "ementa": "Destaque de Emenda - PL 4675/2025",
-      "data": "2026-12-03",
-      "url": "https://www.camara.leg.br/propostas-legislativas/2661919",
-      "autores": [],
-      "url_documento": null,
-      "extra": {}
-    },
-    "primeira_vez": "2026-12-03"
-  },
-  {
-    "item": {
-      "id": "camara:2661920",
-      "fonte": "camara",
-      "nivel": "federal",
-      "categoria": "proposicao",
-      "sigla_tipo": "RPD",
-      "titulo": "RPD 40/0",
-      "ementa": "Votação Nominal do Destaque de Emenda - PL 4675/2025-Destaque de Emenda - PL 4675/2025",
-      "data": "2026-12-03",
-      "url": "https://www.camara.leg.br/propostas-legislativas/2661920",
-      "autores": [],
-      "url_documento": null,
-      "extra": {}
-    },
-    "primeira_vez": "2026-12-03"
-  },
-  {
-    "item": {
-      "id": "camara:2661933",
-      "fonte": "camara",
-      "nivel": "federal",
-      "categoria": "proposicao",
-      "sigla_tipo": "RPD",
-      "titulo": "RPD 41/0",
-      "ementa": "Requerimento Procedimental Genérico - PL 4675/2025",
-      "data": "2026-12-03",
-      "url": "https://www.camara.leg.br/propostas-legislativas/2661933",
-      "autores": [],
-      "url_documento": null,
-      "extra": {}
-    },
-    "primeira_vez": "2026-12-03"
-  },
-  {
-    "item": {
-      "id": "camara:2661934",
-      "fonte": "camara",
-      "nivel": "federal",
-      "categoria": "proposicao",
-      "sigla_tipo": "EMP",
-      "titulo": "EMP 25/0",
-      "ementa": "Altera a Lei nº 12.529, de 30 de novembro de 2011, dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e de determinação de obrigações especiais a agentes econômicos de relevância sistêmica e cria a Superintendência de Mercados Digitais no âmbito do Conselho Administrativo de Defesa Econômica.",
-      "data": "2026-12-03",
-      "url": "https://www.camara.leg.br/propostas-legislativas/2661934",
-      "autores": [],
-      "url_documento": null,
-      "extra": {}
-    },
-    "primeira_vez": "2026-12-03"
-  },
-  {
-    "item": {
-      "id": "camara:2661935",
-      "fonte": "camara",
-      "nivel": "federal",
-      "categoria": "proposicao",
-      "sigla_tipo": "DTQ",
-      "titulo": "DTQ 7/0",
-      "ementa": "Destaque de Emenda - PL 4675/2025",
-      "data": "2026-12-03",
-      "url": "https://www.camara.leg.br/propostas-legislativas/2661935",
-      "autores": [],
-      "url_documento": null,
-      "extra": {}
-    },
-    "primeira_vez": "2026-12-03"
-  },
-  {
-    "item": {
-      "id": "camara:2661936",
-      "fonte": "camara",
-      "nivel": "federal",
-      "categoria": "proposicao",
-      "sigla_tipo": "DTQ",
-      "titulo": "DTQ 8/0",
-      "ementa": "Destaque de Emenda - PL 4675/2025",
-      "data": "2026-12-03",
-      "url": "https://www.camara.leg.br/propostas-legislativas/2661936",
-      "autores": [],
-      "url_documento": null,
-      "extra": {}
-    },
-    "primeira_vez": "2026-12-03"
-  },
-  {
-    "item": {
-      "id": "camara:2661937",
-      "fonte": "camara",
-      "nivel": "federal",
-      "categoria": "proposicao",
-      "sigla_tipo": "RPD",
-      "titulo": "RPD 42/0",
-      "ementa": "Votação Nominal do Destaque de Emenda - PL 4675/2025-Destaque de Emenda - PL 4675/2025",
-      "data": "2026-12-03",
-      "url": "https://www.camara.leg.br/propostas-legislativas/2661937",
-      "autores": [],
-      "url_documento": null,
-      "extra": {}
-    },
-    "primeira_vez": "2026-12-03"
-  },
-  {
-    "item": {
-      "id": "camara:2661938",
-      "fonte": "camara",
-      "nivel": "federal",
-      "categoria": "proposicao",
-      "sigla_tipo": "RPD",
-      "titulo": "RPD 43/0",
-      "ementa": "Votação Nominal do Destaque de Emenda - PL 4675/2025-Destaque de Emenda - PL 4675/2025",
-      "data": "2026-12-03",
-      "url": "https://www.camara.leg.br/propostas-legislativas/2661938",
-      "autores": [],
-      "url_documento": null,
-      "extra": {}
-    },
-    "primeira_vez": "2026-12-03"
-  },
-  {
-    "item": {
       "id": "camara:2661943",
       "fonte": "camara",
       "nivel": "federal",
@@ -987,163 +726,53 @@
   },
   {
     "item": {
-      "id": "dou:leg:44490152",
-      "fonte": "dou",
+      "id": "camara:2662231",
+      "fonte": "camara",
       "nivel": "federal",
-      "categoria": "norma",
-      "sigla_tipo": "DECRETO",
-      "titulo": "Decreto nº 13.182 de 30/11/2026",
-      "ementa": "Declara de interesse social, para fins de desapropriação, os imóveis rurais abrangidos pelo território quilombola Quadra, localizados no Município de Encruzilhada do Sul, Estado do Rio Grande do Sul.",
-      "data": "2026-12-01",
-      "url": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto:2026-11-30;13182",
-      "autores": [],
-      "url_documento": null,
-      "extra": {
-        "assinatura": "30/11/2026",
-        "via": "legislação do Senado"
-      }
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 6118/2026",
+      "ementa": "Institui normas gerais de integração operacional, delimitação de competências, controle interno e externo, corregedorias, ouvidorias, padronização tecnológica, auditoria, transparência e fiscalização das Polícias Municipais, no âmbito do Sistema Único de Segurança Pública – Susp, e dá outras providências.",
+      "data": "2026-12-04",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2662231",
+      "autores": [
+        {
+          "nome": "Capitão Augusto",
+          "partido": "PL",
+          "uf": "SP"
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210422",
+      "extra": {}
     },
-    "primeira_vez": "2026-12-01"
+    "primeira_vez": "2026-12-04"
   },
   {
     "item": {
-      "id": "dou:leg:44490790",
-      "fonte": "dou",
+      "id": "senado:9147418",
+      "fonte": "senado",
       "nivel": "federal",
-      "categoria": "norma",
-      "sigla_tipo": "DECRETO",
-      "titulo": "Decreto nº 13.183 de 30/11/2026",
-      "ementa": "Declara de interesse social, para fins de desapropriação, os imóveis rurais abrangidos pelo território quilombola Anastácia, localizado no Município de Viamão, Estado do Rio Grande do Sul.",
-      "data": "2026-12-01",
-      "url": "https://normas.leg.br/?urn=urn:lex:br:federal:decreto:2026-11-30;13183",
-      "autores": [],
-      "url_documento": null,
+      "categoria": "proposicao",
+      "sigla_tipo": "REQ",
+      "titulo": "REQ 137/2026 - CAE",
+      "ementa": "Requer a realização de audiência pública para debater os impactos econômicos e sociais das apostas de quota fixa, popularmente conhecidas como bets, na vida dos brasileiros, bem como a Medida Provisória nº 1.394, de 25 de setembro de 2026",
+      "data": "2026-12-04",
+      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176738",
+      "autores": [
+        {
+          "nome": "Leany Lemos",
+          "partido": "PSB",
+          "uf": "DF"
+        }
+      ],
+      "url_documento": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/94bb9ce1-d33f-471a-bf88-9483360bc021",
       "extra": {
-        "assinatura": "30/11/2026",
-        "via": "legislação do Senado"
+        "tipoDocumento": "Requerimento",
+        "situacaoAtual": "AGUARDANDO DESPACHO",
+        "codigoMateria": 176738
       }
     },
-    "primeira_vez": "2026-12-01"
-  },
-  {
-    "item": {
-      "id": "dou:leg:44489391",
-      "fonte": "dou",
-      "nivel": "federal",
-      "categoria": "norma",
-      "sigla_tipo": "LEI",
-      "titulo": "Lei nº 15.561 de 30/11/2026",
-      "ementa": "Institui o Dia Nacional da Parentalidade.",
-      "data": "2026-12-01",
-      "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2026-11-30;15561",
-      "autores": [],
-      "url_documento": null,
-      "extra": {
-        "assinatura": "30/11/2026",
-        "via": "legislação do Senado"
-      }
-    },
-    "primeira_vez": "2026-12-01"
-  },
-  {
-    "item": {
-      "id": "dou:leg:44489298",
-      "fonte": "dou",
-      "nivel": "federal",
-      "categoria": "norma",
-      "sigla_tipo": "LEI",
-      "titulo": "Lei nº 15.559 de 30/11/2026",
-      "ementa": "Altera a Lei nº 14.826, de 20 de março de 2024, para incluir entre as ações destinadas à promoção da parentalidade positiva a realização de cursos, de campanhas e de palestras embasados em evidências científicas.",
-      "data": "2026-12-01",
-      "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2026-11-30;15559",
-      "autores": [],
-      "url_documento": null,
-      "extra": {
-        "assinatura": "30/11/2026",
-        "via": "legislação do Senado"
-      }
-    },
-    "primeira_vez": "2026-12-01"
-  },
-  {
-    "item": {
-      "id": "dou:leg:44489141",
-      "fonte": "dou",
-      "nivel": "federal",
-      "categoria": "norma",
-      "sigla_tipo": "LEI",
-      "titulo": "Lei nº 15.560 de 30/11/2026",
-      "ementa": "Institui o Dia Nacional da Herança Cultural dos Poloneses no Brasil.",
-      "data": "2026-12-01",
-      "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2026-11-30;15560",
-      "autores": [],
-      "url_documento": null,
-      "extra": {
-        "assinatura": "30/11/2026",
-        "via": "legislação do Senado"
-      }
-    },
-    "primeira_vez": "2026-12-01"
-  },
-  {
-    "item": {
-      "id": "dou:leg:44489232",
-      "fonte": "dou",
-      "nivel": "federal",
-      "categoria": "norma",
-      "sigla_tipo": "MEDIDA PROVISORIA SEM SEQUENCIAL",
-      "titulo": "Medida Provisória nº 1.402 de 30/11/2026",
-      "ementa": "Abre crédito extraordinário, em favor dos Ministérios do Meio Ambiente e Mudança do Clima, do Desenvolvimento e Assistência Social, Família e Combate à Fome e dos Povos Indígenas, no valor de R$ 24.628.340,00, para os fins que especifica.",
-      "data": "2026-12-01",
-      "url": "https://normas.leg.br/?urn=urn:lex:br:federal:medida.provisoria:2026-11-30;1402",
-      "autores": [],
-      "url_documento": null,
-      "extra": {
-        "assinatura": "30/11/2026",
-        "via": "legislação do Senado"
-      }
-    },
-    "primeira_vez": "2026-12-01"
-  },
-  {
-    "item": {
-      "id": "dou:leg:44489328",
-      "fonte": "dou",
-      "nivel": "federal",
-      "categoria": "norma",
-      "sigla_tipo": "MEDIDA PROVISORIA SEM SEQUENCIAL",
-      "titulo": "Medida Provisória nº 1.403 de 30/11/2026",
-      "ementa": "Abre crédito extraordinário em favor do Ministério de Minas e Energia, no valor de R$ 11.012.000.000,00, para os fins que especifica.",
-      "data": "2026-12-01",
-      "url": "https://normas.leg.br/?urn=urn:lex:br:federal:medida.provisoria:2026-11-30;1403",
-      "autores": [],
-      "url_documento": null,
-      "extra": {
-        "assinatura": "30/11/2026",
-        "via": "legislação do Senado"
-      }
-    },
-    "primeira_vez": "2026-12-01"
-  },
-  {
-    "item": {
-      "id": "dou:leg:44489166",
-      "fonte": "dou",
-      "nivel": "federal",
-      "categoria": "norma",
-      "sigla_tipo": "MEDIDA PROVISORIA SEM SEQUENCIAL",
-      "titulo": "Medida Provisória nº 1.401 de 30/11/2026",
-      "ementa": "Altera a Lei nº 8.745, de 9 de dezembro de 1993, para permitir a prorrogação de contratos por tempo determinado destinados ao combate a emergências ambientais.",
-      "data": "2026-12-01",
-      "url": "https://normas.leg.br/?urn=urn:lex:br:federal:medida.provisoria:2026-11-30;1401",
-      "autores": [],
-      "url_documento": null,
-      "extra": {
-        "assinatura": "30/11/2026",
-        "via": "legislação do Senado"
-      }
-    },
-    "primeira_vez": "2026-12-01"
+    "primeira_vez": "2026-12-04"
   },
   {
     "item": {
@@ -1247,204 +876,259 @@
   },
   {
     "item": {
-      "id": "camara:2649124:tram:12",
-      "fonte": "camara",
-      "nivel": "federal",
-      "categoria": "tramitacao",
-      "sigla_tipo": "TRAMITACAO",
-      "titulo": "Notificação de Apensação",
-      "ementa": "Apense-se a este o PL 5677/2026",
-      "data": "2026-12-01",
-      "url": "https://www.camara.leg.br/propostas-legislativas/2649124",
-      "autores": [
-        {
-          "nome": "Rubens Pereira Júnior",
-          "partido": "PT",
-          "uf": "MA"
-        }
-      ],
-      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3199017",
-      "extra": {
-        "item_origem": "camara:2649124",
-        "indexacao": "proibição; Discriminação política; Convicção política; Filiação partidária; Sigilo do voto; Relações de consumo; Relações trabalhistas; Discriminação no trabalho"
-      }
+      "id": "aleam:norma:15278",
+      "fonte": "aleam",
+      "nivel": "estadual",
+      "categoria": "norma",
+      "sigla_tipo": "NORMA",
+      "titulo": "Lei Ordinária nº 8.634, de 30 de novembro de 2026",
+      "ementa": "Altera, na forma que especifica, a Lei Ordinária n° 7.883, de 17 de novembro de 2025, “Estabelece diretrizes para a arborização das vias públicas estaduais, visando à preservação ambiental, à melhoria da qualidade de vida e ao embelezamento urbano.”",
+      "data": "2026-11-30",
+      "url": "https://sapl.al.am.leg.br/norma/15278",
+      "autores": [],
+      "url_documento": "http://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15278/8634.pdf",
+      "extra": {}
     },
-    "primeira_vez": "2026-12-01"
+    "primeira_vez": "2026-12-04"
   },
   {
     "item": {
-      "id": "camara:2649196:tram:7",
-      "fonte": "camara",
-      "nivel": "federal",
-      "categoria": "tramitacao",
-      "sigla_tipo": "TRAMITACAO",
-      "titulo": "Despacho de Apensação",
-      "ementa": "Apense-se à(ao) PL 5676/2026.Proposição Sujeita à Apreciação do Plenário.Regime de Tramitação: Ordinário (Art. 151, III, RICD).",
-      "data": "2026-12-01",
-      "url": "https://www.camara.leg.br/propostas-legislativas/2649196",
-      "autores": [
-        {
-          "nome": "Maria do Rosário",
-          "partido": "PT",
-          "uf": "RS"
-        }
-      ],
-      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3186792",
-      "extra": {
-        "item_origem": "camara:2649196",
-        "indexacao": "alteração; Lei da Discriminação no Emprego (1995); proibição; Discriminação política; Discriminação no trabalho; Convicção política; acesso; Rede social; Empregado; Candidato a vaga de emprego; Relações trabalhistas"
-      }
+      "id": "aleam:norma:15277",
+      "fonte": "aleam",
+      "nivel": "estadual",
+      "categoria": "norma",
+      "sigla_tipo": "NORMA",
+      "titulo": "Lei Ordinária nº 8.633, de 30 de novembro de 2026",
+      "ementa": "Cria o Dia Estadual de Conscientização sobre a Síndrome do Intestino Curto – SIC.",
+      "data": "2026-11-30",
+      "url": "https://sapl.al.am.leg.br/norma/15277",
+      "autores": [],
+      "url_documento": "http://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15277/8633.pdf",
+      "extra": {}
     },
-    "primeira_vez": "2026-12-01"
+    "primeira_vez": "2026-12-04"
   },
   {
     "item": {
-      "id": "camara:2649214:tram:7",
-      "fonte": "camara",
-      "nivel": "federal",
-      "categoria": "tramitacao",
-      "sigla_tipo": "TRAMITACAO",
-      "titulo": "Despacho de Apensação",
-      "ementa": "Apense-se à(ao) PL 5676/2026.Proposição Sujeita à Apreciação do Plenário.Regime de Tramitação: Ordinário (Art. 151, III, RICD).",
-      "data": "2026-12-01",
-      "url": "https://www.camara.leg.br/propostas-legislativas/2649214",
-      "autores": [
-        {
-          "nome": "Prof. Reginaldo Veras",
-          "partido": "PV",
-          "uf": "DF"
-        }
-      ],
-      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3186823",
-      "extra": {
-        "item_origem": "camara:2649214",
-        "indexacao": "alteração; Lei da Discriminação no Emprego (1995); Tipificação de conduta; Crime eleitoral; Discriminação política; Discriminação no trabalho; Assédio político; Relações trabalhistas; Convicção política; Trabalhador; Candidato a vaga de emprego"
-      }
+      "id": "aleam:norma:15276",
+      "fonte": "aleam",
+      "nivel": "estadual",
+      "categoria": "norma",
+      "sigla_tipo": "NORMA",
+      "titulo": "Lei Ordinária nº 8.632, de 30 de novembro de 2026",
+      "ementa": "DISPÕE SOBRE O USO DO NOME AFETIVO NOS CADASTROS DAS INSTITUIÇÕES ESCOLARES, DE SAÚDE, CULTURA E LAZER PARA CRIANÇAS E ADOLESCENTES QUE ESTEJAM SOB GUARDA PROVISÓRIA CONCEDIDA EM REGULAR PROCESSO DE ADOÇÃO.",
+      "data": "2026-11-30",
+      "url": "https://sapl.al.am.leg.br/norma/15276",
+      "autores": [],
+      "url_documento": "http://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15276/8632.pdf",
+      "extra": {}
     },
-    "primeira_vez": "2026-12-01"
+    "primeira_vez": "2026-12-04"
   },
   {
     "item": {
-      "id": "camara:2649215:tram:7",
-      "fonte": "camara",
-      "nivel": "federal",
-      "categoria": "tramitacao",
-      "sigla_tipo": "TRAMITACAO",
-      "titulo": "Despacho de Apensação",
-      "ementa": "Apense-se à(ao) PL 330/2026.Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II.Regime de Tramitação: Ordinário (Art. 151, III, RICD).",
-      "data": "2026-12-01",
-      "url": "https://www.camara.leg.br/propostas-legislativas/2649215",
-      "autores": [
-        {
-          "nome": "Jorge Goetten",
-          "partido": "REPUBLICANOS",
-          "uf": "SC"
-        }
-      ],
-      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3186826",
-      "extra": {
-        "item_origem": "camara:2649215",
-        "indexacao": "alteração; Estatuto Digital da Criança e do Adolescente (2025); proibição; Conta de usuário; Criança; Rede social; classificação; alto risco"
-      }
+      "id": "aleam:norma:15271",
+      "fonte": "aleam",
+      "nivel": "estadual",
+      "categoria": "norma",
+      "sigla_tipo": "NORMA",
+      "titulo": "Lei Ordinária nº 8.627, de 27 de novembro de 2026",
+      "ementa": "DISPÕE sobre o monitoramento integrado e a análise de risco de violência contra a mulher no Estado do Amazonas e dá outras providências.",
+      "data": "2026-11-27",
+      "url": "https://sapl.al.am.leg.br/norma/15271",
+      "autores": [],
+      "url_documento": "http://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15271/8627.pdf",
+      "extra": {}
     },
-    "primeira_vez": "2026-12-01"
+    "primeira_vez": "2026-12-04"
   },
   {
     "item": {
-      "id": "camara:2649364:tram:7",
-      "fonte": "camara",
-      "nivel": "federal",
-      "categoria": "tramitacao",
-      "sigla_tipo": "TRAMITACAO",
-      "titulo": "Despacho de Apensação",
-      "ementa": "Apense-se à(ao) PL 4672/2026.Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II.Regime de Tramitação: Ordinário (Art. 151, III, RICD).",
-      "data": "2026-12-01",
-      "url": "https://www.camara.leg.br/propostas-legislativas/2649364",
-      "autores": [
-        {
-          "nome": "Coronel Chrisóstomo",
-          "partido": "PL",
-          "uf": "RO"
-        }
-      ],
-      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3187077",
-      "extra": {
-        "item_origem": "camara:2649364",
-        "indexacao": "alteração; Decreto-lei; comercialização; apresentação; composição; Rótulo de alimento; Embalagem do produto; Alimento industrializado; Informação ao consumidor; Confusão ao consumidor; Produto análogo"
-      }
+      "id": "aleam:norma:15270",
+      "fonte": "aleam",
+      "nivel": "estadual",
+      "categoria": "norma",
+      "sigla_tipo": "NORMA",
+      "titulo": "Lei Ordinária nº 8.626, de 27 de novembro de 2026",
+      "ementa": "Institui o Dia Estadual do Livro Infantil.",
+      "data": "2026-11-27",
+      "url": "https://sapl.al.am.leg.br/norma/15270",
+      "autores": [],
+      "url_documento": "http://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15270/8626.pdf",
+      "extra": {}
     },
-    "primeira_vez": "2026-12-01"
+    "primeira_vez": "2026-12-04"
   },
   {
     "item": {
-      "id": "camara:2649423:tram:7",
-      "fonte": "camara",
-      "nivel": "federal",
-      "categoria": "tramitacao",
-      "sigla_tipo": "TRAMITACAO",
-      "titulo": "Despacho de Apensação",
-      "ementa": "Apense-se à(ao) PL 2748/2026.Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II.Regime de Tramitação: Ordinário (Art. 151, III, RICD).",
-      "data": "2026-12-01",
-      "url": "https://www.camara.leg.br/propostas-legislativas/2649423",
-      "autores": [
-        {
-          "nome": "Paulo Teixeira",
-          "partido": "PT",
-          "uf": "SP"
-        }
-      ],
-      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3187278",
-      "extra": {
-        "item_origem": "camara:2649423",
-        "indexacao": "limite; dobro; valor; total; Operação de crédito; Cobrança; Pessoa física; Defesa do consumidor; proibição; Juros compostos; Usura; Dívida; endividamento"
-      }
+      "id": "aleam:norma:15269",
+      "fonte": "aleam",
+      "nivel": "estadual",
+      "categoria": "norma",
+      "sigla_tipo": "NORMA",
+      "titulo": "Lei Ordinária nº 8.625, de 27 de novembro de 2026",
+      "ementa": "Institui a Campanha de Conscientização sobre alergia alimentar em animais domésticos.",
+      "data": "2026-11-27",
+      "url": "https://sapl.al.am.leg.br/norma/15269",
+      "autores": [],
+      "url_documento": "http://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15269/8625.pdf",
+      "extra": {}
     },
-    "primeira_vez": "2026-12-01"
+    "primeira_vez": "2026-12-04"
   },
   {
     "item": {
-      "id": "camara:2650043:tram:7",
-      "fonte": "camara",
-      "nivel": "federal",
-      "categoria": "tramitacao",
-      "sigla_tipo": "TRAMITACAO",
-      "titulo": "Despacho de Apensação",
-      "ementa": "Apense-se à(ao) PL 4367/2024.Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II.Regime de Tramitação: Ordinário (Art. 151, III, RICD).",
-      "data": "2026-12-01",
-      "url": "https://www.camara.leg.br/propostas-legislativas/2650043",
-      "autores": [
-        {
-          "nome": "Marcos Tavares",
-          "partido": "PDT",
-          "uf": "RJ"
-        }
-      ],
-      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3188496",
-      "extra": {
-        "item_origem": "camara:2650043",
-        "indexacao": "alteração; Código Brasileiro de Aeronáutica (1986); critério; Empresa de transporte aéreo; restituição; Passagem aérea; Passageiro; cancelamento; Voo; compensação; Tarifa aérea; Defesa do consumidor"
-      }
+      "id": "aleam:norma:15268",
+      "fonte": "aleam",
+      "nivel": "estadual",
+      "categoria": "norma",
+      "sigla_tipo": "NORMA",
+      "titulo": "Lei Ordinária nº 8.624, de 27 de novembro de 2026",
+      "ementa": "Dispõe sobre a utilização de cartazes nas unidades de vigilância em zoonoses, nas clínicas veterinárias, nos Pet Shops e em outros estabelecimentos assemelhados, informando aos clientes os riscos e orientações da doença da esporotricose.",
+      "data": "2026-11-27",
+      "url": "https://sapl.al.am.leg.br/norma/15268",
+      "autores": [],
+      "url_documento": "http://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15268/8624.pdf",
+      "extra": {}
     },
-    "primeira_vez": "2026-12-01"
+    "primeira_vez": "2026-12-04"
   },
   {
     "item": {
-      "id": "senado:9123223:sit:2026-12-01",
-      "fonte": "senado",
+      "id": "aleam:norma:15267",
+      "fonte": "aleam",
+      "nivel": "estadual",
+      "categoria": "norma",
+      "sigla_tipo": "NORMA",
+      "titulo": "Lei Ordinária nº 8.623, de 27 de novembro de 2026",
+      "ementa": "INSTITUI A RESERVA DE VAGAS A ESTUDANTES DE ESCOLAS PÚBLICAS NOS CURSOS TÉCNICOS OFERTADOS POR INSTITUIÇÕES PÚBLICAS DE EDUCAÇÃO PROFISSIONAL E TECNOLÓGICA DO ESTADO DO AMAZONAS.",
+      "data": "2026-11-27",
+      "url": "https://sapl.al.am.leg.br/norma/15267",
+      "autores": [],
+      "url_documento": "http://sapl.al.am.leg.br/media/sapl/public/normajuridica/2026/15267/8623.pdf",
+      "extra": {}
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "dou:leg:44511624",
+      "fonte": "dou",
       "nivel": "federal",
-      "categoria": "tramitacao",
-      "sigla_tipo": "TRAMITACAO",
-      "titulo": "MATÉRIA DESPACHADA",
-      "ementa": "Altera o Decreto-Lei 5.452, de 1º de maio de 1943, para dispor sobre a demissão discriminatória de empregado em tratamento oncológico.",
-      "data": "2026-12-01",
-      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176236",
+      "categoria": "norma",
+      "sigla_tipo": "EMENDA CONSTITUCIONAL NUMERADA",
+      "titulo": "Emenda Constitucional nº 142 de 03/12/2026",
+      "ementa": "Altera os arts. 5º, 15, 22, 23, 24, 40, 49, 84, 103-B, 130-A e 144 da Constituição Federal e o art. 76 do Ato das Disposições Constitucionais Transitórias; acrescenta os arts. 144-A e 144-B à Constituição Federal e os arts. 139 e 140 ao Ato das Disposições Constitucionais Transitórias; e dá outras providências.",
+      "data": "2026-12-04",
+      "url": "https://normas.leg.br/?urn=urn:lex:br:federal:emenda.constitucional:2026-12-03;142",
       "autores": [],
       "url_documento": null,
       "extra": {
-        "item_origem": "senado:9123223"
+        "assinatura": "03/12/2026",
+        "via": "legislação do Senado"
       }
     },
-    "primeira_vez": "2026-12-01"
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "dou:leg:44514139",
+      "fonte": "dou",
+      "nivel": "federal",
+      "categoria": "norma",
+      "sigla_tipo": "LEI",
+      "titulo": "Lei nº 15.566 de 03/12/2026",
+      "ementa": "Altera a Lei nº 11.265, de 3 de janeiro de 2006, para proibir a comercialização e a oferta de mamadeiras, bicos e chupetas que contenham bisfenol-A (4,4'-isopropilidenodifenol) em sua composição.",
+      "data": "2026-12-04",
+      "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2026-12-03;15566",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "assinatura": "03/12/2026",
+        "via": "legislação do Senado"
+      }
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "dou:leg:44513958",
+      "fonte": "dou",
+      "nivel": "federal",
+      "categoria": "norma",
+      "sigla_tipo": "LEI",
+      "titulo": "Lei nº 15.564 de 03/12/2026",
+      "ementa": "Institui o Dia Nacional da Música Instrumental Hermeto Pascoal.",
+      "data": "2026-12-04",
+      "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2026-12-03;15564",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "assinatura": "03/12/2026",
+        "via": "legislação do Senado"
+      }
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "dou:leg:44514012",
+      "fonte": "dou",
+      "nivel": "federal",
+      "categoria": "norma",
+      "sigla_tipo": "LEI",
+      "titulo": "Lei nº 15.565 de 03/12/2026",
+      "ementa": "Altera o art. 67 da Lei nº 15.421, de 1º de junho de 2026, para dispor sobre o ajuste dos calendários escolares em razão da realização da Copa do Mundo Feminina da FIFA 2027, observadas as normas gerais de organização da educação básica.",
+      "data": "2026-12-04",
+      "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2026-12-03;15565",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "assinatura": "03/12/2026",
+        "via": "legislação do Senado"
+      }
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "dou:leg:44514184",
+      "fonte": "dou",
+      "nivel": "federal",
+      "categoria": "norma",
+      "sigla_tipo": "MEDIDA PROVISORIA SEM SEQUENCIAL",
+      "titulo": "Medida Provisória nº 1.405 de 03/12/2026",
+      "ementa": "Altera a Lei nº 14.600, de 19 de junho de 2023, para criar o Ministério da Segurança Pública e transformar o Ministério da Justiça e Segurança Pública em Ministério da Justiça; a Lei nº 9.883, de 7 de dezembro de 1999, para integrar a Agência Brasileira de Inteligência ao Ministério da Justiça; a Lei nº 7.560, de 19 de dezembro de 1986, para dispor sobre o Fundo Nacional Antidrogas; a Lei nº 11.343, de 23 de agosto de 2006, para dispor sobre o Sistema Nacional de Políticas Públicas sobre Drogas; a Lei nº 9.008, de 21 de março de 1995, para dispor sobre o Conselho Federal Gestor do Fundo de Defesa de Direitos Difusos; a Lei nº 13.756, de 12 de dezembro de 2018, para dispor sobre o Fundo Nacional de Segurança Pública; a Lei nº 11.473, de 10 de maio de 2007, para dispor sobre a cooperação federativa em segurança pública; a Lei Complementar nº 79, de 7 de janeiro de 1994, para dispor sobre o Fundo Penitenciário Nacional; e dá outras providências.",
+      "data": "2026-12-04",
+      "url": "https://normas.leg.br/?urn=urn:lex:br:federal:medida.provisoria:2026-12-03;1405",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "assinatura": "03/12/2026",
+        "via": "legislação do Senado"
+      }
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "dou:leg:44514355",
+      "fonte": "dou",
+      "nivel": "federal",
+      "categoria": "norma",
+      "sigla_tipo": "MEDIDA PROVISORIA SEM SEQUENCIAL",
+      "titulo": "Medida Provisória nº 1.404 de 03/12/2026",
+      "ementa": "Autoriza a União a destinar recursos para disponibilizar linhas de financiamento reembolsável aos prestadores de serviços aéreos regulares e altera a Lei nº 11.371, de 28 de novembro de 2006, para dispor sobre a redução da alíquota do imposto sobre a renda retido na fonte - IRRF incidente sobre as operações que menciona.",
+      "data": "2026-12-04",
+      "url": "https://normas.leg.br/?urn=urn:lex:br:federal:medida.provisoria:2026-12-03;1404",
+      "autores": [],
+      "url_documento": null,
+      "extra": {
+        "assinatura": "03/12/2026",
+        "via": "legislação do Senado"
+      }
+    },
+    "primeira_vez": "2026-12-04"
   },
   {
     "item": {
@@ -2923,14 +2607,959 @@
   },
   {
     "item": {
-      "id": "camara:2650051:tram:18",
+      "id": "camara:votacao:2458742:2026-12-04",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "votacao",
+      "sigla_tipo": "VOTACAO",
+      "titulo": "PEC 34/2024",
+      "ementa": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
+      "data": "2026-12-04",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2458742",
+      "autores": [
+        {
+          "nome": "Alberto Fraga",
+          "partido": "PL",
+          "uf": "DF"
+        },
+        {
+          "nome": "Albuquerque",
+          "partido": "REPUBLICANOS",
+          "uf": "RR"
+        },
+        {
+          "nome": "Alencar Santana",
+          "partido": "PT",
+          "uf": "SP"
+        },
+        {
+          "nome": "Alexandre Guimarães",
+          "partido": "MDB",
+          "uf": "TO"
+        },
+        {
+          "nome": "Alice Portugal",
+          "partido": "PCdoB",
+          "uf": "BA"
+        },
+        {
+          "nome": "Allan Garcês",
+          "partido": "PP",
+          "uf": "MA"
+        },
+        {
+          "nome": "Amanda Gentil",
+          "partido": "PP",
+          "uf": "MA"
+        },
+        {
+          "nome": "Ana Paula Lima",
+          "partido": "PT",
+          "uf": "SC"
+        },
+        {
+          "nome": "Ana Pimentel",
+          "partido": "PT",
+          "uf": "MG"
+        },
+        {
+          "nome": "Andreia Siqueira",
+          "partido": "PSB",
+          "uf": "PA"
+        },
+        {
+          "nome": "Antônia Lúcia",
+          "partido": "MDB",
+          "uf": "AC"
+        },
+        {
+          "nome": "Antonio Brito",
+          "partido": "PSD",
+          "uf": "BA"
+        },
+        {
+          "nome": "Any Ortiz",
+          "partido": "PP",
+          "uf": "RS"
+        },
+        {
+          "nome": "Átila Lins",
+          "partido": "PSD",
+          "uf": "AM"
+        },
+        {
+          "nome": "Aureo Ribeiro",
+          "partido": "SOLIDARIEDADE",
+          "uf": "RJ"
+        },
+        {
+          "nome": "Bebeto",
+          "partido": "PP",
+          "uf": "RJ"
+        },
+        {
+          "nome": "Benedita da Silva",
+          "partido": "PT",
+          "uf": "RJ"
+        },
+        {
+          "nome": "Beto Preto",
+          "partido": "PSD",
+          "uf": "PR"
+        },
+        {
+          "nome": "Bibo Nunes",
+          "partido": "PL",
+          "uf": "RS"
+        },
+        {
+          "nome": "Bruno Ganem",
+          "partido": "PODE",
+          "uf": "SP"
+        },
+        {
+          "nome": "Camila Jara",
+          "partido": "PT",
+          "uf": "MS"
+        },
+        {
+          "nome": "Capitão Alberto Neto",
+          "partido": "PL",
+          "uf": "AM"
+        },
+        {
+          "nome": "Carlos Sampaio",
+          "partido": "PSD",
+          "uf": "SP"
+        },
+        {
+          "nome": "Carmen Zanotto",
+          "partido": "CIDADANIA",
+          "uf": "SC"
+        },
+        {
+          "nome": "Carol Dartora",
+          "partido": "PT",
+          "uf": "PR"
+        },
+        {
+          "nome": "Castro Neto",
+          "partido": "MDB",
+          "uf": "PI"
+        },
+        {
+          "nome": "Célia Xakriabá",
+          "partido": "PSOL",
+          "uf": "MG"
+        },
+        {
+          "nome": "Célio Silveira",
+          "partido": "MDB",
+          "uf": "GO"
+        },
+        {
+          "nome": "Célio Studart",
+          "partido": "PSD",
+          "uf": "CE"
+        },
+        {
+          "nome": "Cezinha de Madureira",
+          "partido": "PL",
+          "uf": "SP"
+        },
+        {
+          "nome": "Coronel Chrisóstomo",
+          "partido": "PL",
+          "uf": "RO"
+        },
+        {
+          "nome": "Coronel Fernanda",
+          "partido": "PL",
+          "uf": "MT"
+        },
+        {
+          "nome": "Daiana Santos",
+          "partido": "PCdoB",
+          "uf": "RS"
+        },
+        {
+          "nome": "Damião Feliciano",
+          "partido": "UNIÃO",
+          "uf": "PB"
+        },
+        {
+          "nome": "Dandara",
+          "partido": "PT",
+          "uf": "MG"
+        },
+        {
+          "nome": "Daniel Agrobom",
+          "partido": "PSD",
+          "uf": "GO"
+        },
+        {
+          "nome": "Daniel Almeida",
+          "partido": "PCdoB",
+          "uf": "BA"
+        },
+        {
+          "nome": "Daniela Reinehr",
+          "partido": "PL",
+          "uf": "SC"
+        },
+        {
+          "nome": "Darci de Matos",
+          "partido": "PSD",
+          "uf": "SC"
+        },
+        {
+          "nome": "Dayany Bittencourt",
+          "partido": "UNIÃO",
+          "uf": "CE"
+        },
+        {
+          "nome": "Delegada Ione",
+          "partido": "PL",
+          "uf": "MG"
+        },
+        {
+          "nome": "Delegada Katarina",
+          "partido": "PSD",
+          "uf": "SE"
+        },
+        {
+          "nome": "Delegado da Cunha",
+          "partido": "UNIÃO",
+          "uf": "SP"
+        },
+        {
+          "nome": "Delegado Fabio Costa",
+          "partido": "PP",
+          "uf": "AL"
+        },
+        {
+          "nome": "Diego Coronel",
+          "partido": "REPUBLICANOS",
+          "uf": "BA"
+        },
+        {
+          "nome": "Dilvanda Faro",
+          "partido": "PT",
+          "uf": "PA"
+        },
+        {
+          "nome": "Domingos Neto",
+          "partido": "PSD",
+          "uf": "CE"
+        },
+        {
+          "nome": "Domingos Sávio",
+          "partido": "PL",
+          "uf": "MG"
+        },
+        {
+          "nome": "Dorinaldo Malafaia",
+          "partido": "PDT",
+          "uf": "AP"
+        },
+        {
+          "nome": "Dr. Fernando Máximo",
+          "partido": "PL",
+          "uf": "RO"
+        },
+        {
+          "nome": "Dr. Victor Linhalis",
+          "partido": "PSB",
+          "uf": "ES"
+        },
+        {
+          "nome": "Dr. Zacharias Calil",
+          "partido": "MDB",
+          "uf": "GO"
+        },
+        {
+          "nome": "Dra. Alessandra Haber",
+          "partido": "PODE",
+          "uf": "PA"
+        },
+        {
+          "nome": "Duda Ramos",
+          "partido": "PODE",
+          "uf": "RR"
+        },
+        {
+          "nome": "Duda Salabert",
+          "partido": "PSOL",
+          "uf": "MG"
+        },
+        {
+          "nome": "Eduardo Bismarck",
+          "partido": "PV",
+          "uf": "CE"
+        },
+        {
+          "nome": "Elcione Barbalho",
+          "partido": "MDB",
+          "uf": "PA"
+        },
+        {
+          "nome": "Eliza Virgínia",
+          "partido": "PP",
+          "uf": "PB"
+        },
+        {
+          "nome": "Elmar Nascimento",
+          "partido": "UNIÃO",
+          "uf": "BA"
+        },
+        {
+          "nome": "Ely Santos",
+          "partido": "REPUBLICANOS",
+          "uf": "SP"
+        },
+        {
+          "nome": "Erika Hilton",
+          "partido": "PSOL",
+          "uf": "SP"
+        },
+        {
+          "nome": "Erika Kokay",
+          "partido": "PT",
+          "uf": "DF"
+        },
+        {
+          "nome": "Fábio Henrique",
+          "partido": "UNIÃO",
+          "uf": "SE"
+        },
+        {
+          "nome": "Fausto Pinato",
+          "partido": "UNIÃO",
+          "uf": "SP"
+        },
+        {
+          "nome": "Fernanda Melchionna",
+          "partido": "PSOL",
+          "uf": "RS"
+        },
+        {
+          "nome": "Fernanda Pessoa",
+          "partido": "PSD",
+          "uf": "CE"
+        },
+        {
+          "nome": "Fernando Rodolfo",
+          "partido": "PRD",
+          "uf": "PE"
+        },
+        {
+          "nome": "Flávia Morais",
+          "partido": "MDB",
+          "uf": "GO"
+        },
+        {
+          "nome": "Flávio Nogueira",
+          "partido": "PT",
+          "uf": "PI"
+        },
+        {
+          "nome": "Franciane Bayer",
+          "partido": "REPUBLICANOS",
+          "uf": "RS"
+        },
+        {
+          "nome": "Fred Linhares",
+          "partido": "REPUBLICANOS",
+          "uf": "DF"
+        },
+        {
+          "nome": "Gabriel Nunes",
+          "partido": "PSD",
+          "uf": "BA"
+        },
+        {
+          "nome": "Geraldo Resende",
+          "partido": "UNIÃO",
+          "uf": "MS"
+        },
+        {
+          "nome": "Gilberto Abramo",
+          "partido": "REPUBLICANOS",
+          "uf": "MG"
+        },
+        {
+          "nome": "Gilvan Maximo",
+          "partido": "REPUBLICANOS",
+          "uf": "DF"
+        },
+        {
+          "nome": "Gisela Simona",
+          "partido": "UNIÃO",
+          "uf": "MT"
+        },
+        {
+          "nome": "Helder Salomão",
+          "partido": "PT",
+          "uf": "ES"
+        },
+        {
+          "nome": "Hélio Leite",
+          "partido": "UNIÃO",
+          "uf": "PA"
+        },
+        {
+          "nome": "Idilvan Alencar",
+          "partido": "PSB",
+          "uf": "CE"
+        },
+        {
+          "nome": "Ismael",
+          "partido": "PL",
+          "uf": "SC"
+        },
+        {
+          "nome": "Dr. Ismael Alexandrino",
+          "partido": "PSD",
+          "uf": "GO"
+        },
+        {
+          "nome": "Iza Arruda",
+          "partido": "MDB",
+          "uf": "PE"
+        },
+        {
+          "nome": "Jack Rocha",
+          "partido": "PT",
+          "uf": "ES"
+        },
+        {
+          "nome": "Jadyel Alencar",
+          "partido": "REPUBLICANOS",
+          "uf": "PI"
+        },
+        {
+          "nome": "Jandira Feghali",
+          "partido": "PCdoB",
+          "uf": "RJ"
+        },
+        {
+          "nome": "João Daniel",
+          "partido": "PT",
+          "uf": "SE"
+        },
+        {
+          "nome": "Jorge Goetten",
+          "partido": "REPUBLICANOS",
+          "uf": "SC"
+        },
+        {
+          "nome": "Jorge Solla",
+          "partido": "PT",
+          "uf": "BA"
+        },
+        {
+          "nome": "José Guimarães",
+          "partido": "PT",
+          "uf": "CE"
+        },
+        {
+          "nome": "Josenildo",
+          "partido": "PDT",
+          "uf": "AP"
+        },
+        {
+          "nome": "Josivaldo JP",
+          "partido": "UNIÃO",
+          "uf": "MA"
+        },
+        {
+          "nome": "Juliana Cardoso",
+          "partido": "PT",
+          "uf": "SP"
+        },
+        {
+          "nome": "Júlio Cesar",
+          "partido": "PSD",
+          "uf": "PI"
+        },
+        {
+          "nome": "Julio Cesar Ribeiro",
+          "partido": "REPUBLICANOS",
+          "uf": "DF"
+        },
+        {
+          "nome": "Júnior Ferrari",
+          "partido": "PSD",
+          "uf": "PA"
+        },
+        {
+          "nome": "Kim Kataguiri",
+          "partido": "MISSÃO",
+          "uf": "SP"
+        },
+        {
+          "nome": "Laura Carneiro",
+          "partido": "PSD",
+          "uf": "RJ"
+        },
+        {
+          "nome": "Leo Prates",
+          "partido": "REPUBLICANOS",
+          "uf": "BA"
+        },
+        {
+          "nome": "Lídice da Mata",
+          "partido": "PSB",
+          "uf": "BA"
+        },
+        {
+          "nome": "Lincoln Portela",
+          "partido": "PL",
+          "uf": "MG"
+        },
+        {
+          "nome": "Lucas Ramos",
+          "partido": "PSB",
+          "uf": "PE"
+        },
+        {
+          "nome": "Luciano Amaral",
+          "partido": "PSD",
+          "uf": "AL"
+        },
+        {
+          "nome": "Luisa Canziani",
+          "partido": "UNIÃO",
+          "uf": "PR"
+        },
+        {
+          "nome": "Luiz Carlos Hauly",
+          "partido": "PODE",
+          "uf": "PR"
+        },
+        {
+          "nome": "Luiz Couto",
+          "partido": "PT",
+          "uf": "PB"
+        },
+        {
+          "nome": "Luiz Gastão",
+          "partido": "PSD",
+          "uf": "CE"
+        },
+        {
+          "nome": "Luiz Nishimori",
+          "partido": "PSD",
+          "uf": "PR"
+        },
+        {
+          "nome": "Marangoni",
+          "partido": "PODE",
+          "uf": "SP"
+        },
+        {
+          "nome": "Marcelo Crivella",
+          "partido": "REPUBLICANOS",
+          "uf": "RJ"
+        },
+        {
+          "nome": "Marco Brasil",
+          "partido": "PP",
+          "uf": "PR"
+        },
+        {
+          "nome": "Marcos Pollon",
+          "partido": "PL",
+          "uf": "MS"
+        },
+        {
+          "nome": "Maria Arraes",
+          "partido": "PSB",
+          "uf": "PE"
+        },
+        {
+          "nome": "Maria do Rosário",
+          "partido": "PT",
+          "uf": "RS"
+        },
+        {
+          "nome": "Maria Rosas",
+          "partido": "REPUBLICANOS",
+          "uf": "SP"
+        },
+        {
+          "nome": "Mário Heringer",
+          "partido": "PDT",
+          "uf": "MG"
+        },
+        {
+          "nome": "Mário Negromonte Jr.",
+          "partido": "PSB",
+          "uf": "BA"
+        },
+        {
+          "nome": "Marussa Boldrin",
+          "partido": "REPUBLICANOS",
+          "uf": "GO"
+        },
+        {
+          "nome": "Marx Beltrão",
+          "partido": "UNIÃO",
+          "uf": "AL"
+        },
+        {
+          "nome": "Meire Serafim",
+          "partido": "UNIÃO",
+          "uf": "AC"
+        },
+        {
+          "nome": "Miguel Lombardi",
+          "partido": "PL",
+          "uf": "SP"
+        },
+        {
+          "nome": "Nely Aquino",
+          "partido": "PODE",
+          "uf": "MG"
+        },
+        {
+          "nome": "Nitinho",
+          "partido": "PSD",
+          "uf": "SE"
+        },
+        {
+          "nome": "Orlando Silva",
+          "partido": "PCdoB",
+          "uf": "SP"
+        },
+        {
+          "nome": "Ossesio Silva",
+          "partido": "REPUBLICANOS",
+          "uf": "PE"
+        },
+        {
+          "nome": "Otoni de Paula",
+          "partido": "PSD",
+          "uf": "RJ"
+        },
+        {
+          "nome": "Pastor Eurico",
+          "partido": "PSDB",
+          "uf": "PE"
+        },
+        {
+          "nome": "Pastor Gil",
+          "partido": "PL",
+          "uf": "MA"
+        },
+        {
+          "nome": "Pastor Sargento Isidório",
+          "partido": "AVANTE",
+          "uf": "BA"
+        },
+        {
+          "nome": "Patrus Ananias",
+          "partido": "PT",
+          "uf": "MG"
+        },
+        {
+          "nome": "Pauderney Avelino",
+          "partido": "UNIÃO",
+          "uf": "AM"
+        },
+        {
+          "nome": "Paulão",
+          "partido": "PT",
+          "uf": "AL"
+        },
+        {
+          "nome": "Pedro Campos",
+          "partido": "PSB",
+          "uf": "PE"
+        },
+        {
+          "nome": "Pedro Paulo",
+          "partido": "PSD",
+          "uf": "RJ"
+        },
+        {
+          "nome": "Prof. Reginaldo Veras",
+          "partido": "PV",
+          "uf": "DF"
+        },
+        {
+          "nome": "Professor Alcides",
+          "partido": "PSDB",
+          "uf": "GO"
+        },
+        {
+          "nome": "Professora Goreth",
+          "partido": "PDT",
+          "uf": "AP"
+        },
+        {
+          "nome": "Professora Luciene Cavalcante",
+          "partido": "PSOL",
+          "uf": "SP"
+        },
+        {
+          "nome": "Rafael Brito",
+          "partido": "MDB",
+          "uf": "AL"
+        },
+        {
+          "nome": "Raimundo Santos",
+          "partido": "PSD",
+          "uf": "PA"
+        },
+        {
+          "nome": "Reginete Bispo",
+          "partido": "PT",
+          "uf": "RS"
+        },
+        {
+          "nome": "Ricardo Ayres",
+          "partido": "REPUBLICANOS",
+          "uf": "TO"
+        },
+        {
+          "nome": "Ricardo Silva",
+          "partido": "PSD",
+          "uf": "SP"
+        },
+        {
+          "nome": "Roberta Roma",
+          "partido": "PL",
+          "uf": "BA"
+        },
+        {
+          "nome": "Roberto Duarte",
+          "partido": "REPUBLICANOS",
+          "uf": "AC"
+        },
+        {
+          "nome": "Rodrigo Estacho",
+          "partido": "PSD",
+          "uf": "PR"
+        },
+        {
+          "nome": "Rogéria Santos",
+          "partido": "REPUBLICANOS",
+          "uf": "BA"
+        },
+        {
+          "nome": "Romero Rodrigues",
+          "partido": "PODE",
+          "uf": "PB"
+        },
+        {
+          "nome": "Rosangela Moro",
+          "partido": "PL",
+          "uf": "SP"
+        },
+        {
+          "nome": "Roseana Sarney",
+          "partido": "MDB",
+          "uf": "MA"
+        },
+        {
+          "nome": "Rubens Otoni",
+          "partido": "PT",
+          "uf": "GO"
+        },
+        {
+          "nome": "Rubens Pereira Júnior",
+          "partido": "PT",
+          "uf": "MA"
+        },
+        {
+          "nome": "Sâmia Bomfim",
+          "partido": "PSOL",
+          "uf": "SP"
+        },
+        {
+          "nome": "Sargento Portugal",
+          "partido": "PODE",
+          "uf": "RJ"
+        },
+        {
+          "nome": "Sidney Leite",
+          "partido": "PSD",
+          "uf": "AM"
+        },
+        {
+          "nome": "Silvia Cristina",
+          "partido": "PP",
+          "uf": "RO"
+        },
+        {
+          "nome": "Silvia Waiãpi",
+          "partido": "PL",
+          "uf": "AP"
+        },
+        {
+          "nome": "Silvye Alves",
+          "partido": "UNIÃO",
+          "uf": "GO"
+        },
+        {
+          "nome": "Socorro Neri",
+          "partido": "PP",
+          "uf": "AC"
+        },
+        {
+          "nome": "Sonize Barbosa",
+          "partido": "PL",
+          "uf": "AP"
+        },
+        {
+          "nome": "Soraya Santos",
+          "partido": "PL",
+          "uf": "RJ"
+        },
+        {
+          "nome": "Sóstenes Cavalcante",
+          "partido": "PL",
+          "uf": "RJ"
+        },
+        {
+          "nome": "Stefano Aguiar",
+          "partido": "PSD",
+          "uf": "MG"
+        },
+        {
+          "nome": "Tabata Amaral",
+          "partido": "PSB",
+          "uf": "SP"
+        },
+        {
+          "nome": "Talíria Petrone",
+          "partido": "PSOL",
+          "uf": "RJ"
+        },
+        {
+          "nome": "Tiririca",
+          "partido": "PSD",
+          "uf": "SP"
+        },
+        {
+          "nome": "Túlio Gadêlha",
+          "partido": "PSD",
+          "uf": "PE"
+        },
+        {
+          "nome": "Vermelho",
+          "partido": "PL",
+          "uf": "PR"
+        },
+        {
+          "nome": "Weliton Prado",
+          "partido": "PSD",
+          "uf": "MG"
+        },
+        {
+          "nome": "Zé Haroldo Cathedral",
+          "partido": "UNIÃO",
+          "uf": "RR"
+        },
+        {
+          "nome": "Zé Silva",
+          "partido": "UNIÃO",
+          "uf": "MG"
+        },
+        {
+          "nome": "Zé Vitor",
+          "partido": "PL",
+          "uf": "MG"
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2478291",
+      "extra": {
+        "proposicao": 2458742,
+        "votacoes": [
+          {
+            "descricao": "Aprovada a Redação Final assinada pela relatora, Dep. Amanda Gentil (PP-MA).",
+            "aprovacao": 1,
+            "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458742-139"
+          },
+          {
+            "descricao": "Aprovada, em segundo turno, a Proposta de Emenda à Constituição n° 34, de 2024. Sim: 465; Total: 465.",
+            "aprovacao": 1,
+            "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458742-137"
+          },
+          {
+            "descricao": "Aprovado o Requerimento nº 4.611/2026, dos Senhores Líderes, que solicita a quebra de interstício de 5 sessões previsto no § 6º do art. 202 do RICD, para apreciação do segundo turno da PEC 34, de 2024.",
+            "aprovacao": 1,
+            "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458742-136"
+          },
+          {
+            "descricao": "Aprovado o Requerimento nº 4.611/2026, dos Senhores Líderes, que solicita a quebra de interstício de 5 sessões previsto no § 6º do art. 202 do RICD, para apreciação do segundo turno da PEC 34, de 2024.",
+            "aprovacao": 1,
+            "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2661740-5"
+          },
+          {
+            "descricao": "Aprovado, em primeiro turno, o Substitutivo à Proposta de Emenda à Constituição nº 34, de 2024, da Comissão Especial. Sim: 448; Não: 3; Total: 451.",
+            "aprovacao": 1,
+            "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458742-130"
+          },
+          {
+            "descricao": "Rejeitado o Requerimento.",
+            "aprovacao": 0,
+            "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458742-128"
+          },
+          {
+            "descricao": "Rejeitado o Requerimento.",
+            "aprovacao": 0,
+            "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458742-125"
+          },
+          {
+            "descricao": "Rejeitado o Requerimento.",
+            "aprovacao": 0,
+            "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2458742-123"
+          }
+        ],
+        "siglaOrgao": "PLEN",
+        "indexacao": "Constituição Federal (1988), inclusão, proteção legal, primeira infância, Direitos da criança e do adolescente. _Publicidade, dotação orçamentária, programa (administração), primeira infância, mulher."
+      }
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "camara:2649215:tram:14",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "tramitacao",
+      "sigla_tipo": "TRAMITACAO",
+      "titulo": "Tramitando em Conjunto",
+      "ementa": "Apensação desta proposição ao PL 330/2026.",
+      "data": "2026-12-04",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2649215",
+      "autores": [
+        {
+          "nome": "Jorge Goetten",
+          "partido": "REPUBLICANOS",
+          "uf": "SC"
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3186826",
+      "extra": {
+        "item_origem": "camara:2649215",
+        "indexacao": "alteração; Estatuto Digital da Criança e do Adolescente (2025); proibição; Conta de usuário; Criança; Rede social; classificação; alto risco"
+      }
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "camara:2650051:tram:21",
       "fonte": "camara",
       "nivel": "federal",
       "categoria": "tramitacao",
       "sigla_tipo": "TRAMITACAO",
       "titulo": "Encerramentos",
-      "ementa": "Adiada a votação, por acordo em plenário.",
-      "data": "2026-12-03",
+      "ementa": "Matéria não apreciada em face do encerramento da Sessão.",
+      "data": "2026-12-04",
       "url": "https://www.camara.leg.br/propostas-legislativas/2650051",
       "autores": [
         {
@@ -2945,667 +3574,26 @@
         "indexacao": "diretrizes; Procedimento fiscal; Controle aduaneiro; Controle administrativo; Copa do Mundo Feminina; Federação Internacional de Futebol (FIFA); Isenção tributária; Imposto federal; Imposto de Importação; Imposto sobre Produtos Industrializados (IPI); Contribuição Social para o Financiamento da Seguridade Social devida pelo Importador de Bens Estrangeiros ou Serviços do Exterior (Cofins-Importação); Contribuição para os Programas de Integração Social e de Formação do Patrimônio do Servidor Público Incidente na Importação de Produtos Estrangeiros ou Serviços (PIS-Pasep-Importação); Regime Aduaneiro Especial de Admissão Temporária; Futebol feminino; Benefício fiscal; Pessoa jurídica; Pessoa física; organização; Evento desportivo; tributação"
       }
     },
-    "primeira_vez": "2026-12-03"
+    "primeira_vez": "2026-12-04"
   },
   {
     "item": {
-      "id": "camara:2660807",
-      "fonte": "camara",
-      "nivel": "federal",
-      "categoria": "proposicao",
-      "sigla_tipo": "PL",
-      "titulo": "PL 6025/2026",
-      "ementa": "Altera a Lei nº 8.313, de 23 de dezembro de 1991, para assegurar a realização de sessões adaptadas às necessidades sensoriais de crianças com Transtorno do Espectro Autista (TEA) em espetáculos infantis beneficiados por incentivos fiscais.",
-      "data": "2026-12-01",
-      "url": "https://www.camara.leg.br/propostas-legislativas/2660807",
-      "autores": [
-        {
-          "nome": "Aureo Ribeiro",
-          "partido": "SOLIDARIEDADE",
-          "uf": "RJ"
-        }
-      ],
-      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207477",
-      "extra": {
-        "indexacao": "alteração; Lei Rouanet (1991); Inclusão sensorial; Espetáculo; Público infantil; Criança com deficiência; Transtorno do Espectro Autista (TEA); Acessibilidade cultural; Incentivo fiscal; Comunicação alternativa; Pessoa com transtorno do espectro autista"
-      }
-    },
-    "primeira_vez": "2026-12-01"
-  },
-  {
-    "item": {
-      "id": "camara:2660810",
-      "fonte": "camara",
-      "nivel": "federal",
-      "categoria": "proposicao",
-      "sigla_tipo": "PL",
-      "titulo": "PL 6026/2026",
-      "ementa": "Altera a Lei nº 8.036, de 11 de maio de 1990, para autorizar a movimentação da conta vinculada do Fundo de Garantia do Tempo de Serviço para custeio de fertilização in vitro e de criopreservação de óvulos.",
-      "data": "2026-12-01",
-      "url": "https://www.camara.leg.br/propostas-legislativas/2660810",
-      "autores": [
-        {
-          "nome": "Fernanda Pessoa",
-          "partido": "PSD",
-          "uf": "CE"
-        }
-      ],
-      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207495",
-      "extra": {
-        "indexacao": "alteração; Lei do FGTS (1990); Trabalhador; Saque; Conta vinculada do FGTS; Despesa médica; Criopreservação; Fertilização in vitro; Planejamento familiar; Reprodução humana assistida"
-      }
-    },
-    "primeira_vez": "2026-12-01"
-  },
-  {
-    "item": {
-      "id": "camara:2660858",
-      "fonte": "camara",
-      "nivel": "federal",
-      "categoria": "proposicao",
-      "sigla_tipo": "PL",
-      "titulo": "PL 6028/2026",
-      "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para reduzir a penalidade pelo não pagamento de pedágio no sistema de livre passagem (Free Flow), afastar a atribuição de pontos à habilitação e estabelecer requisitos de sinalização e notificação dos usuários.",
-      "data": "2026-12-01",
-      "url": "https://www.camara.leg.br/propostas-legislativas/2660858",
-      "autores": [
-        {
-          "nome": "Kim Kataguiri",
-          "partido": "MISSÃO",
-          "uf": "SP"
-        }
-      ],
-      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207578",
-      "extra": {
-        "indexacao": "alteração; Código de Trânsito Brasileiro (1997); critério; penalidade; Infração de trânsito; Infração leve; Inadimplemento; Pedágio; obrigatoriedade; Sinalização de trânsito; Sistema de livre passagem"
-      }
-    },
-    "primeira_vez": "2026-12-01"
-  },
-  {
-    "item": {
-      "id": "camara:2660860",
-      "fonte": "camara",
-      "nivel": "federal",
-      "categoria": "proposicao",
-      "sigla_tipo": "PL",
-      "titulo": "PL 6029/2026",
-      "ementa": "Altera a Lei nº 14.620, de 13 de julho de 2023, a Lei nº 11.124, de 16 de junho de 2005, e a Lei nº 15.069, de 23 de dezembro de 2024, para dispor sobre equipamentos comunitários de cuidado e convivência, como lavanderias coletivas, brinquedotecas, espaços de acolhimento de crianças e creches nos empreendimentos do Programa Minha Casa, Minha Vida e da habitação de interesse social.",
-      "data": "2026-12-01",
-      "url": "https://www.camara.leg.br/propostas-legislativas/2660860",
-      "autores": [
-        {
-          "nome": "Erika Hilton",
-          "partido": "PSOL",
-          "uf": "SP"
-        }
-      ],
-      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207598",
-      "extra": {
-        "indexacao": "alteração; Lei federal; Programa Minha Casa, Minha Vida (PMCMV); Sistema Nacional de Habitação de Interesse Social (SNHIS); Habitação de interesse social; Equipamento comunitário; Lavanderia; Brinquedoteca; Creche"
-      }
-    },
-    "primeira_vez": "2026-12-01"
-  },
-  {
-    "item": {
-      "id": "camara:2660868",
-      "fonte": "camara",
-      "nivel": "federal",
-      "categoria": "proposicao",
-      "sigla_tipo": "PL",
-      "titulo": "PL 6030/2026",
-      "ementa": "Altera a redação do art. 57 da Lei nº 6.015, de 31 de dezembro de 1973, que dispõe sobre os registros públicos.",
-      "data": "2026-12-01",
-      "url": "https://www.camara.leg.br/propostas-legislativas/2660868",
-      "autores": [
-        {
-          "nome": "Maurício Carvalho",
-          "partido": "UNIÃO",
-          "uf": "RO"
-        }
-      ],
-      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207640",
-      "extra": {
-        "indexacao": "Alteração; Lei dos Registros Públicos (1973); Registro público; Registro Civil; Sobrenome; Abandono afetivo; Violência física; Violência psicológica; Pais"
-      }
-    },
-    "primeira_vez": "2026-12-01"
-  },
-  {
-    "item": {
-      "id": "camara:2660875",
-      "fonte": "camara",
-      "nivel": "federal",
-      "categoria": "proposicao",
-      "sigla_tipo": "PL",
-      "titulo": "PL 6031/2026",
-      "ementa": "Altera o art. 155 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para majorar as penas aplicáveis ao crime de furto de energia elétrica.",
-      "data": "2026-12-01",
-      "url": "https://www.camara.leg.br/propostas-legislativas/2660875",
-      "autores": [
-        {
-          "nome": "Maurício Carvalho",
-          "partido": "UNIÃO",
-          "uf": "RO"
-        }
-      ],
-      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207686",
-      "extra": {
-        "indexacao": "alteração; Código Penal (1940); Crime contra o patrimônio; Aumento da pena; Furto de energia"
-      }
-    },
-    "primeira_vez": "2026-12-01"
-  },
-  {
-    "item": {
-      "id": "camara:2660877",
-      "fonte": "camara",
-      "nivel": "federal",
-      "categoria": "proposicao",
-      "sigla_tipo": "PL",
-      "titulo": "PL 6032/2026",
-      "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha), e a Lei nº 7.210, de 11 de julho de 1984 (Lei de Execução Penal), para tipificar o crime autônomo de controle coercitivo e estabelecer medidas cautelares, protetivas e de execução específicas.",
-      "data": "2026-12-01",
-      "url": "https://www.camara.leg.br/propostas-legislativas/2660877",
-      "autores": [
-        {
-          "nome": "Mauricio Neves",
-          "partido": "PP",
-          "uf": "SP"
-        }
-      ],
-      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207689",
-      "extra": {
-        "indexacao": "alteração; Código Penal (1940); Lei Maria da Penha (2006); Lei de Execução Penal (1984); Tipo penal; Controle coercitivo; Conduta abusiva; Violência doméstica; Violência psicológica contra a mulher; Medida cautelar; Monitoração eletrônica"
-      }
-    },
-    "primeira_vez": "2026-12-01"
-  },
-  {
-    "item": {
-      "id": "camara:2660889",
-      "fonte": "camara",
-      "nivel": "federal",
-      "categoria": "proposicao",
-      "sigla_tipo": "PL",
-      "titulo": "PL 6033/2026",
-      "ementa": "Institui o Programa Nacional de Atendimento Integrado às Crianças e aos Adolescentes Vítimas ou Testemunhas de Violência, estabelece os Centros de Atendimento Integrado como instrumentos de sua implementação e dispõe sobre as condições de realização do depoimento especial, de assistência social, de atenção à saúde e de preservação de vestígios nessas unidades.",
-      "data": "2026-12-01",
-      "url": "https://www.camara.leg.br/propostas-legislativas/2660889",
-      "autores": [
-        {
-          "nome": "Tabata Amaral",
-          "partido": "PSB",
-          "uf": "SP"
-        }
-      ],
-      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207703",
-      "extra": {
-        "indexacao": "Violência contra a criança e o adolescente; Equipe multidisciplinar; Atendimento à vítima; Assistência social; Atenção à saúde; Depoimento especial; Escuta especializada; Vestígio; Financiamento público; Segurança pública; Cooperação federativa"
-      }
-    },
-    "primeira_vez": "2026-12-01"
-  },
-  {
-    "item": {
-      "id": "camara:2660892",
-      "fonte": "camara",
-      "nivel": "federal",
-      "categoria": "proposicao",
-      "sigla_tipo": "PL",
-      "titulo": "PL 6034/2026",
-      "ementa": "Altera a Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, para prorrogar em 40 (quarenta) dias a duração da licença-maternidade quando o recém-nascido, a criança ou o adolescente adotado for pessoa com deficiência.",
-      "data": "2026-12-01",
-      "url": "https://www.camara.leg.br/propostas-legislativas/2660892",
-      "autores": [
-        {
-          "nome": "Tabata Amaral",
-          "partido": "PSB",
-          "uf": "SP"
-        }
-      ],
-      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207706",
-      "extra": {
-        "indexacao": "alteração; Consolidação das Leis do Trabalho (CLT) (1943); prorrogação; Licença à gestante; Recém-nascido; Filho adotivo; Criança com deficiência; Adolescente com deficiência; Proteção à maternidade"
-      }
-    },
-    "primeira_vez": "2026-12-01"
-  },
-  {
-    "item": {
-      "id": "camara:2660929",
-      "fonte": "camara",
-      "nivel": "federal",
-      "categoria": "proposicao",
-      "sigla_tipo": "PL",
-      "titulo": "PL 6035/2026",
-      "ementa": "Acrescenta dispositivos na Lei nº 14.601, de 19 de junho de 2023, para autorizar os municípios desenvolverem ações de inclusão socioeconômica destinadas às famílias inscritas no Cadastro Único para Programas Sociais do Governo Federal (CadÚnico) e alterar a regra de transição aplicável às famílias beneficiárias do Programa Bolsa Família que ultrapassarem o limite de elegibilidade.",
-      "data": "2026-12-01",
-      "url": "https://www.camara.leg.br/propostas-legislativas/2660929",
-      "autores": [
-        {
-          "nome": "Sergio Souza",
-          "partido": "MDB",
-          "uf": "PR"
-        }
-      ],
-      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207777",
-      "extra": {}
-    },
-    "primeira_vez": "2026-12-01"
-  },
-  {
-    "item": {
-      "id": "camara:2660930",
-      "fonte": "camara",
-      "nivel": "federal",
-      "categoria": "proposicao",
-      "sigla_tipo": "PL",
-      "titulo": "PL 6036/2026",
-      "ementa": "Revoga a Lei nº 3.373, de 12 de março de 1958, que dispõe sobre o Plano de Assistência ao Funcionário e sua Família.",
-      "data": "2026-12-01",
-      "url": "https://www.camara.leg.br/propostas-legislativas/2660930",
-      "autores": [
-        {
-          "nome": "Kim Kataguiri",
-          "partido": "MISSÃO",
-          "uf": "SP"
-        }
-      ],
-      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207780",
-      "extra": {}
-    },
-    "primeira_vez": "2026-12-01"
-  },
-  {
-    "item": {
-      "id": "camara:2660931",
-      "fonte": "camara",
-      "nivel": "federal",
-      "categoria": "proposicao",
-      "sigla_tipo": "PL",
-      "titulo": "PL 6037/2026",
-      "ementa": "Reconhece a Procissão do Fogaréu como manifestação da cultura nacional.",
-      "data": "2026-12-01",
-      "url": "https://www.camara.leg.br/propostas-legislativas/2660931",
-      "autores": [
-        {
-          "nome": "Silvye Alves",
-          "partido": "UNIÃO",
-          "uf": "GO"
-        }
-      ],
-      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207781",
-      "extra": {}
-    },
-    "primeira_vez": "2026-12-01"
-  },
-  {
-    "item": {
-      "id": "camara:2660934",
-      "fonte": "camara",
-      "nivel": "federal",
-      "categoria": "proposicao",
-      "sigla_tipo": "PL",
-      "titulo": "PL 6038/2026",
-      "ementa": "Institui a Lei de Combate ao Extremismo e de Defesa da Dignidade e da Liberdade da Mulher, reafirma a supremacia da Constituição Federal diante de práticas religiosas, doutrinárias ou culturais que violem direitos fundamentais, estabelece mecanismos de enfrentamento à imposição coercitiva de vestimentas, disciplina a utilização da burca, do niqab e de outras vestimentas que impeçam a identificação facial e dá outras providências.",
-      "data": "2026-12-01",
-      "url": "https://www.camara.leg.br/propostas-legislativas/2660934",
-      "autores": [
-        {
-          "nome": "Marcelo Álvaro Antônio",
-          "partido": "PL",
-          "uf": "MG"
-        }
-      ],
-      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207785",
-      "extra": {}
-    },
-    "primeira_vez": "2026-12-01"
-  },
-  {
-    "item": {
-      "id": "camara:2660937",
-      "fonte": "camara",
-      "nivel": "federal",
-      "categoria": "proposicao",
-      "sigla_tipo": "PLP",
-      "titulo": "PLP 325/2026",
-      "ementa": "Institui, nos termos do inciso VIII do § 1º do art. 225 da Constituição Federal, medidas de incentivo à produção de biodiesel e à agricultura familiar, bem como altera a Lei Complementar nº 214, de 16 de janeiro de 2025.",
-      "data": "2026-12-01",
-      "url": "https://www.camara.leg.br/propostas-legislativas/2660937",
-      "autores": [
-        {
-          "nome": "Pedro Lupion",
-          "partido": "REPUBLICANOS",
-          "uf": "PR"
-        }
-      ],
-      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207788",
-      "extra": {}
-    },
-    "primeira_vez": "2026-12-01"
-  },
-  {
-    "item": {
-      "id": "camara:2660945",
-      "fonte": "camara",
-      "nivel": "federal",
-      "categoria": "proposicao",
-      "sigla_tipo": "PL",
-      "titulo": "PL 6039/2026",
-      "ementa": "Institui a Lei Rawan, dispõe sobre a prevenção e o combate ao casamento infantil, cria os tipos penais de predestinação conjugal ilícita e de aliciamento de criança ou adolescente para vínculo conjugal ou sexual, ainda que prevista a constituição da união após a maioridade civil, estabelece mecanismos de responsabilização individual e institucional, fortalece a atuação do Conselho Tutelar e o dever de comunicação de violações de direitos, altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), e a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), e dá outras providências.",
-      "data": "2026-12-01",
-      "url": "https://www.camara.leg.br/propostas-legislativas/2660945",
-      "autores": [
-        {
-          "nome": "Marcelo Álvaro Antônio",
-          "partido": "PL",
-          "uf": "MG"
-        }
-      ],
-      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207941",
-      "extra": {}
-    },
-    "primeira_vez": "2026-12-01"
-  },
-  {
-    "item": {
-      "id": "camara:2660946",
-      "fonte": "camara",
-      "nivel": "federal",
-      "categoria": "proposicao",
-      "sigla_tipo": "PL",
-      "titulo": "PL 6040/2026",
-      "ementa": "Modifica a Lei nº 15.392, de 16 de abril de 2026, para dispor sobre a viagem internacional, o deslocamento e a mudança de domicílio do animal de estimação sob custódia compartilhada.",
-      "data": "2026-12-01",
-      "url": "https://www.camara.leg.br/propostas-legislativas/2660946",
-      "autores": [
-        {
-          "nome": "Silvye Alves",
-          "partido": "UNIÃO",
-          "uf": "GO"
-        }
-      ],
-      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207942",
-      "extra": {}
-    },
-    "primeira_vez": "2026-12-01"
-  },
-  {
-    "item": {
-      "id": "camara:2660947",
-      "fonte": "camara",
-      "nivel": "federal",
-      "categoria": "proposicao",
-      "sigla_tipo": "PL",
-      "titulo": "PL 6041/2026",
-      "ementa": "Dispõe sobre o transporte de autoridades em aeronaves do Comando da Aeronáutica, estabelece vedações, regras de transparência e o dever de ressarcimento ao erário.",
-      "data": "2026-12-01",
-      "url": "https://www.camara.leg.br/propostas-legislativas/2660947",
-      "autores": [
-        {
-          "nome": "Cabo Gilberto Silva",
-          "partido": "PL",
-          "uf": "PB"
-        }
-      ],
-      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207943",
-      "extra": {}
-    },
-    "primeira_vez": "2026-12-01"
-  },
-  {
-    "item": {
-      "id": "camara:2660949",
-      "fonte": "camara",
-      "nivel": "federal",
-      "categoria": "proposicao",
-      "sigla_tipo": "PDL",
-      "titulo": "PDL 1292/2026",
-      "ementa": "Susta os efeitos da Portaria SG/PR nº 218, de 16 de novembro de 2026, que institui o Observatório Nacional da Participação Digital, no âmbito da Secretaria-Geral da Presidência da República.",
-      "data": "2026-12-01",
-      "url": "https://www.camara.leg.br/propostas-legislativas/2660949",
-      "autores": [
-        {
-          "nome": "Gustavo Gayer",
-          "partido": "PL",
-          "uf": "GO"
-        }
-      ],
-      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207945",
-      "extra": {}
-    },
-    "primeira_vez": "2026-12-01"
-  },
-  {
-    "item": {
-      "id": "camara:2660953",
-      "fonte": "camara",
-      "nivel": "federal",
-      "categoria": "proposicao",
-      "sigla_tipo": "PL",
-      "titulo": "PL 6042/2026",
-      "ementa": "Disciplina a investigação e a persecução penal dos crimes praticados por organizações criminosas de atuação interestadual.",
-      "data": "2026-12-01",
-      "url": "https://www.camara.leg.br/propostas-legislativas/2660953",
-      "autores": [
-        {
-          "nome": "Eduardo da Fonte",
-          "partido": "PP",
-          "uf": "PE"
-        },
-        {
-          "nome": "Lula da Fonte",
-          "partido": "PP",
-          "uf": "PE"
-        }
-      ],
-      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207948",
-      "extra": {}
-    },
-    "primeira_vez": "2026-12-01"
-  },
-  {
-    "item": {
-      "id": "camara:2660954",
-      "fonte": "camara",
-      "nivel": "federal",
-      "categoria": "proposicao",
-      "sigla_tipo": "PL",
-      "titulo": "PL 6043/2026",
-      "ementa": "Institui a Lei Infância sem Dívida, estabelece mecanismos de proteção patrimonial e financeira de crianças e adolescentes contra a utilização fraudulenta ou abusiva de seus dados pessoais em operações de crédito e contratações financeiras, dispõe sobre a prevenção de fraudes, a suspensão de cobranças indevidas, a regularização cadastral e a responsabilização dos fornecedores, e dá outras providências.",
-      "data": "2026-12-01",
-      "url": "https://www.camara.leg.br/propostas-legislativas/2660954",
-      "autores": [
-        {
-          "nome": "Marcos Tavares",
-          "partido": "PDT",
-          "uf": "RJ"
-        }
-      ],
-      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207949",
-      "extra": {}
-    },
-    "primeira_vez": "2026-12-01"
-  },
-  {
-    "item": {
-      "id": "camara:2660956",
-      "fonte": "camara",
-      "nivel": "federal",
-      "categoria": "proposicao",
-      "sigla_tipo": "PL",
-      "titulo": "PL 6044/2026",
-      "ementa": "Institui a Lei Acompanhante Livre, assegura a autonomia do paciente e o caráter não compulsório do acompanhamento durante a internação hospitalar ou a permanência em observação, veda o condicionamento da assistência à presença de acompanhante e a transferência indevida de responsabilidades assistenciais a familiares ou cuidadores, e estabelece medidas de proteção, continuidade do cuidado e responsabilização dos estabelecimentos de saúde.",
-      "data": "2026-12-01",
-      "url": "https://www.camara.leg.br/propostas-legislativas/2660956",
-      "autores": [
-        {
-          "nome": "Marcos Tavares",
-          "partido": "PDT",
-          "uf": "RJ"
-        }
-      ],
-      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207951",
-      "extra": {}
-    },
-    "primeira_vez": "2026-12-01"
-  },
-  {
-    "item": {
-      "id": "camara:2660958",
-      "fonte": "camara",
-      "nivel": "federal",
-      "categoria": "proposicao",
-      "sigla_tipo": "PL",
-      "titulo": "PL 6045/2026",
-      "ementa": "Altera a Lei nº 13.146, de 6 de julho de 2015 (Lei Brasileira de Inclusão da Pessoa com Deficiência) para estabelecer aos provedores de redes sociais e de mensageria instantânea que operem no País a obrigatoriedade de disponibilização de recurso acessível de audiodescrição em conteúdos visuais.",
-      "data": "2026-12-01",
-      "url": "https://www.camara.leg.br/propostas-legislativas/2660958",
-      "autores": [
-        {
-          "nome": "Pedro Lucas Fernandes",
-          "partido": "UNIÃO",
-          "uf": "MA"
-        }
-      ],
-      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207953",
-      "extra": {}
-    },
-    "primeira_vez": "2026-12-01"
-  },
-  {
-    "item": {
-      "id": "camara:2660963",
-      "fonte": "camara",
-      "nivel": "federal",
-      "categoria": "proposicao",
-      "sigla_tipo": "PDL",
-      "titulo": "PDL 1293/2026",
-      "ementa": "Susta os efeitos da Portaria nº 214, de 12 de novembro de 2026, do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – Ibama.",
-      "data": "2026-12-01",
-      "url": "https://www.camara.leg.br/propostas-legislativas/2660963",
-      "autores": [
-        {
-          "nome": "Gilson Daniel",
-          "partido": "PODE",
-          "uf": "ES"
-        }
-      ],
-      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207957",
-      "extra": {}
-    },
-    "primeira_vez": "2026-12-01"
-  },
-  {
-    "item": {
-      "id": "senado:9142508",
+      "id": "senado:9118955:sit:2026-12-04",
       "fonte": "senado",
       "nivel": "federal",
-      "categoria": "proposicao",
-      "sigla_tipo": "PLP",
-      "titulo": "PLP 327/2026",
-      "ementa": "Altera a Lei Complementar nº 101, de 4 de maio de 2000, para estabelecer hipóteses que não configuram renúncia de receita e estabelecer a divulgação de demonstrativos complementares de transparência fiscal da União.",
-      "data": "2026-12-01",
-      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176659",
-      "autores": [
-        {
-          "nome": "Leany Lemos",
-          "partido": "PSB",
-          "uf": "DF"
-        }
-      ],
-      "url_documento": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/37d4db0b-a137-4acd-9d17-ffda06b97557",
+      "categoria": "tramitacao",
+      "sigla_tipo": "TRAMITACAO",
+      "titulo": "INCLUÍDA EM ORDEM DO DIA",
+      "ementa": "Aprova o texto do Acordo sobre o Reconhecimento Mútuo de Medidas de Proteção às Mulheres em Situações de Violência de Gênero entre Estados Partes do Mercosul e Estados Associados, assinado em Assunção, em 20 de julho de 2022.",
+      "data": "2026-12-04",
+      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176152",
+      "autores": [],
+      "url_documento": null,
       "extra": {
-        "tipoDocumento": "Projeto de Lei Complementar",
-        "situacaoAtual": "AGUARDANDO DESPACHO",
-        "codigoMateria": 176659
+        "item_origem": "senado:9118955"
       }
     },
-    "primeira_vez": "2026-12-01"
-  },
-  {
-    "item": {
-      "id": "senado:9142490",
-      "fonte": "senado",
-      "nivel": "federal",
-      "categoria": "proposicao",
-      "sigla_tipo": "PL",
-      "titulo": "PL 6046/2026",
-      "ementa": "Acrescenta o art. 35-A à Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para estabelecer prazo máximo para a restituição dos valores pagos pelo consumidor a título de ingresso ou de inscrição em caso de cancelamento ou alteração de eventos.",
-      "data": "2026-12-01",
-      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176658",
-      "autores": [
-        {
-          "nome": "Jorge Kajuru",
-          "partido": "PSB",
-          "uf": "GO"
-        }
-      ],
-      "url_documento": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/2f2c3e39-bb16-498b-8702-d72e842c93ab",
-      "extra": {
-        "tipoDocumento": "Projeto de Lei Ordinária",
-        "situacaoAtual": "AGUARDANDO DESPACHO",
-        "codigoMateria": 176658
-      }
-    },
-    "primeira_vez": "2026-12-01"
-  },
-  {
-    "item": {
-      "id": "senado:9142542",
-      "fonte": "senado",
-      "nivel": "federal",
-      "categoria": "proposicao",
-      "sigla_tipo": "PL",
-      "titulo": "PL 6048/2026",
-      "ementa": "Altera a Lei nº 9.394, de 20 de dezembro de 1996 (Lei de Diretrizes e Bases da Educação Nacional), para dispor sobre o conforto térmico nas escolas de educação básica.",
-      "data": "2026-12-01",
-      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176661",
-      "autores": [
-        {
-          "nome": "Damares Alves",
-          "partido": "REPUBLICANOS",
-          "uf": "DF"
-        }
-      ],
-      "url_documento": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/dd6bc216-a6b7-4918-8cd0-3a117cd2adce",
-      "extra": {
-        "tipoDocumento": "Projeto de Lei Ordinária",
-        "situacaoAtual": "AGUARDANDO DESPACHO",
-        "codigoMateria": 176661
-      }
-    },
-    "primeira_vez": "2026-12-01"
-  },
-  {
-    "item": {
-      "id": "senado:9142564",
-      "fonte": "senado",
-      "nivel": "federal",
-      "categoria": "proposicao",
-      "sigla_tipo": "PL",
-      "titulo": "PL 6049/2026",
-      "ementa": "Altera a Lei nº 9.394, de 20 de dezembro de 1996 (Lei de Diretrizes e Bases da Educação Nacional), para incluir o ensino da Língua Brasileira de Sinais (Libras) como componente curricular obrigatório nos anos finais do ensino fundamental e no ensino médio.",
-      "data": "2026-12-01",
-      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176662",
-      "autores": [
-        {
-          "nome": "Damares Alves",
-          "partido": "REPUBLICANOS",
-          "uf": "DF"
-        }
-      ],
-      "url_documento": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/9cc2d936-32ef-4acd-a684-c61bc8f2a854",
-      "extra": {
-        "tipoDocumento": "Projeto de Lei Ordinária",
-        "situacaoAtual": "AGUARDANDO DESPACHO",
-        "codigoMateria": 176662
-      }
-    },
-    "primeira_vez": "2026-12-01"
+    "primeira_vez": "2026-12-04"
   },
   {
     "item": {
@@ -5425,6 +5413,1351 @@
   },
   {
     "item": {
+      "id": "camara:2662182",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 6100/2026",
+      "ementa": "Dispõe sobre os critérios nacionais para comprovação da capacidade financeira dos Municípios que pretendam constituir e manter Polícia Municipal, nos termos do art. 144, §8º-A da Constituição Federal.",
+      "data": "2026-12-04",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2662182",
+      "autores": [
+        {
+          "nome": "Capitão Augusto",
+          "partido": "PL",
+          "uf": "SP"
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210367",
+      "extra": {}
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "camara:2662183",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 6101/2026",
+      "ementa": "Estabelece normas gerais para a acreditação inicial, necessária para a criação da polícia municipal; e a periódica para a manutenção da sua existência; institui requisitos de avaliação institucional, certificação, fiscalização e controle de conformidade, e dá outras providências.",
+      "data": "2026-12-04",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2662183",
+      "autores": [
+        {
+          "nome": "Capitão Augusto",
+          "partido": "PL",
+          "uf": "SP"
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210368",
+      "extra": {}
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "camara:2662184",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 6102/2026",
+      "ementa": "Estabelece normas gerais de formação, habilitação, certificação e aperfeiçoamento profissional dos integrantes das Polícias Municipais, regulamenta os parâmetros nacionais básicos de formação previstos no art. 144 da Constituição Federal e dá outras providências.",
+      "data": "2026-12-04",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2662184",
+      "autores": [
+        {
+          "nome": "Capitão Augusto",
+          "partido": "PL",
+          "uf": "SP"
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210369",
+      "extra": {}
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "camara:2662185",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 6103/2026",
+      "ementa": "Dispõe sobre os requisitos e procedimentos para a pactuação de integração operacional das Polícias Municipais com os órgãos estaduais e federais de segurança pública, estabelece normas gerais de coordenação, comunicação, atuação conjunta e fiscalização, e dá outras providências.",
+      "data": "2026-12-04",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2662185",
+      "autores": [
+        {
+          "nome": "Capitão Augusto",
+          "partido": "PL",
+          "uf": "SP"
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210370",
+      "extra": {}
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "camara:2662186",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 6104/2026",
+      "ementa": "Estabelece normas gerais sobre dimensionamento de efetivo, infraestrutura, equipamentos e capacidade operacional das Polícias Municipais, institui o Plano de Capacidade Operacional e dispõe sobre sua avaliação para fins de acreditação.",
+      "data": "2026-12-04",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2662186",
+      "autores": [
+        {
+          "nome": "Capitão Augusto",
+          "partido": "PL",
+          "uf": "SP"
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210371",
+      "extra": {}
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "camara:2662187",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 6105/2026",
+      "ementa": "Dispõe sobre os requisitos e procedimentos para a transformação dos cargos de Guarda Municipal em Policial Municipal, nos termos do art. 2º da Emenda Constitucional nº 142, de 2026, e dá outras providências.",
+      "data": "2026-12-04",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2662187",
+      "autores": [
+        {
+          "nome": "Capitão Augusto",
+          "partido": "PL",
+          "uf": "SP"
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210372",
+      "extra": {}
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "camara:2662189",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 6106/2026",
+      "ementa": "Dispõe sobre normas nacionais de controle, rastreabilidade, armazenamento, manutenção, utilização e fiscalização de armas de fogo, munições e equipamentos de uso da força pelas Polícias Municipais, e dá outras providências.",
+      "data": "2026-12-04",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2662189",
+      "autores": [
+        {
+          "nome": "Capitão Augusto",
+          "partido": "PL",
+          "uf": "SP"
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210374",
+      "extra": {}
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "camara:2662190",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 6107/2026",
+      "ementa": "Estabelece normas gerais para a organização, autonomia, funcionamento, fiscalização e avaliação das corregedorias das Polícias Municipais.",
+      "data": "2026-12-04",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2662190",
+      "autores": [
+        {
+          "nome": "Capitão Augusto",
+          "partido": "PL",
+          "uf": "SP"
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210375",
+      "extra": {}
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "camara:2662191",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 6108/2026",
+      "ementa": "Estabelece normas gerais para a organização, autonomia, funcionamento e fiscalização das ouvidorias das Polícias Municipais, dispõe sobre a proteção dos denunciantes, a transparência institucional e o controle social da atividade policial municipal, e dá outras providências.",
+      "data": "2026-12-04",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2662191",
+      "autores": [
+        {
+          "nome": "Capitão Augusto",
+          "partido": "PL",
+          "uf": "SP"
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210376",
+      "extra": {}
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "camara:2662192",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PLP",
+      "titulo": "PLP 333/2026",
+      "ementa": "Estabelece normas específicas de planejamento, sustentabilidade financeira, transparência e controle das despesas relativas à criação, manutenção e expansão das Polícias Municipais, e dá outras providências.",
+      "data": "2026-12-04",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2662192",
+      "autores": [
+        {
+          "nome": "Capitão Augusto",
+          "partido": "PL",
+          "uf": "SP"
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210377",
+      "extra": {}
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "camara:2662193",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 6109/2026",
+      "ementa": "Estabelece normas gerais sobre avaliação psicológica, investigação social, idoneidade moral, aptidão profissional e acompanhamento periódico dos integrantes das Polícias Municipais, e dá outras providências.",
+      "data": "2026-12-04",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2662193",
+      "autores": [
+        {
+          "nome": "Capitão Augusto",
+          "partido": "PL",
+          "uf": "SP"
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210379",
+      "extra": {}
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "camara:2662194",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 6110/2026",
+      "ementa": "Estabelece normas gerais de padronização tecnológica, interoperabilidade, comunicação operacional, registro digital de ocorrências, utilização de câmeras corporais, segurança da informação e proteção de dados aplicáveis às polícias municipais, e dá outras providências.",
+      "data": "2026-12-04",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2662194",
+      "autores": [
+        {
+          "nome": "Capitão Augusto",
+          "partido": "PL",
+          "uf": "SP"
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210380",
+      "extra": {}
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "camara:2662195",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 6111/2026",
+      "ementa": "Estabelece normas gerais para a definição das competências das Polícias Municipais, disciplina a atuação nas ações de policiamento ostensivo e comunitário, a cooperação com os demais órgãos de segurança pública, o atendimento de ocorrências e a prevenção de conflitos de atribuições, e dá outras providências.",
+      "data": "2026-12-04",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2662195",
+      "autores": [
+        {
+          "nome": "Capitão Augusto",
+          "partido": "PL",
+          "uf": "SP"
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210383",
+      "extra": {}
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "camara:2662200",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 6112/2026",
+      "ementa": "Estabelece normas gerais de auditoria, transparência, avaliação de desempenho, prestação de contas e fiscalização institucional das Polícias Municipais, e dá outras providências.",
+      "data": "2026-12-04",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2662200",
+      "autores": [
+        {
+          "nome": "Capitão Augusto",
+          "partido": "PL",
+          "uf": "SP"
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210389",
+      "extra": {}
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "camara:2662201",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 6113/2026",
+      "ementa": "Estabelece normas gerais para a manutenção, suspensão, recuperação e cancelamento da acreditação das Polícias Municipais, disciplina procedimentos de fiscalização, medidas corretivas, garantias administrativas e continuidade dos serviços de segurança pública, e dá outras providências.",
+      "data": "2026-12-04",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2662201",
+      "autores": [
+        {
+          "nome": "Capitão Augusto",
+          "partido": "PL",
+          "uf": "SP"
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210390",
+      "extra": {}
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "camara:2662221",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 6114/2026",
+      "ementa": "Estabelece as normas gerais de criação, acreditação, capacidade operacional e sustentabilidade financeira das polícias municipais; disciplina os requisitos para sua instituição e funcionamento, os procedimentos de acreditação inicial e periódica, a fiscalização, a suspensão e o cancelamento da acreditação; e dá outras providências.",
+      "data": "2026-12-04",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2662221",
+      "autores": [
+        {
+          "nome": "Capitão Augusto",
+          "partido": "PL",
+          "uf": "SP"
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210409",
+      "extra": {}
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "camara:2662227",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 6115/2026",
+      "ementa": "Institui, nos termos do art. 24, XIX da CF,  normas gerais de organização, formação e treinamento continuado, acreditação, das policiais municipais, e dá outras providências.",
+      "data": "2026-12-04",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2662227",
+      "autores": [
+        {
+          "nome": "Capitão Augusto",
+          "partido": "PL",
+          "uf": "SP"
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210415",
+      "extra": {}
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "camara:2662228",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 6116/2026",
+      "ementa": "Altera o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), para prever quesito específico sobre a motivação de gênero nos julgamentos pelo Tribunal do Júri de crimes dolosos contra a  vida praticados contra mulher.",
+      "data": "2026-12-04",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2662228",
+      "autores": [
+        {
+          "nome": "Rubens Pereira Júnior",
+          "partido": "PT",
+          "uf": "MA"
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210419",
+      "extra": {}
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "camara:2662229",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 6117/2026",
+      "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para determinar a priorização da separação física dos sentidos de tráfego em trechos de rodovias federais de pista simples com histórico de colisões frontais.",
+      "data": "2026-12-04",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2662229",
+      "autores": [
+        {
+          "nome": "Rubens Pereira Júnior",
+          "partido": "PT",
+          "uf": "MA"
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210420",
+      "extra": {}
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "camara:2662232",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 6119/2026",
+      "ementa": "Altera a Lei nº 13.675, de 11 de junho de 2018, para instituir a apuração e a publicação anual do índice de elucidação de homicídios dolosos por unidade da Federação, com dados sobre denúncia, pronúncia e julgamento pelo Tribunal do Júri.",
+      "data": "2026-12-04",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2662232",
+      "autores": [
+        {
+          "nome": "Rubens Pereira Júnior",
+          "partido": "PT",
+          "uf": "MA"
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210423",
+      "extra": {}
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "camara:2662268",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 6120/2026",
+      "ementa": "Institui, no âmbito da administração pública, os procedimentos de classificação de pessoas naturais e jurídicas vinculadas a organização criminosa ultraviolenta, grupo paramilitar ou milícia privada e as medidas administrativas para prevenir e impedir a sua infiltração na administração pública e interromper os fluxos econômicos e patrimoniais relacionados à sua atuação, e altera a Lei nº 14.133, de 1º de abril de 2021.",
+      "data": "2026-12-04",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2662268",
+      "autores": [
+        {
+          "nome": "Poder Executivo",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210462",
+      "extra": {}
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "camara:2662288",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PDL",
+      "titulo": "PDL 1353/2026",
+      "ementa": "Susta os efeitos da Resolução da Diretoria Colegiada da Agência Nacional de Vigilância Sanitária – Anvisa nº 1.047, de 5 de novembro de 2026, que revoga a Resolução da Diretoria Colegiada nº 184, de 17 de outubro de 2017, e estabelece regras de transição para os processos submetidos ao procedimento simplificado de avaliação toxicológica.",
+      "data": "2026-12-04",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2662288",
+      "autores": [
+        {
+          "nome": "Coronel Fernanda",
+          "partido": "PL",
+          "uf": "MT"
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210491",
+      "extra": {
+        "indexacao": "sustação; Resolução; Agência Nacional de Vigilância Sanitária (Anvisa). Diretoria Colegiada; Regra de transição; Exame toxicológico"
+      }
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "camara:2662330",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PLP",
+      "titulo": "PLP 334/2026",
+      "ementa": "Altera a Lei Complementar nº 200, de 30 de agosto de 2023, para vedar a limitação de empenho e movimentação financeira e o bloqueio de dotações orçamentárias destinadas às ações de prevenção e enfrentamento à violência contra as mulheres e ao feminicídio.",
+      "data": "2026-12-04",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2662330",
+      "autores": [
+        {
+          "nome": "Fernanda Melchionna",
+          "partido": "PSOL",
+          "uf": "RS"
+        },
+        {
+          "nome": "Sâmia Bomfim",
+          "partido": "PSOL",
+          "uf": "SP"
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210580",
+      "extra": {}
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "camara:2662371",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 1087/2024",
+      "ementa": "Altera a Lei nº 14.947, de 2 de agosto de 2024, para estabelecer a possibilidade de aplicação de recursos do Fundo de Investimento em Infraestrutura Social (FIIS) em programas específicos para ações de saneamento básico em áreas rurais, com prioridade para o desenvolvimento da agricultura familiar, das pequenas propriedades rurais e dos povos e comunidades tradicionais.",
+      "data": "2026-12-04",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2662371",
+      "autores": [
+        {
+          "nome": "Senado Federal - Mecias deJesus",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210763",
+      "extra": {
+        "indexacao": "alteração; lei federal; Fundo Nacional de Investimento em Infraestrutura Social (FIIS); Saneamento básico; Agricultura familiar; Pequena propriedade rural; Orçamento; Plano Nacional de Saneamento Básico (PNSB); Comunidade tradicional"
+      }
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "camara:2662379",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 2107/2026",
+      "ementa": "Dispõe sobre diretrizes para a adoção de mecanismos e instrumentos de segurança do paciente pediátrico nos serviços de saúde e para a prestação de acolhimento psicossocial e de informações aos seus responsáveis legais (Lei Benício).",
+      "data": "2026-12-04",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2662379",
+      "autores": [
+        {
+          "nome": "Senado Federal - Eduardo Braga",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210773",
+      "extra": {
+        "indexacao": "Pediatria; Paciente"
+      }
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "camara:2662380",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 4687/2023",
+      "ementa": "Altera a Lei nº 14.133, de 1º de abril de 2021 (Lei de Licitações e Contratos Administrativos), para permitir que os Estados, os Municípios e o Distrito Federal possam prever a obrigatoriedade de programas de integridade em editais de licitação a fim de atender suas necessidades locais.",
+      "data": "2026-12-04",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2662380",
+      "autores": [
+        {
+          "nome": "Senado Federal - Sergio Moro",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210775",
+      "extra": {}
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "camara:2662393",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PEC",
+      "titulo": "PEC 1/2025",
+      "ementa": "Altera o art. 21 da Constituição Federal para dispor sobre o custeio, pela União, das forças de segurança do Distrito Federal; e revoga o § 4º do art. 32 da Constituição Federal.",
+      "data": "2026-12-04",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2662393",
+      "autores": [
+        {
+          "nome": "Senado Federal - Izalci Lucas",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210793",
+      "extra": {}
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "camara:2662395",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 6125/2026",
+      "ementa": "Altera a Lei nº 13.812, de 16 de março de 2019, para estabelecer o atendimento prioritário de alertas de possível localização de crianças e adolescentes desaparecidos, inclusive em caso de sequestro.",
+      "data": "2026-12-04",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2662395",
+      "autores": [
+        {
+          "nome": "Fábio Teruel",
+          "partido": "MDB",
+          "uf": "SP"
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210797",
+      "extra": {}
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "camara:2662396",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 6126/2026",
+      "ementa": "Altera a Lei nº 14.995, de 10 de outubro de 2024, que institui o Programa Acredita no Primeiro Passo, para dispor sobre ações e metas específicas de inclusão produtiva, mediante estímulo ao empreendedorismo das pessoas com deficiência participantes.",
+      "data": "2026-12-04",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2662396",
+      "autores": [
+        {
+          "nome": "Renata Abreu",
+          "partido": "PODE",
+          "uf": "SP"
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210798",
+      "extra": {}
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "camara:2662397",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 6128/2026",
+      "ementa": "Institui o Programa Nacional Juventude, Território, Talento e Oportunidade, destinado à realização de estudos territoriais participativos, à aproximação de crianças, adolescentes e jovens das políticas públicas, à identificação e ao desenvolvimento de talentos, à formação cidadã e profissional e à inserção produtiva no mercado de trabalho.",
+      "data": "2026-12-04",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2662397",
+      "autores": [
+        {
+          "nome": "Rubens Pereira Júnior",
+          "partido": "PT",
+          "uf": "MA"
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210799",
+      "extra": {}
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "camara:2662401",
+      "fonte": "camara",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 6131/2026",
+      "ementa": "Dispõe sobre isenção de tributos incidentes sobre dispositivos assistivos de alta tecnologia e equipamentos para pessoas com deficiência.",
+      "data": "2026-12-04",
+      "url": "https://www.camara.leg.br/propostas-legislativas/2662401",
+      "autores": [
+        {
+          "nome": "Padovani",
+          "partido": "PP",
+          "uf": "PR"
+        }
+      ],
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210855",
+      "extra": {}
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "senado:9146031",
+      "fonte": "senado",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 6099/2026",
+      "ementa": "Regulamenta o § 11 do art. 37 da Constituição Federal, para definir as parcelas de caráter indenizatório não computadas nos limites remuneratórios de que trata o inciso XI do caput do mesmo artigo e estabelecer normas de transparência e de controle dos pagamentos efetuados a agentes públicos; altera a Lei nº 8.429, de 2 de junho de 1992 (Lei de Improbidade Administrativa); e revoga a Lei nº 8.448, de 21 de julho de 1992, e dispositivos da Lei nº 8.852, de 4 de fevereiro de 1994.",
+      "data": "2026-12-04",
+      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176733",
+      "autores": [
+        {
+          "nome": "Alessandro Vieira",
+          "partido": "MDB",
+          "uf": "SE"
+        }
+      ],
+      "url_documento": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/5f330bbe-dfb2-4233-8cfe-4f261bb96ec9",
+      "extra": {
+        "tipoDocumento": "Projeto de Lei Ordinária",
+        "situacaoAtual": "AGUARDANDO DESPACHO",
+        "codigoMateria": 176733
+      }
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "senado:9146315",
+      "fonte": "senado",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 3993/2023",
+      "ementa": "Altera a Lei nº 6.259, de 30 de outubro de 1975, para incluir o distúrbio vocal relacionado ao trabalho no rol de doenças relacionadas ao trabalho sujeitas à notificação compulsória.",
+      "data": "2026-12-04",
+      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176740",
+      "autores": [
+        {
+          "nome": "Câmara dos Deputados",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/67ea93e2-b98a-4261-8f99-7286c780734b",
+      "extra": {
+        "tipoDocumento": "Projeto de Lei Ordinária",
+        "situacaoAtual": "AGUARDANDO DESPACHO",
+        "codigoMateria": 176740
+      }
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "senado:9146324",
+      "fonte": "senado",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 6121/2026",
+      "ementa": "Cria a Política Nacional do Livro e do Material Didático (PNLD) como dever permanente da União e despesa obrigatória de caráter continuado.",
+      "data": "2026-12-04",
+      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176734",
+      "autores": [
+        {
+          "nome": "Roberta Acioly",
+          "partido": "REPUBLICANOS",
+          "uf": "RR"
+        }
+      ],
+      "url_documento": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/1b503cc0-31f6-4867-bd3a-6e51f3efa4ec",
+      "extra": {
+        "tipoDocumento": "Projeto de Lei Ordinária",
+        "situacaoAtual": "AGUARDANDO DESPACHO",
+        "codigoMateria": 176734
+      }
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "senado:9146511",
+      "fonte": "senado",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 3972/2023",
+      "ementa": "Reconhece os bonecos gigantes do carnaval de Olinda como manifestação da cultura nacional.",
+      "data": "2026-12-04",
+      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176742",
+      "autores": [
+        {
+          "nome": "Câmara dos Deputados",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/e8e65111-350c-43bc-ae8a-e721b4e879bc",
+      "extra": {
+        "tipoDocumento": "Projeto de Lei Ordinária",
+        "situacaoAtual": "AGUARDANDO DESPACHO",
+        "codigoMateria": 176742
+      }
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "senado:9146565",
+      "fonte": "senado",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 6122/2026",
+      "ementa": "Altera a Lei nº 12.087, de 11 de novembro de 2009, para autorizar o Fundo Garantidor para Investimentos (FGI), administrado pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES), a aplicar parcela de seu patrimônio em ativos de infraestrutura, com vistas à diversificação de riscos e ao aumento da rentabilidade.",
+      "data": "2026-12-04",
+      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176735",
+      "autores": [
+        {
+          "nome": "Jader Barbalho",
+          "partido": "MDB",
+          "uf": "PA"
+        }
+      ],
+      "url_documento": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/549470dc-5a30-4b3e-9b80-dbd705ee751c",
+      "extra": {
+        "tipoDocumento": "Projeto de Lei Ordinária",
+        "situacaoAtual": "AGUARDANDO DESPACHO",
+        "codigoMateria": 176735
+      }
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "senado:9146584",
+      "fonte": "senado",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 5072/2026",
+      "ementa": "Institui o Passe Enem, benefício tarifário destinado a assegurar gratuidade no transporte público coletivo aos participantes do Exame Nacional do Ensino Médio (Enem) nos dias de aplicação das provas.",
+      "data": "2026-12-04",
+      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176745",
+      "autores": [
+        {
+          "nome": "Câmara dos Deputados",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/207ebda5-977d-49e6-b263-a79d3bf4209c",
+      "extra": {
+        "tipoDocumento": "Projeto de Lei Ordinária",
+        "situacaoAtual": "AGUARDANDO DESPACHO",
+        "codigoMateria": 176745
+      }
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "senado:9147085",
+      "fonte": "senado",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 2093/2022",
+      "ementa": "Altera a Lei nº 12.764, de 27 de dezembro de 2012, para dispor sobre a substituição dos sinais sonoros nos estabelecimentos de ensino públicos e privados, a fim de evitar incômodos sensoriais aos alunos com transtorno do espectro autista.",
+      "data": "2026-12-04",
+      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176747",
+      "autores": [
+        {
+          "nome": "Câmara dos Deputados",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/b652510f-d169-4048-93dc-caebbacd0d1c",
+      "extra": {
+        "tipoDocumento": "Projeto de Lei Ordinária",
+        "situacaoAtual": "AGUARDANDO DESPACHO",
+        "codigoMateria": 176747
+      }
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "senado:9147143",
+      "fonte": "senado",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 2262/2022",
+      "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha), para prever a oferta de canais de atendimento à mulher em situação de violência doméstica e familiar.",
+      "data": "2026-12-04",
+      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176748",
+      "autores": [
+        {
+          "nome": "Câmara dos Deputados",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/472410e3-55ef-4bd3-b113-7155ea4459ec",
+      "extra": {
+        "tipoDocumento": "Projeto de Lei Ordinária",
+        "situacaoAtual": "AGUARDANDO DESPACHO",
+        "codigoMateria": 176748
+      }
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "senado:9147180",
+      "fonte": "senado",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 4110/2024",
+      "ementa": "Altera a Lei nº 6.015, de 31 de dezembro de 1973 (Lei de Registros Públicos), para dispor sobre o documento de responsabilidade técnica apresentado no desmembramento, parcelamento ou remembramento de imóveis rurais, na retificação de registro ou averbação, na usucapião extrajudicial e nos autos judiciais que versem sobre imóveis.",
+      "data": "2026-12-04",
+      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176741",
+      "autores": [
+        {
+          "nome": "Câmara dos Deputados",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/51bce1ce-557f-4bde-9d1d-0c43772c7958",
+      "extra": {
+        "tipoDocumento": "Projeto de Lei Ordinária",
+        "situacaoAtual": "AGUARDANDO DESPACHO",
+        "codigoMateria": 176741
+      }
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "senado:9147188",
+      "fonte": "senado",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 4584/2024",
+      "ementa": "Reconhece como manifestação da cultura nacional a Romaria da Penha, no Município de João Pessoa, no Estado da Paraíba.",
+      "data": "2026-12-04",
+      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176744",
+      "autores": [
+        {
+          "nome": "Câmara dos Deputados",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/990654ee-d868-48a7-8dce-731907f1da18",
+      "extra": {
+        "tipoDocumento": "Projeto de Lei Ordinária",
+        "situacaoAtual": "AGUARDANDO DESPACHO",
+        "codigoMateria": 176744
+      }
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "senado:9147198",
+      "fonte": "senado",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 6123/2026",
+      "ementa": "Altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), e a Lei nº 12.213, de 20 de janeiro de 2010, para permitir o pagamento em quotas das doações aos fundos nacional, distrital, estaduais e municipais dos direitos da criança e do adolescente, e aos fundos nacional, distrital, estaduais e municipais do idoso efetuadas diretamente na Declaração de Ajuste Anual do Imposto sobre a Renda da Pessoa Física e para disciplinar o prazo das doações a esses fundos efetuadas pelas pessoas jurídicas tributadas com base no lucro real.",
+      "data": "2026-12-04",
+      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176736",
+      "autores": [
+        {
+          "nome": "Jorge Seif",
+          "partido": "PL",
+          "uf": "SC"
+        }
+      ],
+      "url_documento": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/64e04807-a65e-4890-86cf-8568923ef136",
+      "extra": {
+        "tipoDocumento": "Projeto de Lei Ordinária",
+        "situacaoAtual": "AGUARDANDO DESPACHO",
+        "codigoMateria": 176736
+      }
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "senado:9147207",
+      "fonte": "senado",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 6129/2026",
+      "ementa": "Dispõe sobre a obrigatoriedade de conservação e de manutenção de elevadores, de plataformas, de escadas rolantes e de esteiras rolantes para transporte de passageiros.",
+      "data": "2026-12-04",
+      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176746",
+      "autores": [
+        {
+          "nome": "Câmara dos Deputados",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/65f05880-529c-476e-9a0e-50245e382732",
+      "extra": {
+        "tipoDocumento": "Projeto de Lei Ordinária",
+        "situacaoAtual": "AGUARDANDO DESPACHO",
+        "codigoMateria": 176746
+      }
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "senado:9147216",
+      "fonte": "senado",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 4481/2024",
+      "ementa": "Institui o Dia Nacional do Peixe-Boi-da-Amazônia.",
+      "data": "2026-12-04",
+      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176750",
+      "autores": [
+        {
+          "nome": "Câmara dos Deputados",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/4d3a5cfb-b94e-4bc7-9886-13baa1f92e38",
+      "extra": {
+        "tipoDocumento": "Projeto de Lei Ordinária",
+        "situacaoAtual": "AGUARDANDO DESPACHO",
+        "codigoMateria": 176750
+      }
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "senado:9147225",
+      "fonte": "senado",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 5810/2023",
+      "ementa": "Reconhece como manifestação da cultura nacional a Festança de Vila Bela da Santíssima Trindade, no Estado de Mato Grosso.",
+      "data": "2026-12-04",
+      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176751",
+      "autores": [
+        {
+          "nome": "Câmara dos Deputados",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ba84d3b4-0039-47cb-8f31-4c55670a62ad",
+      "extra": {
+        "tipoDocumento": "Projeto de Lei Ordinária",
+        "situacaoAtual": "AGUARDANDO DESPACHO",
+        "codigoMateria": 176751
+      }
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "senado:9147233",
+      "fonte": "senado",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 5533/2019",
+      "ementa": "Institui o Dia Nacional da Mulher em Evidência.",
+      "data": "2026-12-04",
+      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176756",
+      "autores": [
+        {
+          "nome": "Câmara dos Deputados",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/cd4dd8bf-0f6c-4c15-bbc9-d189e288c027",
+      "extra": {
+        "tipoDocumento": "Projeto de Lei Ordinária",
+        "situacaoAtual": "AGUARDANDO DESPACHO",
+        "codigoMateria": 176756
+      }
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "senado:9147251",
+      "fonte": "senado",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 4719/2024",
+      "ementa": "Altera o art. 24 da Lei nº 11.771, de 17 de setembro de 2008 (Lei Geral do Turismo), a fim de afastar a exigência cumulativa dos requisitos para o cadastramento de meios de hospedagem.",
+      "data": "2026-12-04",
+      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176758",
+      "autores": [
+        {
+          "nome": "Câmara dos Deputados",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/6a45186f-d96b-4675-a42e-421fab7551ba",
+      "extra": {
+        "tipoDocumento": "Projeto de Lei Ordinária",
+        "situacaoAtual": "AGUARDANDO DESPACHO",
+        "codigoMateria": 176758
+      }
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "senado:9147259",
+      "fonte": "senado",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 4155/2024",
+      "ementa": "Institui o Dia Nacional do Amendoim.",
+      "data": "2026-12-04",
+      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176757",
+      "autores": [
+        {
+          "nome": "Câmara dos Deputados",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/c4de67ba-80ce-4f23-9cee-282eee67743f",
+      "extra": {
+        "tipoDocumento": "Projeto de Lei Ordinária",
+        "situacaoAtual": "AGUARDANDO DESPACHO",
+        "codigoMateria": 176757
+      }
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "senado:9147282",
+      "fonte": "senado",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 5621/2023",
+      "ementa": "Acrescenta o § 3º ao art. 8º da Lei nº 14.620, de 13 de julho de 2023, para estabelecer prioridade, no acesso ao Programa Minha Casa, Minha Vida, às famílias que tenham criança ou adolescente com câncer.",
+      "data": "2026-12-04",
+      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176752",
+      "autores": [
+        {
+          "nome": "Câmara dos Deputados",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/f1a922f0-6a67-4d1e-8224-2fe6a1412a9c",
+      "extra": {
+        "tipoDocumento": "Projeto de Lei Ordinária",
+        "situacaoAtual": "AGUARDANDO DESPACHO",
+        "codigoMateria": 176752
+      }
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "senado:9147292",
+      "fonte": "senado",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 2701/2022",
+      "ementa": "Acresce dispositivo à Lei nº 6.259, de 30 de outubro de 1975, para disciplinar a nomenclatura de doenças transmissíveis.",
+      "data": "2026-12-04",
+      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176754",
+      "autores": [
+        {
+          "nome": "Câmara dos Deputados",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/f3347d72-9575-4f67-8845-fb2a8f2b0a82",
+      "extra": {
+        "tipoDocumento": "Projeto de Lei Ordinária",
+        "situacaoAtual": "AGUARDANDO DESPACHO",
+        "codigoMateria": 176754
+      }
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "senado:9147300",
+      "fonte": "senado",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 1880/2019",
+      "ementa": "Altera as Leis nºs 8.112, de 11 de dezembro de 1990, e 9.807, de 13 de julho de 1999, para instituir medidas de proteção a servidores públicos e a militares que denunciarem casos de violência, agressão e maus-tratos contra crianças e adolescentes.",
+      "data": "2026-12-04",
+      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176753",
+      "autores": [
+        {
+          "nome": "Câmara dos Deputados",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/ee12b98d-9b9d-4537-9232-4d8085a8f9f2",
+      "extra": {
+        "tipoDocumento": "Projeto de Lei Ordinária",
+        "situacaoAtual": "AGUARDANDO DESPACHO",
+        "codigoMateria": 176753
+      }
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "senado:9147308",
+      "fonte": "senado",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 2632/2026",
+      "ementa": "Institui a Política Nacional Integrada de Autonomia Econômica, Empreendedorismo e Inserção Produtiva de Mulheres (Mulheres em Movimento); e altera as Leis nºs 8.742, de 7 de dezembro de 1993, 13.999, de 18 de maio de 2020, 14.133, de 1º de abril de 2021 (Lei de Licitações e Contratos Administrativos), 14.995, de 10 de outubro de 2024, e 8.029, de 12 de abril de 1990.",
+      "data": "2026-12-04",
+      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176749",
+      "autores": [
+        {
+          "nome": "Câmara dos Deputados",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/af83ba2a-a823-4198-85e7-336d3f65970a",
+      "extra": {
+        "tipoDocumento": "Projeto de Lei Ordinária",
+        "situacaoAtual": "AGUARDANDO DESPACHO",
+        "codigoMateria": 176749
+      }
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "senado:9147316",
+      "fonte": "senado",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 6127/2026",
+      "ementa": "Altera a Lei nº 10.292, de 27 de setembro de 2001, para denominar Dom Nivaldo Monte o trecho da rodovia BR-101 compreendido entre o Km 0 e o Km 177 no Estado do Rio Grande do Norte.",
+      "data": "2026-12-04",
+      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176743",
+      "autores": [
+        {
+          "nome": "Câmara dos Deputados",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/d3ddd2bf-9a4a-483a-8f35-e640fe625536",
+      "extra": {
+        "tipoDocumento": "Projeto de Lei Ordinária",
+        "situacaoAtual": "AGUARDANDO DESPACHO",
+        "codigoMateria": 176743
+      }
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "senado:9147439",
+      "fonte": "senado",
+      "nivel": "federal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "PL 6124/2026",
+      "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para dispor sobre a circulação em vias públicas de tratores e demais aparelhos automotores destinados a puxar ou a arrastar maquinaria agrícola ou a executar trabalhos agrícolas e para disciplinar a emissão da Carteira Nacional de Habilitação; e altera o Regulamento a que se refere o Decreto nº 21.981, de 19 de outubro de 1932, para delimitar as atividades privativas dos leiloeiros.",
+      "data": "2026-12-04",
+      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176739",
+      "autores": [
+        {
+          "nome": "Câmara dos Deputados",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/b0163396-211b-4e12-aa4a-f8e4c0076e76",
+      "extra": {
+        "tipoDocumento": "Projeto de Lei Ordinária",
+        "situacaoAtual": "AGUARDANDO DESPACHO",
+        "codigoMateria": 176739
+      }
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
       "id": "aleam:materia:185294",
       "fonte": "aleam",
       "nivel": "estadual",
@@ -5956,49 +7289,330 @@
   },
   {
     "item": {
-      "id": "cmm:materia:53206",
-      "fonte": "cmm",
-      "nivel": "municipal",
+      "id": "aleam:materia:185359",
+      "fonte": "aleam",
+      "nivel": "estadual",
       "categoria": "proposicao",
-      "sigla_tipo": "PL",
-      "titulo": "Projeto de Lei nº 895 de 2026",
-      "ementa": "ALTERA a Lei nº 3.245, de 26 de dezembro de 2023, que institui a Campanha Permanente de Inclusão Digital Destinada à Pessoa Idosa, para incluir ações \r\nde segurança digital e prevenção de golpes e fraudes eletrônicas no Município de Manaus.",
-      "data": "2026-11-27",
-      "url": "https://sapl.cmm.am.gov.br/materia/53206",
-      "autores": [
-        {
-          "nome": "SAIMON BESSA",
-          "partido": "UNIÃO",
-          "uf": "AM"
-        }
-      ],
-      "url_documento": "http://sapl.cmm.am.gov.br/media/sapl/public/materialegislativa/2026/53206/pl_895_2026_saimon_bessa_altera_a_lei_3.245_campanha_de_inclusao_digital_pessoa_idosa.pdf",
+      "sigla_tipo": "MSGOV",
+      "titulo": "MENSAGEM DO GOVERNADOR nº 97 de 2026",
+      "ementa": "Encaminha PROPOSTA DE DELEGAÇÃO, ao futuro Governador do Estado, nos termos do artigo 37 da Constituição do Estado, com atribuições para elaborar leis delegadas, destinadas a proceder à alteração da estrutura da Administração Direta e Indireta do Poder Executivo, pelo prazo de 180 (cento e oitenta dias), a contar de 06 de janeiro de 2027.",
+      "data": "2026-12-03",
+      "url": "https://sapl.al.am.leg.br/materia/185359",
+      "autores": [],
+      "url_documento": "http://sapl.al.am.leg.br/media/sapl/public/materialegislativa/2026/185359/mg_97_26.pdf",
       "extra": {}
     },
-    "primeira_vez": "2026-11-27"
+    "primeira_vez": "2026-12-04"
   },
   {
     "item": {
-      "id": "cmm:materia:53207",
-      "fonte": "cmm",
-      "nivel": "municipal",
+      "id": "aleam:materia:185360",
+      "fonte": "aleam",
+      "nivel": "estadual",
       "categoria": "proposicao",
-      "sigla_tipo": "PL",
-      "titulo": "Projeto de Lei nº 896 de 2026",
-      "ementa": "ALTERA dispositivo da Lei n. 1.955, de 29 de dezembro de 2014, e dá outras providências. Mensagem n. 111/2026.",
-      "data": "2026-11-30",
-      "url": "https://sapl.cmm.am.gov.br/materia/53207",
+      "sigla_tipo": "MSGOV",
+      "titulo": "MENSAGEM DO GOVERNADOR nº 98 de 2026",
+      "ementa": "Encaminha anteprojeto de lei que \"ALTERA, na forma que especifica, o inciso III do art. 5.º da Lei n.º 8.467, de 13 de julho de 2026 e dá outras providências.\"",
+      "data": "2026-12-03",
+      "url": "https://sapl.al.am.leg.br/materia/185360",
+      "autores": [],
+      "url_documento": "http://sapl.al.am.leg.br/media/sapl/public/materialegislativa/2026/185360/mg_98_26.pdf",
+      "extra": {}
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "aleam:materia:185405",
+      "fonte": "aleam",
+      "nivel": "estadual",
+      "categoria": "proposicao",
+      "sigla_tipo": "MSGOV",
+      "titulo": "MENSAGEM DO GOVERNADOR nº 99 de 2026",
+      "ementa": "Encaminha anteprojeto de lei complementar que \"ALTERA, na forma que especifica, o Código Tributário do Estado do Amazonas, instituído pela Lei Complementar n.º 19, de 29 de dezembro de 1997, e dá outras providências.\"",
+      "data": "2026-12-04",
+      "url": "https://sapl.al.am.leg.br/materia/185405",
+      "autores": [],
+      "url_documento": "http://sapl.al.am.leg.br/media/sapl/public/materialegislativa/2026/185405/mg_99_26.pdf",
+      "extra": {}
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "aleam:materia:185406",
+      "fonte": "aleam",
+      "nivel": "estadual",
+      "categoria": "proposicao",
+      "sigla_tipo": "PLC",
+      "titulo": "Projeto de Lei Complementar nº 13 de 2026",
+      "ementa": "ALTERA, na forma que especifica, o Código Tributário do Estado do Amazonas, instituído pela Lei Complementar n.º 19, de 29 de dezembro de 1997, e dá outras providências.",
+      "data": "2026-12-04",
+      "url": "https://sapl.al.am.leg.br/materia/185406",
       "autores": [
         {
-          "nome": "Executivo Municipal",
+          "nome": "Poder Executivo",
           "partido": null,
           "uf": null
         }
       ],
-      "url_documento": "http://sapl.cmm.am.gov.br/media/sapl/public/materialegislativa/2026/53207/pl_896_2026_exe__mun_mens._111_2026_altera_a_lei_1.955.pdf",
+      "url_documento": "http://sapl.al.am.leg.br/media/sapl/public/materialegislativa/2026/185406/mg_99_26.pdf",
       "extra": {}
     },
-    "primeira_vez": "2026-11-30"
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "aleam:materia:185361",
+      "fonte": "aleam",
+      "nivel": "estadual",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "Projeto de Lei Ordinária nº 675 de 2026",
+      "ementa": "ALTERA, na forma que especifica, o inciso III do art. 5.º da Lei n.º 8.467, de 13 de julho de 2026 e dá outras providências.",
+      "data": "2026-12-03",
+      "url": "https://sapl.al.am.leg.br/materia/185361",
+      "autores": [
+        {
+          "nome": "Poder Executivo",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "http://sapl.al.am.leg.br/media/sapl/public/materialegislativa/2026/185361/mg_98_26.pdf",
+      "extra": {}
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "aleam:materia:185408",
+      "fonte": "aleam",
+      "nivel": "estadual",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "Projeto de Lei Ordinária nº 676 de 2026",
+      "ementa": "Altera a Lei Estadual n.º 2.751, de 24 de setembro de 2002, a Lei Estadual n.º 6.636, de 13 de dezembro de 2023, a Lei Estadual n.º 7.268, de 23 de dezembro de 2024, a Lei Estadual n.º 7.500, de 16 de maio de 2025 e a Lei Estadual n.º 8.212, de 28 de abril de 2026.",
+      "data": "2026-12-04",
+      "url": "https://sapl.al.am.leg.br/materia/185408",
+      "autores": [
+        {
+          "nome": "Tribunal de Justiça ",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "http://sapl.al.am.leg.br/media/sapl/public/materialegislativa/2026/185408/pl_49284...pdf",
+      "extra": {}
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "aleam:materia:185410",
+      "fonte": "aleam",
+      "nivel": "estadual",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "Projeto de Lei Ordinária nº 677 de 2026",
+      "ementa": "ALTERA a Lei nº 6.926, de 6 de junho de 2024, que institui protocolo de proteção ao consumidor nos casos de pagamento de produto ou serviço\nem duplicidade, para dispor sobre o meio de restituição do valor pago em duplicidade.",
+      "data": "2026-12-04",
+      "url": "https://sapl.al.am.leg.br/materia/185410",
+      "autores": [
+        {
+          "nome": "Rozenha",
+          "partido": "PSD",
+          "uf": "AM"
+        }
+      ],
+      "url_documento": "http://sapl.al.am.leg.br/media/sapl/public/materialegislativa/2026/185410/049370.pdf",
+      "extra": {}
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "aleam:materia:185411",
+      "fonte": "aleam",
+      "nivel": "estadual",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "Projeto de Lei Ordinária nº 678 de 2026",
+      "ementa": "ALTERA a Lei nº 6.851, de 2 de maio de 2024, que dispõe sobre a vedação de cadastro de consumidores que proponham ação judicial em\nface de fornecedores de produtos e serviços, para estender a vedação aos consumidores que apresentarem reclamação perante órgãos de\ndefesa do consumidor.",
+      "data": "2026-12-04",
+      "url": "https://sapl.al.am.leg.br/materia/185411",
+      "autores": [
+        {
+          "nome": "Rozenha",
+          "partido": "PSD",
+          "uf": "AM"
+        }
+      ],
+      "url_documento": "http://sapl.al.am.leg.br/media/sapl/public/materialegislativa/2026/185411/049337.pdf",
+      "extra": {}
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "aleam:materia:185412",
+      "fonte": "aleam",
+      "nivel": "estadual",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "Projeto de Lei Ordinária nº 679 de 2026",
+      "ementa": "ALTERA a Lei nº 7.595, de 18 de junho de 2025, que dispõe sobre a segurança de veículo em estacionamento e quando da sua entrega para\nmanobrista, para assegurar ao consumidor a informação prévia de preços e do intervalo de tolerância na entrada do estacionamento.",
+      "data": "2026-12-04",
+      "url": "https://sapl.al.am.leg.br/materia/185412",
+      "autores": [
+        {
+          "nome": "Rozenha",
+          "partido": "PSD",
+          "uf": "AM"
+        }
+      ],
+      "url_documento": "http://sapl.al.am.leg.br/media/sapl/public/materialegislativa/2026/185412/049334.pdf",
+      "extra": {}
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "aleam:materia:185413",
+      "fonte": "aleam",
+      "nivel": "estadual",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "Projeto de Lei Ordinária nº 680 de 2026",
+      "ementa": "ALTERA a Lei nº 7.355, de 14 de janeiro de 2025, que dispõe sobre a obrigatoriedade de os estabelecimentos comerciais afixarem placas informativas acerca da data de validade dos produtos em promoção que estiverem próximos do vencimento, para estender a obrigação às vendas por comércio eletrônico.",
+      "data": "2026-12-04",
+      "url": "https://sapl.al.am.leg.br/materia/185413",
+      "autores": [
+        {
+          "nome": "Rozenha",
+          "partido": "PSD",
+          "uf": "AM"
+        }
+      ],
+      "url_documento": "http://sapl.al.am.leg.br/media/sapl/public/materialegislativa/2026/185413/049334.pdf",
+      "extra": {}
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "aleam:materia:185414",
+      "fonte": "aleam",
+      "nivel": "estadual",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "Projeto de Lei Ordinária nº 681 de 2026",
+      "ementa": "ALTERA a Lei nº 7.947, de 2 de novembro de 2025, que dispõe sobre a vedação ao fornecedor de repasse de custos relacionados à emissão de\nboletos bancários, carnês de pagamento e outros documentos de cobrança, para incluir a emissão de segunda via e o envio dos documentos de cobrança.",
+      "data": "2026-12-04",
+      "url": "https://sapl.al.am.leg.br/materia/185414",
+      "autores": [
+        {
+          "nome": "Rozenha",
+          "partido": "PSD",
+          "uf": "AM"
+        }
+      ],
+      "url_documento": "http://sapl.al.am.leg.br/media/sapl/public/materialegislativa/2026/185414/049330.pdf",
+      "extra": {}
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "aleam:materia:185415",
+      "fonte": "aleam",
+      "nivel": "estadual",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "Projeto de Lei Ordinária nº 682 de 2026",
+      "ementa": "ALTERA a Lei nº 7.005, de 18 de julho de 2024, que assegura aos idosos a prioridade de atendimento no serviço de delivery de medicamentos no âmbito do Estado do Amazonas, para estender a prioridade às pessoas com deficiência e às gestantes.",
+      "data": "2026-12-04",
+      "url": "https://sapl.al.am.leg.br/materia/185415",
+      "autores": [
+        {
+          "nome": "Rozenha",
+          "partido": "PSD",
+          "uf": "AM"
+        }
+      ],
+      "url_documento": "http://sapl.al.am.leg.br/media/sapl/public/materialegislativa/2026/185415/049328.pdf",
+      "extra": {}
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "aleam:materia:185416",
+      "fonte": "aleam",
+      "nivel": "estadual",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "Projeto de Lei Ordinária nº 683 de 2026",
+      "ementa": "Estabelece diretrizes para o incentivo à adoção gradual e voluntária de boas práticas ambientais, sociais e de governança – ASG pelos microempreendedores individuais, microempresas, empresas de pequeno porte e cooperativas no âmbito do Estado do Amazonas.",
+      "data": "2026-12-04",
+      "url": "https://sapl.al.am.leg.br/materia/185416",
+      "autores": [
+        {
+          "nome": "Adjuto Afonso",
+          "partido": "UNIÃO",
+          "uf": "AM"
+        }
+      ],
+      "url_documento": "http://sapl.al.am.leg.br/media/sapl/public/materialegislativa/2026/185416/049407.pdf",
+      "extra": {}
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "aleam:materia:185417",
+      "fonte": "aleam",
+      "nivel": "estadual",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "Projeto de Lei Ordinária nº 684 de 2026",
+      "ementa": "Dispõe sobre a normatização de escala de serviços dos Policiais Civis, Militares e Bombeiros Militares, responsáveis por pessoas com deficiência que requeiram atenção permanente e dá outras providências.",
+      "data": "2026-12-04",
+      "url": "https://sapl.al.am.leg.br/materia/185417",
+      "autores": [
+        {
+          "nome": "Wanderley Monteiro",
+          "partido": "UNIÃO",
+          "uf": "AM"
+        }
+      ],
+      "url_documento": "http://sapl.al.am.leg.br/media/sapl/public/materialegislativa/2026/185417/049441.pdf",
+      "extra": {}
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "aleam:materia:185407",
+      "fonte": "aleam",
+      "nivel": "estadual",
+      "categoria": "proposicao",
+      "sigla_tipo": "PEC",
+      "titulo": "Proposta de Emenda à Constituição do Estado nº 8 de 2026",
+      "ementa": "Revoga os incisos II e V do § 1º do art. 75 da Constituição do Estado do Amazonas, e dá outras providências.",
+      "data": "2026-12-04",
+      "url": "https://sapl.al.am.leg.br/materia/185407",
+      "autores": [
+        {
+          "nome": "Coletiva",
+          "partido": null,
+          "uf": null
+        }
+      ],
+      "url_documento": "http://sapl.al.am.leg.br/media/sapl/public/materialegislativa/2026/185407/pec_08.26.pdf",
+      "extra": {}
+    },
+    "primeira_vez": "2026-12-04"
   },
   {
     "item": {
@@ -6677,5 +8291,212 @@
       "extra": {}
     },
     "primeira_vez": "2026-12-03"
+  },
+  {
+    "item": {
+      "id": "cmm:materia:53241",
+      "fonte": "cmm",
+      "nivel": "municipal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "Projeto de Lei nº 927 de 2026",
+      "ementa": "INSTITUI o Selo “Empresa Ativa”, destinado a reconhecer empresas e instituições que incentivem a prática de atividade física e hábitos de vida saudáveis entre seus trabalhadores, no âmbito do Município de Manaus, e dá outras providências.",
+      "data": "2026-12-04",
+      "url": "https://sapl.cmm.am.gov.br/materia/53241",
+      "autores": [
+        {
+          "nome": "IVO NETO",
+          "partido": "DEMOCRATA",
+          "uf": "AM"
+        }
+      ],
+      "url_documento": "http://sapl.cmm.am.gov.br/media/sapl/public/materialegislativa/2026/53241/pl_927_2026_ivo_neto_selo_empresa_ativa.pdf",
+      "extra": {}
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "cmm:materia:53242",
+      "fonte": "cmm",
+      "nivel": "municipal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "Projeto de Lei nº 928 de 2026",
+      "ementa": "INSTITUI o Programa Municipal de Atenção Alimentar e Nutricional ao Estudante com Transtorno do Espectro Autista (TEA) e Seletividade Alimentar na rede municipal de ensino de Manaus, e dá outras providências.",
+      "data": "2026-12-04",
+      "url": "https://sapl.cmm.am.gov.br/materia/53242",
+      "autores": [
+        {
+          "nome": "IVO NETO",
+          "partido": "DEMOCRATA",
+          "uf": "AM"
+        }
+      ],
+      "url_documento": "http://sapl.cmm.am.gov.br/media/sapl/public/materialegislativa/2026/53242/pl_928_2026_ivo_neto_atencao_alimentar_e_nutricional_estudante_com_tea.pdf",
+      "extra": {}
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "cmm:materia:53243",
+      "fonte": "cmm",
+      "nivel": "municipal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "Projeto de Lei nº 929 de 2026",
+      "ementa": "INSTITUI o Selo “Empresa Amiga da Saúde Mental”, destinado a reconhecer empresas e instituições que adotem práticas de promoção da saúde mental e de prevenção ao adoecimento psíquico de seus trabalhadores, no âmbito do Município de Manaus, e dá outras providências.",
+      "data": "2026-12-04",
+      "url": "https://sapl.cmm.am.gov.br/materia/53243",
+      "autores": [
+        {
+          "nome": "IVO NETO",
+          "partido": "DEMOCRATA",
+          "uf": "AM"
+        }
+      ],
+      "url_documento": "http://sapl.cmm.am.gov.br/media/sapl/public/materialegislativa/2026/53243/pl_929_2026_ivo_neto_selo_empresa_amiga_da_saude_mental.pdf",
+      "extra": {}
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "cmm:materia:53244",
+      "fonte": "cmm",
+      "nivel": "municipal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "Projeto de Lei nº 930 de 2026",
+      "ementa": "INSTITUI a Campanha Municipal de Conscientização sobre os Riscos do Uso Indevido de Medicamentos para Emagrecimento, em especial os agonistas do receptor GLP-1, conhecidos como “canetas emagrecedoras”, no âmbito do Município de Manaus, e dá outras providências.",
+      "data": "2026-12-04",
+      "url": "https://sapl.cmm.am.gov.br/materia/53244",
+      "autores": [
+        {
+          "nome": "IVO NETO",
+          "partido": "DEMOCRATA",
+          "uf": "AM"
+        }
+      ],
+      "url_documento": "http://sapl.cmm.am.gov.br/media/sapl/public/materialegislativa/2026/53244/pl_930_2026_ivo_neto_riscos_do_uso_indevido_de_medicamentos_para_emagrecimento.pdf",
+      "extra": {}
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "cmm:materia:53245",
+      "fonte": "cmm",
+      "nivel": "municipal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "Projeto de Lei nº 931 de 2026",
+      "ementa": "INSTITUI o Programa Municipal de Prevenção e Enfrentamento à Violência Digital Praticada com Uso de Inteligência Artificial no Ambiente Escolar, no âmbito da Rede Pública Municipal de Ensino de Manaus, e dá outras providências.",
+      "data": "2026-12-04",
+      "url": "https://sapl.cmm.am.gov.br/materia/53245",
+      "autores": [
+        {
+          "nome": "IVO NETO",
+          "partido": "DEMOCRATA",
+          "uf": "AM"
+        }
+      ],
+      "url_documento": "http://sapl.cmm.am.gov.br/media/sapl/public/materialegislativa/2026/53245/pl_931_2026_ivo_neto_enfrentamento_a_violencia_digital_inteligencia_artificial_escola.pdf",
+      "extra": {}
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "cmm:materia:53246",
+      "fonte": "cmm",
+      "nivel": "municipal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "Projeto de Lei nº 932 de 2026",
+      "ementa": "INSTITUI  o Selo “Corrida Solidária”, destinado a reconhecer eventos de corrida e caminhada de rua que adotem a inscrição solidária mediante doação de alimentos, no âmbito do Município de Manaus, e dá outras providências.",
+      "data": "2026-12-04",
+      "url": "https://sapl.cmm.am.gov.br/materia/53246",
+      "autores": [
+        {
+          "nome": "IVO NETO",
+          "partido": "DEMOCRATA",
+          "uf": "AM"
+        }
+      ],
+      "url_documento": "http://sapl.cmm.am.gov.br/media/sapl/public/materialegislativa/2026/53246/pl_932_2026_ivo_neto_selo_corrida_solidaria.pdf",
+      "extra": {}
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "cmm:materia:53247",
+      "fonte": "cmm",
+      "nivel": "municipal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "Projeto de Lei nº 933 de 2026",
+      "ementa": "INSTITUI o Programa Municipal “Atletismo que Transforma”, voltado ao incentivo à prática do atletismo, à inclusão social e ao desenvolvimento integral de crianças e adolescentes no Município de Manaus, e dá outras providências.",
+      "data": "2026-12-04",
+      "url": "https://sapl.cmm.am.gov.br/materia/53247",
+      "autores": [
+        {
+          "nome": "DIEGO AFONSO",
+          "partido": "UNIÃO",
+          "uf": "AM"
+        }
+      ],
+      "url_documento": "http://sapl.cmm.am.gov.br/media/sapl/public/materialegislativa/2026/53247/pl_933_2026_ivo_neto_programa_atletismo_que_transforma.pdf",
+      "extra": {}
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "cmm:materia:53248",
+      "fonte": "cmm",
+      "nivel": "municipal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "Projeto de Lei nº 934 de 2026",
+      "ementa": "Cria a  Frente Parlamentar de Monitoramento Climático, Sustentabilidade e Prevenção de Desastres Socioambientais , no âmbito da Câmara Municipal de \r\nManaus, e dá outras providências.",
+      "data": "2026-12-04",
+      "url": "https://sapl.cmm.am.gov.br/materia/53248",
+      "autores": [
+        {
+          "nome": "DIEGO AFONSO",
+          "partido": "UNIÃO",
+          "uf": "AM"
+        }
+      ],
+      "url_documento": "http://sapl.cmm.am.gov.br/media/sapl/public/materialegislativa/2026/53248/pl_934_2026_diego_afonso_monitoramento_climatico_desastres_socioambientais.pdf",
+      "extra": {}
+    },
+    "primeira_vez": "2026-12-04"
+  },
+  {
+    "item": {
+      "id": "cmm:materia:53249",
+      "fonte": "cmm",
+      "nivel": "municipal",
+      "categoria": "proposicao",
+      "sigla_tipo": "PL",
+      "titulo": "Projeto de Lei nº 935 de 2026",
+      "ementa": "INSTITUI o Selo “Empresa Amiga da Neurodiversidade”, destinado a reconhecer empresas e instituições que adotem práticas de inclusão de pessoas \r\nneurodivergentes no ambiente de trabalho, no âmbito do Município de Manaus, e dá outras providências.",
+      "data": "2026-12-04",
+      "url": "https://sapl.cmm.am.gov.br/materia/53249",
+      "autores": [
+        {
+          "nome": "IVO NETO",
+          "partido": "DEMOCRATA",
+          "uf": "AM"
+        }
+      ],
+      "url_documento": "http://sapl.cmm.am.gov.br/media/sapl/public/materialegislativa/2026/53249/pl_935_2026_ivo_neto_selo_empresa_amiga_da_neurodiversidade.pdf",
+      "extra": {}
+    },
+    "primeira_vez": "2026-12-04"
   }
 ]

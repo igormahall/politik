@@ -1,0 +1,81 @@
+{
+  "data": "2026-12-04",
+  "temas": [
+    {
+      "slug": "caso-master",
+      "novo_hoje": "O Fundo Garantidor de Créditos (FGC) afastou o diretor-presidente, Daniel Lima, após a divulgação de mensagens que teriam sido trocadas entre ele e Daniel Vorcaro, fundador do Banco Master.",
+      "aviso_fonte_unica": null,
+      "nome_curto": "Caso Master",
+      "linha_capa": "FGC afasta presidente após mensagens com Vorcaro"
+    },
+    {
+      "slug": "lei-da-dosimetria",
+      "novo_hoje": "Moraes votou para validar a lei no plenário virtual do STF, e já são cinco votos nesse sentido.",
+      "aviso_fonte_unica": null,
+      "nome_curto": "Lei da Dosimetria",
+      "linha_capa": "Moraes vota para validar redução de penas; já são cinco votos"
+    },
+    {
+      "slug": "pec-da-seguranca-publica",
+      "novo_hoje": "A medida provisória que recria o Ministério da Segurança Pública foi publicada no Diário Oficial nesta sexta-feira (4). O novo ministério, que terá Geraldo Alckmin à frente, vai comandar a Polícia Federal e a PRF.",
+      "aviso_fonte_unica": null,
+      "nome_curto": "PEC da Segurança Pública",
+      "linha_capa": "Medida que recria o ministério é publicada no Diário Oficial"
+    },
+    {
+      "slug": "pacote-de-ajuste-fiscal-2027",
+      "novo_hoje": "O governo deve enviar ao Congresso, na próxima semana, a segunda etapa do ajuste fiscal. O envio atrasou por ajustes de última hora em uma PEC e em um projeto de lei.",
+      "aviso_fonte_unica": "O atraso e os ajustes de última hora vêm só do g1.",
+      "nome_curto": "Pacote de ajuste fiscal",
+      "linha_capa": "Governo deve enviar ao Congresso a segunda etapa na semana que vem"
+    },
+    {
+      "slug": "escala-5x2",
+      "novo_hoje": "Uma portaria do Ministério do Trabalho, publicada no Diário Oficial na quinta-feira (3), define regras de jornada para categorias de regime especial, como teleatendimento e mineração. Motoristas de viagens longas poderão acumular folgas e usá-las até no mês seguinte.",
+      "aviso_fonte_unica": "A regra para motoristas de viagens longas vem só do g1.",
+      "nome_curto": "Escala 5x2",
+      "linha_capa": "Governo define regras de jornada para categorias de regime especial"
+    },
+    {
+      "slug": "violencia-e-assedio-eleitoral-2026",
+      "novo_hoje": "O TRE do Ceará manteve a condenação de Ciro Gomes por violência política de gênero, e ele fica inelegível. A inelegibilidade dura 8 anos.",
+      "aviso_fonte_unica": "O prazo de 8 anos vem só da CartaCapital.",
+      "nome_curto": "Violência política",
+      "linha_capa": "TRE do Ceará mantém Ciro Gomes inelegível"
+    },
+    {
+      "slug": "proibicao-das-bets",
+      "novo_hoje": "Pesquisa da Febrafar com 1.489 apostadores diz que 97% pararam de jogar ou reduziram as apostas depois da proibição.",
+      "aviso_fonte_unica": null,
+      "nome_curto": "Proibição das bets",
+      "linha_capa": "Pesquisa diz que 97% dos apostadores reduziram ou pararam"
+    }
+  ],
+  "fichas": [
+    "camara:2661934",
+    "aleam:norma:15281",
+    "aleam:norma:15280",
+    "aleam:norma:15279",
+    "cmm:materia:53206",
+    "cmm:materia:53207",
+    "camara:2661877",
+    "camara:2661849",
+    "camara:2661850",
+    "camara:2661851",
+    "camara:2661857",
+    "camara:2661859",
+    "camara:2661918",
+    "camara:2661919",
+    "camara:2661920",
+    "camara:2661933",
+    "camara:2661935",
+    "camara:2661936",
+    "camara:2661937",
+    "camara:2661938"
+  ],
+  "mundo": [
+    "mundo:2026-12-04:1",
+    "mundo:2026-12-04:2",
+    "mundo:2026-12-04:3"
+  ]
+}
