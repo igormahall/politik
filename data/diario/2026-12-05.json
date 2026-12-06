@@ -1,0 +1,46 @@
+{
+  "data": "2026-12-05",
+  "temas": [
+    {
+      "slug": "lei-da-dosimetria",
+      "novo_hoje": "Segundo apenas o Amazonas1, Nunes Marques acompanhou o voto do relator no julgamento virtual sobre a lei.",
+      "aviso_fonte_unica": null,
+      "nome_curto": "Lei da Dosimetria",
+      "linha_capa": "Placar no STF chega a cinco votos pela validade do texto"
+    },
+    {
+      "slug": "prisao-domiciliar-bolsonaro",
+      "novo_hoje": "Bolsonaro recebeu alta do Hospital DF Star neste sábado (5), depois de internação iniciada em 20 de novembro. O médico dele disse que a sequência é tratamento clínico e fisioterapia em casa.",
+      "aviso_fonte_unica": null,
+      "nome_curto": "Internação e prisão domiciliar",
+      "linha_capa": "Ex-presidente deixa o hospital para seguir tratamento em casa"
+    }
+  ],
+  "fichas": [
+    "camara:2661943",
+    "camara:2661958",
+    "camara:2661970",
+    "camara:2661971",
+    "camara:2661974",
+    "camara:2661975",
+    "camara:2661983",
+    "camara:2661951",
+    "aleam:norma:15276",
+    "camara:2661944",
+    "camara:2661945",
+    "camara:2661966",
+    "camara:2661967",
+    "camara:2661969",
+    "camara:2661976",
+    "camara:2661982",
+    "aleam:norma:15278",
+    "aleam:norma:15277",
+    "cmm:materia:53209",
+    "cmm:materia:53210"
+  ],
+  "mundo": [
+    "mundo:2026-12-05:1",
+    "mundo:2026-12-05:2",
+    "mundo:2026-12-05:3"
+  ]
+}
