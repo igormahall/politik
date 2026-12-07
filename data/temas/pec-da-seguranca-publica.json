@@ -3,10 +3,10 @@
   "nome": "PEC da Segurança Pública",
   "inicio": "2026-03-01",
   "ativo": true,
-  "ultima_novidade": "2026-12-04",
+  "ultima_novidade": "2026-12-06",
   "palavras_chave": ["PEC da Segurança Pública", "PEC 18/2025", "Sistema Único de Segurança Pública", "Rogério Carvalho"],
-  "resumo_ate_aqui": "O Senado aprovou em dois turnos, em 3 de novembro de 2026, a PEC da Segurança Pública, que já tinha sido aprovada pela Câmara. Em 30 de novembro, Lula convidou Geraldo Alckmin para comandar o Ministério da Segurança Pública, que começa a funcionar em 2027. O Congresso promulgou a PEC na quinta-feira (3 de dezembro), em sessão no plenário do Senado. Segundo apenas a Agência Brasil, Lula assinou no mesmo dia a medida provisória que cria o Ministério da Segurança Pública. Em 4 de dezembro, a medida provisória foi publicada no Diário Oficial, e o novo ministério passa a comandar a Polícia Federal e a PRF.",
-  "explica_do_zero": "Em março de 2026, a Câmara aprovou a PEC da Segurança Pública por 461 votos a 14, segundo o presidente da Casa, Hugo Motta. Segundo apenas a Agência Brasil, a CCJ do Senado aprovou o texto-base em setembro, com o mesmo conteúdo.\n\nEm 3 de novembro, o plenário do Senado aprovou a PEC em dois turnos, com 73 e 75 votos e sem votos contrários. Os senadores também separaram as emendas sobre redução da maioridade penal, que passaram a tramitar como outra proposta.\n\nSegundo apenas a Agência Brasil, Lula prometeu criar o Ministério da Segurança Pública depois da aprovação. Em 30 de novembro, convidou o vice-presidente Geraldo Alckmin para comandar a pasta.\n\nSegundo apenas o g1, a PEC permite que municípios criem polícia municipal, mas exige que ela seja mantida com dinheiro da própria prefeitura, sem contar repasses federais e estaduais.\n\nO Congresso promulgou o texto na quinta-feira (3 de dezembro), em sessão no plenário do Senado, como Emenda Constitucional 142. Segundo apenas a Agência Brasil, Lula assinou no mesmo dia a medida provisória que cria o Ministério da Segurança Pública, com Geraldo Alckmin à frente, e a Polícia Federal, a PRF e a Penal Federal passam para a nova pasta.\n\nEm 4 de dezembro, a medida provisória foi publicada no Diário Oficial da União. Segundo a Agência Senado, a nova pasta passa a comandar a Polícia Federal, a Polícia Rodoviária Federal e a Polícia Penal Federal, que deixam o Ministério da Justiça, e vai coordenar o Sistema Único de Segurança Pública.",
+  "resumo_ate_aqui": "O Senado aprovou a PEC da Segurança Pública em 3 de novembro de 2026, depois de a Câmara ter aprovado o texto em março. O Congresso a promulgou em 3 de dezembro, como Emenda Constitucional 142, e a medida provisória que cria o Ministério da Segurança Pública foi publicada em 4 de dezembro. Em 4 de dezembro, dois projetos apresentados na Câmara tratam das polícias municipais, tema da emenda.",
+  "explica_do_zero": "Em março de 2026, a Câmara aprovou a PEC da Segurança Pública por 461 votos a 14, segundo o presidente da Casa, Hugo Motta. Segundo apenas a Agência Brasil, a CCJ do Senado aprovou o texto-base em setembro, com o mesmo conteúdo.\n\nEm 3 de novembro, o plenário do Senado aprovou a PEC em dois turnos, com 73 e 75 votos e sem votos contrários. Os senadores também separaram as emendas sobre redução da maioridade penal, que passaram a tramitar como outra proposta.\n\nSegundo apenas a Agência Brasil, Lula prometeu criar o Ministério da Segurança Pública depois da aprovação. Em 30 de novembro, convidou o vice-presidente Geraldo Alckmin para comandar a pasta.\n\nSegundo apenas o g1, a PEC permite que municípios criem polícia municipal, mas exige que ela seja mantida com dinheiro da própria prefeitura, sem contar repasses federais e estaduais.\n\nO Congresso promulgou o texto na quinta-feira (3 de dezembro), em sessão no plenário do Senado, como Emenda Constitucional 142. Segundo apenas a Agência Brasil, Lula assinou no mesmo dia a medida provisória que cria o Ministério da Segurança Pública, com Geraldo Alckmin à frente, e a Polícia Federal, a PRF e a Penal Federal passam para a nova pasta.\n\nEm 4 de dezembro, a medida provisória foi publicada no Diário Oficial da União. Segundo a Agência Senado, a nova pasta passa a comandar a Polícia Federal, a Polícia Rodoviária Federal e a Polícia Penal Federal, que deixam o Ministério da Justiça, e vai coordenar o Sistema Único de Segurança Pública.\n\nEm 4 de dezembro, a Emenda Constitucional 142 foi publicada no Diário Oficial da União, com assinatura de 3 de dezembro. No mesmo dia, dois projetos de lei apresentados na Câmara tratam das polícias municipais: o PL 6118/2026 fixa normas gerais de controle, ouvidoria e transparência, e o PL 6100/2026 define critérios financeiros que as cidades teriam de cumprir para manter uma polícia municipal.",
   "linha_do_tempo": [
     {
       "data": "2026-03-01",
@@ -115,6 +115,24 @@
       "data": "2026-12-04",
       "fato": "A medida provisória que recria o Ministério da Segurança Pública foi publicada no Diário Oficial da União nesta sexta-feira (4).",
       "fontes": [{"nome": "Agência Senado", "url": "https://www12.senado.leg.br/noticias/materias/2026/12/04/pais-volta-a-ter-ministerio-da-seguranca-publica"}],
+      "fonte_unica": false
+    },
+    {
+      "data": "2026-12-04",
+      "fato": "A Emenda Constitucional 142 foi publicada no Diário Oficial da União, com assinatura de 3 de dezembro.",
+      "fontes": [{"nome": "Diário Oficial da União", "url": "https://normas.leg.br/?urn=urn:lex:br:federal:emenda.constitucional:2026-12-03;142"}],
+      "fonte_unica": false
+    },
+    {
+      "data": "2026-12-04",
+      "fato": "Dep. Capitão Augusto (PL–SP) apresentou o PL 6118/2026, com normas gerais para as polícias municipais no Sistema Único de Segurança Pública, sobre controle interno e externo, corregedorias, ouvidorias, transparência e auditoria.",
+      "fontes": [{"nome": "Câmara dos Deputados", "url": "https://www.camara.leg.br/propostas-legislativas/2662231"}],
+      "fonte_unica": false
+    },
+    {
+      "data": "2026-12-04",
+      "fato": "Dep. Capitão Augusto (PL–SP) apresentou o PL 6100/2026, que define critérios nacionais para os municípios comprovarem capacidade financeira para constituir e manter polícia municipal.",
+      "fontes": [{"nome": "Câmara dos Deputados", "url": "https://www.camara.leg.br/propostas-legislativas/2662182"}],
       "fonte_unica": false
     }
   ]

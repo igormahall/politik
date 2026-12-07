@@ -1,0 +1,52 @@
+{
+  "data": "2026-12-06",
+  "temas": [
+    {
+      "slug": "caso-master",
+      "novo_hoje": "Gilmar Mendes propôs mudar o regimento do STF para que casos criminais do Master possam ser julgados no plenário, e não só na Segunda Turma.",
+      "aviso_fonte_unica": null,
+      "nome_curto": "Caso Master",
+      "linha_capa": "Gilmar propõe que processos criminais vão ao plenário do STF"
+    },
+    {
+      "slug": "lei-da-dosimetria",
+      "novo_hoje": "O STF formou maioria de 6 votos a 0 para validar a Lei da Dosimetria, no plenário virtual, que vai até 15 de dezembro. Flávio Dino votou pela validade, com ressalvas.",
+      "aviso_fonte_unica": "A ressalva no voto de Flávio Dino vem só do g1.",
+      "nome_curto": "Lei da Dosimetria",
+      "linha_capa": "STF soma 6 votos a 0 pela validade do texto; falta concluir o julgamento"
+    },
+    {
+      "slug": "pec-da-seguranca-publica",
+      "novo_hoje": "Dois projetos apresentados na Câmara em 4 de dezembro tratam de polícias municipais, tema da PEC promulgada. Um fixa normas gerais de controle e transparência; o outro, critérios de capacidade financeira das cidades.",
+      "aviso_fonte_unica": null,
+      "nome_curto": "PEC da Segurança Pública",
+      "linha_capa": "Dois projetos da Câmara propõem regras para polícias municipais"
+    }
+  ],
+  "fichas": [
+    "dou:leg:44511624",
+    "dou:leg:44514139",
+    "dou:leg:44514184",
+    "camara:votacao:2458742:2026-12-04",
+    "aleam:norma:15271",
+    "dou:leg:44514355",
+    "dou:leg:44514012",
+    "senado:9118955:sit:2026-12-04",
+    "camara:2662231",
+    "camara:2662182",
+    "cmm:materia:53212",
+    "aleam:norma:15267",
+    "senado:9147418",
+    "aleam:norma:15268",
+    "aleam:norma:15269",
+    "aleam:norma:15270",
+    "dou:leg:44513958",
+    "camara:2650051:tram:21",
+    "camara:2649215:tram:14",
+    "cmm:materia:53211"
+  ],
+  "mundo": [
+    "mundo:2026-12-06:1",
+    "mundo:2026-12-06:2"
+  ]
+}
