@@ -1,0 +1,63 @@
+{
+  "data": "2026-12-07",
+  "temas": [
+    {
+      "slug": "pacote-de-ajuste-fiscal-2027",
+      "novo_hoje": "O governo apresentou a segunda etapa do ajuste fiscal: uma PEC que limita a 1,8% ao ano o crescimento real das despesas quando a dívida sobe em relação ao PIB, e um projeto de lei que eleva impostos sobre bancos e grandes produtores rurais. Um decreto vai cobrar IOF sobre LCI e LCA.",
+      "aviso_fonte_unica": null,
+      "nome_curto": "Pacote de ajuste fiscal",
+      "linha_capa": "Governo apresenta nova PEC e projeto para cortar gastos e subir impostos"
+    },
+    {
+      "slug": "nova-chefia-da-fazenda-2027",
+      "novo_hoje": "Trabuco disse que as medidas do novo pacote são importantes, mas não uma solução definitiva. Ele afirmou que \"tempos difíceis requerem medidas complexas\".",
+      "aviso_fonte_unica": null,
+      "nome_curto": "Novo ministro da Fazenda",
+      "linha_capa": "Trabuco diz que medidas são importantes, mas não a solução final"
+    },
+    {
+      "slug": "venda-de-decisoes-no-stj",
+      "novo_hoje": "A Polícia Federal analisa fechar delação premiada com ao menos dois ex-servidores do STJ, alvos de inquéritos sobre a venda de decisões da corte.",
+      "aviso_fonte_unica": null,
+      "nome_curto": "Venda de decisões no STJ",
+      "linha_capa": "PF analisa acordo de delação com ex-servidores suspeitos"
+    },
+    {
+      "slug": "diretor-da-anvisa-afastado",
+      "novo_hoje": "A Anvisa afastou o diretor Daniel Meirelles Fernandes Pereira da supervisão da área de inspeção e fiscalização sanitária, após denúncias de favorecimento a empresas.",
+      "aviso_fonte_unica": null,
+      "nome_curto": "Suspeita na Anvisa",
+      "linha_capa": "Diretor investigado pela PF é afastado de área de fiscalização"
+    },
+    {
+      "slug": "proibicao-das-bets",
+      "novo_hoje": "Pesquisa Mulheres & Bets 2, do Instituto Ideia, mostra que 67% dos brasileiros apoiam o fim das bets.",
+      "aviso_fonte_unica": "A informação de que o governo não retomou o pedido de urgência do projeto contra as bets, e de que o texto pode ficar para 2027, vem só da Folha.",
+      "nome_curto": "Proibição das bets",
+      "linha_capa": "Pesquisa: 67% dos brasileiros aprovam o fim das apostas online"
+    }
+  ],
+  "fichas": [
+    "dou:leg:44564768",
+    "dou:leg:44564660",
+    "dou:leg:44565132",
+    "dou:leg:44564694",
+    "dou:leg:44565083",
+    "dou:leg:44564854",
+    "camara:2662620",
+    "camara:2662564",
+    "camara:2662621",
+    "dou:leg:44565169",
+    "dou:leg:44564805",
+    "dou:leg:44564731",
+    "camara:2649364:tram:14",
+    "camara:2649423:tram:14",
+    "camara:2659242:tram:13",
+    "aleam:materia:185294",
+    "aleam:materia:185295",
+    "aleam:materia:185296",
+    "cmm:materia:53213",
+    "cmm:materia:53214"
+  ],
+  "mundo": []
+}
