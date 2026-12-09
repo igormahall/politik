@@ -1,0 +1,53 @@
+{
+  "data": "2026-12-08",
+  "temas": [
+    {
+      "slug": "maioridade-penal",
+      "novo_hoje": "A comissão especial da Câmara aprovou, por 22 votos a 7, a redução da maioridade penal para 16 anos em todos os crimes. O texto segue para o plenário da Câmara, onde ainda precisa ser votado em dois turnos.",
+      "aviso_fonte_unica": null,
+      "nome_curto": "Redução da maioridade penal",
+      "linha_capa": "Comissão da Câmara aprova idade penal de 16 anos para todos os crimes"
+    },
+    {
+      "slug": "pacote-de-ajuste-fiscal-2027",
+      "novo_hoje": "A Câmara aprovou a urgência do projeto do pacote fiscal que taxa big techs e bancos e mexe no Imposto de Renda rural. A votação de mérito deve ocorrer na quarta-feira (9), e o presidente da Câmara, Hugo Motta, disse que o tema terá prioridade.",
+      "aviso_fonte_unica": null,
+      "nome_curto": "Pacote de ajuste fiscal",
+      "linha_capa": "Câmara aprova urgência para taxar big techs e bancos"
+    },
+    {
+      "slug": "caso-master",
+      "novo_hoje": "O governo do DF enviou à Câmara Legislativa dois projetos para federalizar ou privatizar o BRB, banco com prejuízo nas operações com o Master. A federalização é a prioridade, mas ainda não há acordo fechado com a Caixa.",
+      "aviso_fonte_unica": null,
+      "nome_curto": "Caso Master",
+      "linha_capa": "DF pede à Câmara Legislativa para federalizar ou privatizar o BRB"
+    }
+  ],
+  "fichas": [
+    "camara:2663239",
+    "camara:2663240",
+    "camara:2663182",
+    "aleam:materia:185316",
+    "aleam:materia:185334",
+    "aleam:materia:185317",
+    "cmm:materia:53226",
+    "cmm:materia:53227",
+    "camara:2662655",
+    "camara:2662661",
+    "camara:2662675",
+    "camara:2662681",
+    "camara:2662682",
+    "camara:2662683",
+    "camara:2662684",
+    "camara:2662900",
+    "camara:2662910",
+    "camara:2662921",
+    "camara:2662940",
+    "camara:2662969"
+  ],
+  "mundo": [
+    "mundo:2026-12-08:1",
+    "mundo:2026-12-08:2",
+    "mundo:2026-12-08:3"
+  ]
+}
