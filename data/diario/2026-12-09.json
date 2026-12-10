@@ -1,0 +1,58 @@
+{
+  "data": "2026-12-09",
+  "temas": [
+    {
+      "slug": "pacote-de-ajuste-fiscal-2027",
+      "novo_hoje": "A Câmara aprovou o texto principal do projeto do pacote fiscal por 361 votos a 122, e tirou dele a liberação dos vapes. O relator também excluiu o Imposto de Renda mínimo de 10% para produtores rurais de renda alta, que estava na proposta do governo.",
+      "aviso_fonte_unica": "A exclusão do Imposto de Renda mínimo para produtores rurais vem só da Agência Brasil.",
+      "nome_curto": "Pacote de ajuste fiscal",
+      "linha_capa": "Câmara aprova projeto com taxa às big techs e rejeita liberar vapes"
+    },
+    {
+      "slug": "caso-master",
+      "novo_hoje": "A PF entregou ao presidente do STF, Edson Fachin, um novo relatório sobre o celular de Vorcaro, e a PF diz que as menções ao ministro André Mendonça não indicam crime. Nos relatórios enviados ao STF, a PF vê indícios de crime de Moraes, Toffoli e Kassio.",
+      "aviso_fonte_unica": "A parte sobre Moraes, Toffoli e Kassio vem só da Folha.",
+      "nome_curto": "Caso Master",
+      "linha_capa": "PF entrega ao STF novo relatório sobre celular de Vorcaro"
+    },
+    {
+      "slug": "saida-de-flavio-bolsonaro-do-pais",
+      "novo_hoje": "Segundo apenas o Estadão, o Senado confirmou o bloqueio das emendas de Flávio Bolsonaro e disse que ele não comunicou a saída do país.",
+      "aviso_fonte_unica": null,
+      "nome_curto": "Saída de Flávio Bolsonaro",
+      "linha_capa": "Senado confirma bloqueio de emendas e diz que não houve aviso de viagem"
+    },
+    {
+      "slug": "proibicao-das-bets",
+      "novo_hoje": "O Senado registrou pedido de audiência pública sobre os impactos econômicos e sociais das bets, e o pedido cita a MP 1.394/2026.",
+      "aviso_fonte_unica": null,
+      "nome_curto": "Proibição das bets",
+      "linha_capa": "Senado registra pedido de audiência sobre impactos das apostas"
+    }
+  ],
+  "fichas": [
+    "senado:9151737",
+    "senado:9151746",
+    "dou:leg:44586223",
+    "dou:leg:44586143",
+    "senado:9149795",
+    "senado:9147418:sit:2026-12-08",
+    "camara:2663813",
+    "camara:2663817",
+    "camara:2664111",
+    "dou:leg:44586083",
+    "dou:leg:44585780",
+    "dou:leg:44585600",
+    "dou:leg:44586186",
+    "cmm:norma:9962",
+    "cmm:norma:9968",
+    "cmm:norma:9967",
+    "cmm:norma:9966",
+    "dou:leg:44598411",
+    "aleam:materia:185318",
+    "aleam:materia:185319"
+  ],
+  "mundo": [
+    "mundo:2026-12-09:1"
+  ]
+}
