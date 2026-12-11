@@ -1,0 +1,53 @@
+{
+  "data": "2026-12-10",
+  "temas": [
+    {
+      "slug": "pacote-de-ajuste-fiscal-2027",
+      "novo_hoje": "A Câmara aprovou em 1º turno o texto-base da PEC do ajuste fiscal, por 356 votos a 116. Os destaques e o 2º turno ficam para sexta-feira (11). O texto aprovado pelo Senado permite que empresas voltem a doar para campanhas nos anos em que a dívida pública crescer.",
+      "aviso_fonte_unica": null,
+      "nome_curto": "Ajuste fiscal de 2027",
+      "linha_capa": "Câmara aprova em 1º turno a PEC que limita o crescimento de gastos"
+    },
+    {
+      "slug": "caso-master",
+      "novo_hoje": "Fachin devolveu ao ministro André Mendonça a relatoria do caso Master, que estava com ele desde setembro. No mesmo dia, enviou à PGR os relatórios da PF sobre ministros do STF.",
+      "aviso_fonte_unica": "A entrega dos relatórios da PF à PGR vem só do g1.",
+      "nome_curto": "Caso Master",
+      "linha_capa": "Fachin devolve a André Mendonça a relatoria da investigação"
+    },
+    {
+      "slug": "enamed-exame-medicina",
+      "novo_hoje": "Foi apresentado no Senado o PL 6240/2026, que dispensa da prova prática do Revalida os médicos formados no exterior aprovados na etapa final do Enamed.",
+      "aviso_fonte_unica": null,
+      "nome_curto": "Exame de medicina",
+      "linha_capa": "Projeto quer dispensar formados no exterior da prova prática do Revalida"
+    }
+  ],
+  "fichas": [
+    "dou:leg:44602572",
+    "dou:leg:44602498",
+    "dou:leg:44602609",
+    "dou:leg:44602701",
+    "camara:votacao:2476625:2026-12-08",
+    "camara:votacao:2361928:2026-12-08",
+    "camara:votacao:2310535:2026-12-08",
+    "camara:votacao:2215994:2026-12-08",
+    "camara:votacao:582806:2026-12-08",
+    "aleam:materia:185346",
+    "senado:9154033",
+    "cmm:norma:9971",
+    "dou:leg:44602535",
+    "dou:leg:44602461",
+    "camara:votacao:2458624:2026-12-08",
+    "camara:votacao:2457270:2026-12-08",
+    "camara:votacao:2532444:2026-12-08",
+    "aleam:materia:185349",
+    "cmm:materia:53240",
+    "cmm:materia:53241"
+  ],
+  "mundo": [
+    "mundo:2026-12-10:1",
+    "mundo:2026-12-10:2",
+    "mundo:2026-12-10:3"
+  ]
+}
