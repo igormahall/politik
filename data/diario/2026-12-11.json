@@ -1,0 +1,50 @@
+{
+  "data": "2026-12-11",
+  "temas": [
+    {
+      "slug": "pacote-de-ajuste-fiscal-2027",
+      "novo_hoje": "A Câmara aprovou em 2º turno a PEC do ajuste fiscal, por 362 votos a 121, e o Congresso a promulgou no mesmo dia como Emenda Constitucional 143. A emenda também abre caminho para doações de empresas a campanhas eleitorais, com regras que a lei vai definir.",
+      "aviso_fonte_unica": null,
+      "nome_curto": "Pacote de ajuste fiscal",
+      "linha_capa": "Congresso promulga a Emenda 143: limita gastos e reabre doações de empresas"
+    },
+    {
+      "slug": "escala-5x2",
+      "novo_hoje": "A Procuradoria-Geral da República defendeu adiar o início da jornada de 42 horas, prevista para 16 de dezembro. Para o procurador-geral Paulo Gonet, o prazo dado às empresas é insuficiente.",
+      "aviso_fonte_unica": null,
+      "nome_curto": "Fim da escala 6x1",
+      "linha_capa": "PGR defende mais tempo para empresas se adaptarem à jornada de 42 horas"
+    },
+    {
+      "slug": "caso-master",
+      "novo_hoje": "Augusto Lima, ex-sócio de Vorcaro, foi internado em Brasília depois de passar mal na Papudinha. O STF cancelou o julgamento sobre manter a prisão dele, depois de o caso voltar ao ministro André Mendonça.",
+      "aviso_fonte_unica": "A suspensão do julgamento sobre a prisão de Augusto Lima vem só do Estadão.",
+      "nome_curto": "Caso Master",
+      "linha_capa": "Ex-sócio de Vorcaro é internado em Brasília após passar mal"
+    }
+  ],
+  "fichas": [
+    "camara:votacao:2662639:2026-12-09",
+    "senado:9151746:sit:2026-12-11",
+    "camara:votacao:2476909:2026-12-09",
+    "camara:votacao:2578689:2026-12-09",
+    "dou:leg:44610705",
+    "camara:votacao:2646260:2026-12-09",
+    "camara:votacao:2646595:2026-12-09",
+    "camara:votacao:2661298:2026-12-09",
+    "camara:votacao:2285123:2026-12-09",
+    "camara:votacao:2650051:2026-12-09",
+    "camara:votacao:2164910:2026-12-09",
+    "camara:votacao:2368275:2026-12-09",
+    "camara:votacao:2655695:2026-12-09",
+    "aleam:norma:15294",
+    "aleam:norma:15293",
+    "aleam:norma:15292",
+    "aleam:norma:15291",
+    "dou:leg:44610742"
+  ],
+  "mundo": [
+    "mundo:2026-12-11:1",
+    "mundo:2026-12-11:2"
+  ]
+}
